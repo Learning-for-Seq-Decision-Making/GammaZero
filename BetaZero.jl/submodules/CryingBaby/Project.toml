@@ -1,0 +1,19 @@
+name = "CryingBaby"
+uuid = "70d07a6e-8df7-4eb2-a05c-d64cb2247425"
+version = "0.1.0"
+
+[deps]
+POMDPTools = "7588e00f-9cae-40de-98dc-e0c70c48cdd7"
+POMDPs = "a93abf59-7444-517b-a68a-c42f96afdd7d"
+Random = "9a3f8284-a2c9-5f02-9a11-845980a1fd5c"
+
+[extras]
+AdaOPS = "e9e169d6-384a-4660-be8c-635cf65de8f2"
+ARDESPOT = "5765f574-52b1-55b5-9a00-04edfd5e299a"
+BasicPOMCP = "d721219e-3fc6-5571-a252-1813cc07e83a"
+POMCPOW = "9c96f18b-7753-5826-97b4-619c21cee6c7"
+Statistics = "10745b16-79ce-11e8-11f9-7d13ad32a3b2"
+Test = "8dfed614-e22c-5e08-85e1-65c5234f0b40"
+
+[targets]
+test = ["AdaOPS", "ARDESPOT", "BasicPOMCP", "POMCPOW", "Statistics", "Test"]

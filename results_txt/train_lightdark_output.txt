@@ -1,0 +1,91 @@
+┌ Warning: CUDA runtime library `libcublasLt.so.12` was loaded from a system path, `/usr/local/cuda-12.6/lib64/libcublasLt.so.12`.
+│ This may cause errors.
+│ 
+│ If you're running under a profiler, this situation is expected. Otherwise,
+│ ensure that your library path environment variable (e.g., `PATH` on Windows
+│ or `LD_LIBRARY_PATH` on Linux) does not include CUDA library paths.
+│ 
+│ In any other case, please file an issue.
+└ @ CUDA ~/.julia/packages/CUDA/ja0IX/src/initialization.jl:218
+┌ Warning: CUDA runtime library `libnvJitLink.so.12` was loaded from a system path, `/usr/local/cuda-12.6/lib64/libnvJitLink.so.12`.
+│ This may cause errors.
+│ 
+│ If you're running under a profiler, this situation is expected. Otherwise,
+│ ensure that your library path environment variable (e.g., `PATH` on Windows
+│ or `LD_LIBRARY_PATH` on Linux) does not include CUDA library paths.
+│ 
+│ In any other case, please file an issue.
+└ @ CUDA ~/.julia/packages/CUDA/ja0IX/src/initialization.jl:218
+┌ Warning: CUDA runtime library `libcusparse.so.12` was loaded from a system path, `/usr/local/cuda-12.6/lib64/libcusparse.so.12`.
+│ This may cause errors.
+│ 
+│ If you're running under a profiler, this situation is expected. Otherwise,
+│ ensure that your library path environment variable (e.g., `PATH` on Windows
+│ or `LD_LIBRARY_PATH` on Linux) does not include CUDA library paths.
+│ 
+│ In any other case, please file an issue.
+└ @ CUDA ~/.julia/packages/CUDA/ja0IX/src/initialization.jl:218
+[ Info: BetaZero iteration 1/30
+[ Info: Number of processes: 1
+Progress:   0%|▏                                        |  ETA: 0:21:01[KProgress:   1%|▍                                        |  ETA: 0:13:05[KProgress:   1%|▌                                        |  ETA: 0:09:01[KProgress:   1%|▋                                        |  ETA: 0:08:50[KProgress:   2%|▊                                        |  ETA: 0:06:58[KProgress:   2%|▉                                        |  ETA: 0:05:49[KProgress:   3%|█▏                                       |  ETA: 0:05:03[K
+[2908911] signal (2): Interrupt
+in expression starting at /home/rajesh/rajesh/research/ltp_pomdp/2_proj_trial/julia_110/BetaZero.jl/scripts/train_lightdark.jl:6
+sgemm_itcopy_HASWELL at /home/rajesh/.julia/juliaup/julia-1.10.10+0.x64.linux.gnu/bin/../lib/julia/libopenblas64_.so (unknown line)
+sgemm_nn at /home/rajesh/.julia/juliaup/julia-1.10.10+0.x64.linux.gnu/bin/../lib/julia/libopenblas64_.so (unknown line)
+sgemm_64_ at /home/rajesh/.julia/juliaup/julia-1.10.10+0.x64.linux.gnu/bin/../lib/julia/libopenblas64_.so (unknown line)
+gemm! at /cache/build/builder-amdci5-7/julialang/julia-release-1-dot-10/usr/share/julia/stdlib/v1.10/LinearAlgebra/src/blas.jl:1524
+gemm_wrapper! at /cache/build/builder-amdci5-7/julialang/julia-release-1-dot-10/usr/share/julia/stdlib/v1.10/LinearAlgebra/src/matmul.jl:605
+generic_matmatmul! at /cache/build/builder-amdci5-7/julialang/julia-release-1-dot-10/usr/share/julia/stdlib/v1.10/LinearAlgebra/src/matmul.jl:352 [inlined]
+mul! at /cache/build/builder-amdci5-7/julialang/julia-release-1-dot-10/usr/share/julia/stdlib/v1.10/LinearAlgebra/src/matmul.jl:263 [inlined]
+mul! at /cache/build/builder-amdci5-7/julialang/julia-release-1-dot-10/usr/share/julia/stdlib/v1.10/LinearAlgebra/src/matmul.jl:237 [inlined]
+* at /cache/build/builder-amdci5-7/julialang/julia-release-1-dot-10/usr/share/julia/stdlib/v1.10/LinearAlgebra/src/matmul.jl:113
+Dense at /home/rajesh/.julia/packages/Flux/uRn8o/src/layers/basic.jl:199 [inlined]
+macro expansion at /home/rajesh/.julia/packages/Flux/uRn8o/src/layers/basic.jl:68 [inlined]
+_applychain at /home/rajesh/.julia/packages/Flux/uRn8o/src/layers/basic.jl:68
+Chain at /home/rajesh/.julia/packages/Flux/uRn8o/src/layers/basic.jl:65 [inlined]
+#202 at /home/rajesh/.julia/packages/Flux/uRn8o/src/layers/basic.jl:580 [inlined]
+map at ./tuple.jl:292 [inlined]
+Parallel at /home/rajesh/.julia/packages/Flux/uRn8o/src/layers/basic.jl:580 [inlined]
+macro expansion at /home/rajesh/.julia/packages/Flux/uRn8o/src/layers/basic.jl:68 [inlined]
+_applychain at /home/rajesh/.julia/packages/Flux/uRn8o/src/layers/basic.jl:68
+Chain at /home/rajesh/.julia/packages/Flux/uRn8o/src/layers/basic.jl:65
+unknown function (ip: 0x7682fcf948f5)
+_jl_invoke at /cache/build/builder-amdci5-7/julialang/julia-release-1-dot-10/src/gf.c:2895 [inlined]
+ijl_apply_generic at /cache/build/builder-amdci5-7/julialang/julia-release-1-dot-10/src/gf.c:3077
+network_lookup at /home/rajesh/rajesh/research/ltp_pomdp/2_proj_trial/julia_110/BetaZero.jl/src/neural_network.jl:570
+policy_lookup at /home/rajesh/rajesh/research/ltp_pomdp/2_proj_trial/julia_110/BetaZero.jl/src/neural_network.jl:590 [inlined]
+#248 at /home/rajesh/rajesh/research/ltp_pomdp/2_proj_trial/julia_110/BetaZero.jl/src/BetaZero.jl:257 [inlined]
+estimate_policy at /home/rajesh/rajesh/research/ltp_pomdp/2_proj_trial/julia_110/BetaZero.jl/submodules/MCTS/src/domain_knowledge.jl:18 [inlined]
+simulate at /home/rajesh/rajesh/research/ltp_pomdp/2_proj_trial/julia_110/BetaZero.jl/submodules/MCTS/src/puct.jl:120
+unknown function (ip: 0x7682fcf81d36)
+unknown function (ip: 0x7682fcf766f9)
+unknown function (ip: 0x7682fcf766be)
+#action_info#116 at /home/rajesh/rajesh/research/ltp_pomdp/2_proj_trial/julia_110/BetaZero.jl/submodules/MCTS/src/puct.jl:52
+action_info at /home/rajesh/rajesh/research/ltp_pomdp/2_proj_trial/julia_110/BetaZero.jl/submodules/MCTS/src/puct.jl:19 [inlined]
+iterate at /home/rajesh/.julia/packages/POMDPTools/7Rekv/src/Simulators/stepthrough.jl:91
+unknown function (ip: 0x7682fcf76fc9)
+_jl_invoke at /cache/build/builder-amdci5-7/julialang/julia-release-1-dot-10/src/gf.c:2895 [inlined]
+ijl_apply_generic at /cache/build/builder-amdci5-7/julialang/julia-release-1-dot-10/src/gf.c:3077
+#run_simulation#308 at /home/rajesh/rajesh/research/ltp_pomdp/2_proj_trial/julia_110/BetaZero.jl/src/BetaZero.jl:697
+run_simulation at /home/rajesh/rajesh/research/ltp_pomdp/2_proj_trial/julia_110/BetaZero.jl/src/BetaZero.jl:558
+unknown function (ip: 0x7682fcf6bbfd)
+_jl_invoke at /cache/build/builder-amdci5-7/julialang/julia-release-1-dot-10/src/gf.c:2895 [inlined]
+ijl_apply_generic at /cache/build/builder-amdci5-7/julialang/julia-release-1-dot-10/src/gf.c:3077
+#275 at /home/rajesh/rajesh/research/ltp_pomdp/2_proj_trial/julia_110/BetaZero.jl/src/BetaZero.jl:445
+#1026 at ./asyncmap.jl:94
+unknown function (ip: 0x7682fcf64e6c)
+_jl_invoke at /cache/build/builder-amdci5-7/julialang/julia-release-1-dot-10/src/gf.c:2895 [inlined]
+ijl_apply_generic at /cache/build/builder-amdci5-7/julialang/julia-release-1-dot-10/src/gf.c:3077
+jl_apply at /cache/build/builder-amdci5-7/julialang/julia-release-1-dot-10/src/julia.h:1982 [inlined]
+do_apply at /cache/build/builder-amdci5-7/julialang/julia-release-1-dot-10/src/builtins.c:768
+#1042 at ./asyncmap.jl:228
+unknown function (ip: 0x7682fcf61bd2)
+_jl_invoke at /cache/build/builder-amdci5-7/julialang/julia-release-1-dot-10/src/gf.c:2895 [inlined]
+ijl_apply_generic at /cache/build/builder-amdci5-7/julialang/julia-release-1-dot-10/src/gf.c:3077
+jl_apply at /cache/build/builder-amdci5-7/julialang/julia-release-1-dot-10/src/julia.h:1982 [inlined]
+start_task at /cache/build/builder-amdci5-7/julialang/julia-release-1-dot-10/src/task.c:1256
+unknown function (ip: (nil))
+Allocations: 149335239 (Pool: 149014346; Big: 320893); GC: 83
+
+————————————————————————————————————————
+

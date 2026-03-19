@@ -1,0 +1,597 @@
+{
+    // Use IntelliSense to learn about possible attributes.
+    // Hover to view descriptions of existing attributes.
+    // For more information, visit: https://go.microsoft.com/fwlink/?linkid=830387
+    "version": "0.2.0",
+    "configurations": [
+                {
+            "type": "julia",
+            "request": "launch",
+            "name": "Replicate Old System - Supervised Multi-Config",
+            "program": "${workspaceFolder}/BetaZero.jl/scripts/run_gammazero_curriculum.jl",
+            "args": [
+                "--domain", "rocksample",
+                "--training-mode", "supervised",
+                "--eval-mode", "train_test",
+                "--n-train-episodes", "500",
+                "--n-eval-episodes", "30"
+            ],
+            "stopOnEntry": false,
+            "cwd": "${workspaceFolder}/BetaZero.jl",
+            "env": {
+                "LAUNCH_PARALLEL": "false"
+            },
+            "juliaEnv": "${command:activeJuliaEnvironment}"
+        },
+        {
+            "type": "julia",
+            "request": "launch",
+            "name": "RockSample - Self-Play Training",
+            "program": "${workspaceFolder}/BetaZero.jl/scripts/run_gammazero_curriculum.jl",
+            "args": [
+                "--domain", "rocksample",
+                "--training-mode", "selfplay",
+                "--eval-mode", "train_test",
+                //"--eval-mode", "test_only",
+                //"--n-train-episodes", "500",
+                //"--n-eval-episodes", "30"
+            ],
+            "stopOnEntry": false,
+            "cwd": "${workspaceFolder}/BetaZero.jl",
+            "env": {
+                "LAUNCH_PARALLEL": "false"
+            },
+            "juliaEnv": "${command:activeJuliaEnvironment}"
+        },
+        {
+            "type": "julia",
+            "request": "launch",
+            "name": "RockSample - Curriculum Learning",
+            "program": "${workspaceFolder}/BetaZero.jl/scripts/run_gammazero_curriculum.jl",
+            "args": [
+                "--domain", "rocksample",
+                "--training-type", "curriculum",
+                "--enable-curriculum",
+                //"--curriculum-mode", "sequential",
+                //"--mode", "train_test",
+                "--mode", "test_only",
+                "--n-epochs" , "500",
+                //"--n-train-episodes", "600",
+                //"--n-eval-episodes", "30"
+            ],
+            "stopOnEntry": false,
+            "cwd": "${workspaceFolder}/BetaZero.jl",
+            "env": {
+                "LAUNCH_PARALLEL": "false"
+            },
+            "juliaEnv": "${command:activeJuliaEnvironment}"
+        },
+        {
+            "type": "julia",
+            "request": "launch",
+            "name": "Compare All Training Modes",
+            "program": "${workspaceFolder}/BetaZero.jl/scripts/run_gammazero_curriculum.jl",
+            "args": [
+                "--domain", "rocksample",
+                "--training-mode", "compare_all",
+                "--n-train-episodes", "500",
+                "--n-eval-episodes", "50",
+                "--output-dir", "comparison_results"
+            ],
+            "stopOnEntry": false,
+            "cwd": "${workspaceFolder}/BetaZero.jl",
+            "env": {
+                "LAUNCH_PARALLEL": "false"
+            },
+            "juliaEnv": "${command:activeJuliaEnvironment}"
+        },
+        {
+            "type": "julia",
+            "request": "launch",
+            "name": "LightDark - Supervised (Old Style)",
+            "program": "${workspaceFolder}/BetaZero.jl/scripts/run_gammazero_curriculum.jl",
+            "args": [
+                "--domain", "lightdark",
+                "--training-mode", "supervised",
+                "--eval-mode", "train_test",
+                "--n-train-episodes", "100",
+                "--n-eval-episodes", "30"
+            ],
+            "stopOnEntry": false,
+            "cwd": "${workspaceFolder}/BetaZero.jl",
+            "env": {
+                "LAUNCH_PARALLEL": "false"
+            },
+            "juliaEnv": "${command:activeJuliaEnvironment}"
+        },
+        {
+            "type": "julia",
+            "request": "launch",
+            "name": "Test Only - Load Existing Models",
+            "program": "${workspaceFolder}/BetaZero.jl/scripts/run_gammazero_curriculum.jl",
+            "args": [
+                "--domain", "rocksample",
+                "--training-mode", "supervised",
+                "--eval-mode", "test_only",
+                "--n-eval-episodes", "100"
+            ],
+            "stopOnEntry": false,
+            "cwd": "${workspaceFolder}/BetaZero.jl",
+            "env": {
+                "LAUNCH_PARALLEL": "false"
+            },
+            "juliaEnv": "${command:activeJuliaEnvironment}"
+        },
+        {
+            "type": "julia",
+            "request": "launch",
+            "name": "Quick Debug - Small Episodes",
+            "program": "${workspaceFolder}/BetaZero.jl/scripts/run_gammazero_curriculum.jl",
+            "args": [
+                "--domain", "rocksample",
+                "--training-mode", "supervised",
+                "--eval-mode", "train_test",
+                "--n-train-episodes", "10",
+                "--n-eval-episodes", "5"
+            ],
+            "stopOnEntry": false,
+            "cwd": "${workspaceFolder}/BetaZero.jl",
+            "env": {
+                "LAUNCH_PARALLEL": "false",
+                "JULIA_DEBUG": "Main"
+            },
+            "juliaEnv": "${command:activeJuliaEnvironment}"
+        },
+        {
+            "type": "julia",
+            "request": "launch",
+            "name": "Light Dark training (test)",
+            "program": "${workspaceFolder}/BetaZero.jl/scripts/solver_lightdark_graph_seq.jl",
+            "stopOnEntry": false,
+            "cwd": "${workspaceFolder}",
+            "env": {},
+            "juliaEnv": "${command:activeJuliaEnvironment}",
+            "args": ["test"],
+        },
+        {
+            "type": "julia",
+            "request": "launch",
+            "name": "Run GNN Eval with baselines",
+            "program": "${workspaceFolder}/BetaZero.jl/scripts/run_graph_evaluations.jl",
+            "stopOnEntry": false,
+            "cwd": "${workspaceFolder}",
+            "env": {
+                "LAUNCH_PARALLEL": "false"
+            },
+            "juliaEnv": "${command:activeJuliaEnvironment}",
+            "args": ["2"],
+        },
+        {
+            "type": "julia",
+            "request": "launch",
+            "name": "Testing BetaZero scripts - ensemble",
+            "program": "${workspaceFolder}/BetaZero.jl/scripts/representation_lightdark.jl",
+            "stopOnEntry": false,
+            "cwd": "${workspaceFolder}",
+            "env": {},
+            "juliaEnv": "${command:activeJuliaEnvironment}",
+            "args": ["2"],
+        },
+        {
+            "type": "julia",
+            "request": "launch",
+            "name": "Testing BetaZero compare",
+            "program": "${workspaceFolder}/BetaZero.jl/scripts/betazero_all_compare.jl",
+            "stopOnEntry": false,
+            "cwd": "${workspaceFolder}",
+            "env": {
+                "LAUNCH_PARALLEL": "false"
+            },
+            "juliaEnv": "${command:activeJuliaEnvironment}",
+        },
+        {
+            "type": "julia",
+            "request": "launch",
+            "name": "RockSample Train/Test Small to Large",
+            "program": "${workspaceFolder}/BetaZero.jl/scripts/run_multi_config_gammazero.jl",
+            "args": [
+                "--domain", "rocksample",
+                "--mode", "train_test", 
+                //"--mode", "test_only", 
+                //"--multi-config",
+                //"--train-configs", "10,10,5;15,15,8",
+                //"--test-configs", "15,15,8;20,20,10;25,25,12",
+                //"--episodes", "200",
+                "--baselines", "gammazero"
+            ],
+            "stopOnEntry": false,
+            "cwd": "${workspaceFolder}",
+            "env": {
+                "LAUNCH_PARALLEL": "false"
+            },
+            "juliaEnv": "${command:activeJuliaEnvironment}"
+        },
+
+        {
+            "type": "julia",
+            "request": "launch",
+            "name": "RockSample (Threaded)",
+            "program": "${workspaceFolder}/BetaZero.jl/scripts/run_multi_config_gammazero.jl",
+            "args": [
+                "--domain", "rocksample",
+                "--mode", "test_only",
+                "--baselines", "gammazero,pomcpow"
+            ],
+            "stopOnEntry": false,
+            "cwd": "${workspaceFolder}",
+            "env": {
+                "LAUNCH_PARALLEL": "1",
+                "JULIA_NUM_THREADS": "8"
+            },
+            "juliaEnv": "${command:activeJuliaEnvironment}",
+            //"compiledMode": true,  // Run without debugger for speed
+            //"juliaExecArgs": ["-t", "auto", "--project=."]
+        },
+
+
+        {
+            "type": "julia",
+            "request": "launch",
+            "name": "RockSample Default Config",
+            "program": "${workspaceFolder}/BetaZero.jl/scripts/run_multi_config_gammazero.jl",
+            "args": [
+                "--domain", "rocksample",
+                "--mode", "train_test",
+                "--multi-config",
+                "--episodes", "300"
+            ],
+            "stopOnEntry": false,
+            "cwd": "${workspaceFolder}",
+            "env": {
+                "LAUNCH_PARALLEL": "false"
+            },
+            "juliaEnv": "${command:activeJuliaEnvironment}"
+        },
+        {
+            "type": "julia",
+            "request": "launch", 
+            "name": "RockSample Test Only",
+            "program": "${workspaceFolder}/BetaZero.jl/scripts/run_multi_config_gammazero.jl",
+            "args": [
+                "--domain", "rocksample",
+                "--mode", "test_only",
+                "--multi-config", 
+                "--test-configs", "20,20,10;25,25,12;30,30,15"
+            ],
+            "stopOnEntry": false,
+            "cwd": "${workspaceFolder}",
+            "env": {
+                "LAUNCH_PARALLEL": "false"
+            },
+            "juliaEnv": "${command:activeJuliaEnvironment}"
+        },
+        {
+            "type": "julia",
+            "request": "launch",
+            "name": "LightDark Single Config", 
+            "program": "${workspaceFolder}/BetaZero.jl/scripts/run_multi_config_gammazero.jl",
+            "args": [
+                "--domain", "lightdark",
+                //"--mode", "train_test",
+                "--mode", "test_only",
+                "--episodes", "100"
+            ],
+            "stopOnEntry": false,
+            "cwd": "${workspaceFolder}",
+            "env": {
+                "LAUNCH_PARALLEL": "false"
+            },
+            "juliaEnv": "${command:activeJuliaEnvironment}"
+        },
+        {
+            "type": "julia",
+            "request": "launch",
+            "name": "LaserTag - Supervised Training",
+            "program": "${workspaceFolder}/BetaZero.jl/scripts/run_gammazero_curriculum.jl",
+            "args": [
+                "--domain", "lasertag",
+                "--training-mode", "supervised",
+                "--eval-mode", "train_test",
+                //"--n-train-episodes", "200",
+                //"--n-eval-episodes", "30"
+            ],
+            "stopOnEntry": false,
+            "cwd": "${workspaceFolder}/BetaZero.jl",
+            "env": {
+                "LAUNCH_PARALLEL": "false"
+            },
+            "juliaEnv": "${command:activeJuliaEnvironment}"
+        },
+        {
+            "type": "julia",
+            "request": "launch",
+            "name": "LaserTag - Self-Play Training",
+            "program": "${workspaceFolder}/BetaZero.jl/scripts/run_gammazero_curriculum.jl",
+            "args": [
+                "--domain", "lasertag",
+                "--training-mode", "selfplay",
+                "--eval-mode", "train_test",
+                "--n-train-episodes", "300",
+                "--n-eval-episodes", "30"
+            ],
+            "stopOnEntry": false,
+            "cwd": "${workspaceFolder}/BetaZero.jl",
+            "env": {
+                "LAUNCH_PARALLEL": "false"
+            },
+            "juliaEnv": "${command:activeJuliaEnvironment}"
+        },
+        {
+            "type": "julia",
+            "request": "launch",
+            "name": "LaserTag - Curriculum Learning",
+            "program": "${workspaceFolder}/BetaZero.jl/scripts/run_gammazero_curriculum.jl",
+            "args": [
+                "--domain", "lasertag",
+                "--training-type", "curriculum",
+                "--enable-curriculum",
+                //"--curriculum-mode", "sequential",
+                "--mode", "train_test",
+                //"--mode", "test_only",
+                "--n-epochs" , "40",
+                //"--n-train-episodes", "500",
+                //"--n-eval-episodes", "30"
+            ],
+            "stopOnEntry": false,
+            "cwd": "${workspaceFolder}/BetaZero.jl",
+            "env": {
+                "LAUNCH_PARALLEL": "false"
+            },
+            "juliaEnv": "${command:activeJuliaEnvironment}"
+        },
+        {
+            "type": "julia",
+            "request": "launch",
+            "name": "LaserTag - Test Only",
+            "program": "${workspaceFolder}/BetaZero.jl/scripts/run_gammazero_curriculum.jl",
+            "args": [
+                "--domain", "lasertag",
+                "--training-mode", "supervised",
+                "--eval-mode", "test_only",
+                "--n-eval-episodes", "50"
+            ],
+            "stopOnEntry": false,
+            "cwd": "${workspaceFolder}/BetaZero.jl",
+            "env": {
+                "LAUNCH_PARALLEL": "false"
+            },
+            "juliaEnv": "${command:activeJuliaEnvironment}"
+        },
+        {
+            "type": "julia",
+            "request": "launch",
+            "name": "MOS - Curriculum Learning",
+            "program": "${workspaceFolder}/BetaZero.jl/scripts/run_gammazero_curriculum.jl",
+            "args": [
+                "--domain", "mos_2d",
+                "--training-type", "curriculum",
+                "--enable-curriculum",
+                //"--curriculum-mode", "sequential",
+                "--mode", "train_test",
+                //"--mode", "test_only",
+                "--n-epochs" , "40",
+                //"--n-train-episodes", "500",
+                //"--n-eval-episodes", "30"
+            ],
+            "stopOnEntry": false,
+            "cwd": "${workspaceFolder}/BetaZero.jl",
+            "env": {
+                "LAUNCH_PARALLEL": "false"
+            },
+            "juliaEnv": "${command:activeJuliaEnvironment}"
+        },
+        {
+            "type": "julia",
+            "request": "launch",
+            "name": "mos - Test Only",
+            "program": "${workspaceFolder}/BetaZero.jl/scripts/run_gammazero_curriculum.jl",
+            "args": [
+                "--domain", "mos_2d",
+                "--training-mode", "supervised",
+                "--eval-mode", "test_only",
+                "--n-eval-episodes", "50"
+            ],
+            "stopOnEntry": false,
+            "cwd": "${workspaceFolder}/BetaZero.jl",
+            "env": {
+                "LAUNCH_PARALLEL": "false"
+            },
+            "juliaEnv": "${command:activeJuliaEnvironment}"
+        },
+        {
+            "type": "julia",
+            "request": "launch",
+            "name": "MOS test ",
+            "program": "${workspaceFolder}/BetaZero.jl/submodules/multi_object_search/example_usage.jl",
+            "args": [
+                "--domain", "lasertag",
+                "--training-mode", "supervised",
+                "--eval-mode", "test_only",
+                "--n-eval-episodes", "50"
+            ],
+            "stopOnEntry": false,
+            "cwd": "${workspaceFolder}/BetaZero.jl",
+            "env": {
+                "LAUNCH_PARALLEL": "false"
+            },
+            "juliaEnv": "${command:activeJuliaEnvironment}"
+        },
+        {
+            "type": "julia",
+            "request": "launch",
+            "name": "MOS deep test ",
+            "program": "${workspaceFolder}/BetaZero.jl/submodules/multi_object_search/test_all_components.jl",
+            "args": [
+                "--domain", "lasertag",
+                "--training-mode", "supervised",
+                "--eval-mode", "test_only",
+                "--n-eval-episodes", "50"
+            ],
+            "stopOnEntry": false,
+            "cwd": "${workspaceFolder}/BetaZero.jl",
+            "env": {
+                "LAUNCH_PARALLEL": "false"
+            },
+            "juliaEnv": "${command:activeJuliaEnvironment}"
+        },
+        {
+            "type": "julia",
+            "request": "launch",
+            "name": "MOS deep test 2 ",
+            "program": "${workspaceFolder}/BetaZero.jl/submodules/multi_object_search/debugging_checklist.jl",
+            "args": [
+                "--domain", "lasertag",
+                "--training-mode", "supervised",
+                "--eval-mode", "test_only",
+                "--n-eval-episodes", "50"
+            ],
+            "stopOnEntry": false,
+            "cwd": "${workspaceFolder}/BetaZero.jl",
+            "env": {
+                "LAUNCH_PARALLEL": "false"
+            },
+            "juliaEnv": "${command:activeJuliaEnvironment}"
+        },
+        {
+            "type": "julia",
+            "request": "launch",
+            "name": "MOS hard tests",
+            "program": "${workspaceFolder}/BetaZero.jl/submodules/multi_object_search/challenging_tests.jl",
+            "args": [
+                "--domain", "lasertag",
+                "--training-mode", "supervised",
+                "--eval-mode", "test_only",
+                "--n-eval-episodes", "50"
+            ],
+            "stopOnEntry": false,
+            "cwd": "${workspaceFolder}/BetaZero.jl",
+            "env": {
+                "LAUNCH_PARALLEL": "false"
+            },
+            "juliaEnv": "${command:activeJuliaEnvironment}"
+        },
+        {
+            "type": "julia",
+            "request": "launch",
+            "name": "MOS POMCP comparison",
+            "program": "${workspaceFolder}/BetaZero.jl/submodules/multi_object_search/compare_pomcp_oo_pomcp.jl",
+            "args": [
+                "--domain", "lasertag",
+                "--training-mode", "supervised",
+                "--eval-mode", "test_only",
+                "--n-eval-episodes", "50"
+            ],
+            "stopOnEntry": false,
+            "cwd": "${workspaceFolder}/BetaZero.jl",
+            "env": {
+                "LAUNCH_PARALLEL": "false"
+            },
+            "juliaEnv": "${command:activeJuliaEnvironment}"
+        },
+        {
+            "type": "julia",
+            "request": "launch",
+            "name": "MOS testing factored beliefs",
+            "program": "${workspaceFolder}/BetaZero.jl/submodules/multi_object_search/test_factored_belief.jl",
+            "args": [
+                "--domain", "lasertag",
+                "--training-mode", "supervised",
+                "--eval-mode", "test_only",
+                "--n-eval-episodes", "50"
+            ],
+            "stopOnEntry": false,
+            "cwd": "${workspaceFolder}/BetaZero.jl",
+            "env": {
+                "LAUNCH_PARALLEL": "false"
+            },
+            "juliaEnv": "${command:activeJuliaEnvironment}"
+        },
+                {
+            "type": "julia",
+            "request": "launch",
+            "name": "crying baby test",
+            //"program": "${workspaceFolder}/BetaZero.jl/submodules/rearrangement/test_rearrangement.jl",
+            "program": "${workspaceFolder}/BetaZero.jl/submodules/CryingBaby/test/test_pomcp.jl",
+            "args": [
+                //"--domain", "lasertag",
+                //"--training-mode", "supervised",
+                //"--eval-mode", "test_only",
+                //"--n-eval-episodes", "50"
+            ],
+            "stopOnEntry": false,
+            "cwd": "${workspaceFolder}/BetaZero.jl",
+            "env": {
+                "LAUNCH_PARALLEL": "false"
+            },
+            "juliaEnv": "${command:activeJuliaEnvironment}"
+        },
+        {
+            "type": "julia",
+            "request": "launch",
+            "name": "academic advising test",
+            //"program": "${workspaceFolder}/BetaZero.jl/submodules/rearrangement/test_rearrangement.jl",
+            //"program": "${workspaceFolder}/BetaZero.jl/submodules/CryingBaby/test/test_pomcp.jl",
+            "program": "${workspaceFolder}/BetaZero.jl/submodules/academic_advising/test/test_solvers.jl",
+            "args": [
+                //"--domain", "lasertag",
+                //"--training-mode", "supervised",
+                //"--eval-mode", "test_only",
+                //"--n-eval-episodes", "50"
+            ],
+            "stopOnEntry": false,
+            "cwd": "${workspaceFolder}/BetaZero.jl",
+            "env": {
+                "LAUNCH_PARALLEL": "false"
+            },
+            "juliaEnv": "${command:activeJuliaEnvironment}"
+        },
+        {
+            "type": "julia",
+            "request": "launch",
+            "name": "rearrangement test ",
+            //"program": "${workspaceFolder}/BetaZero.jl/submodules/rearrangement/test_rearrangement.jl",
+            "program": "${workspaceFolder}/BetaZero.jl/submodules/rearrangement/run_benchmark_example.jl",
+            "args": [
+                //"--domain", "lasertag",
+                //"--training-mode", "supervised",
+                //"--eval-mode", "test_only",
+                //"--n-eval-episodes", "50"
+            ],
+            "stopOnEntry": false,
+            "cwd": "${workspaceFolder}/BetaZero.jl",
+            "env": {
+                "LAUNCH_PARALLEL": "false"
+            },
+            "juliaEnv": "${command:activeJuliaEnvironment}"
+        },
+        {
+            "type": "julia",
+            "request": "launch",
+            "name": "rearrangement test v2",
+            //"program": "${workspaceFolder}/BetaZero.jl/submodules/rearrangement/test_rearrangement.jl",
+            "program": "${workspaceFolder}/BetaZero.jl/submodules/rearrangement/test_improvement.jl",
+            "args": [
+                //"--domain", "lasertag",
+                //"--training-mode", "supervised",
+                //"--eval-mode", "test_only",
+                //"--n-eval-episodes", "50"
+            ],
+            "stopOnEntry": false,
+            "cwd": "${workspaceFolder}/BetaZero.jl",
+            "env": {
+                "LAUNCH_PARALLEL": "false"
+            },
+            "juliaEnv": "${command:activeJuliaEnvironment}"
+        },
+    ]
+}

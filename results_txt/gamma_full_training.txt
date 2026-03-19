@@ -1,0 +1,912 @@
+WARNING: both UnicodePlots and Plots export "title!"; uses of it in module BetaZero must be qualified
+WARNING: both UnicodePlots and Plots export "ylabel!"; uses of it in module BetaZero must be qualified
+WARNING: both UnicodePlots and Plots export "xlabel!"; uses of it in module BetaZero must be qualified
+WARNING: both UnicodePlots and Plots export "savefig"; uses of it in module BetaZero must be qualified
+┌ Warning: CUDA runtime library `libcublasLt.so.12` was loaded from a system path, `/usr/local/cuda-12.6/lib64/libcublasLt.so.12`.
+│ This may cause errors.
+│ 
+│ If you're running under a profiler, this situation is expected. Otherwise,
+│ ensure that your library path environment variable (e.g., `PATH` on Windows
+│ or `LD_LIBRARY_PATH` on Linux) does not include CUDA library paths.
+│ 
+│ In any other case, please file an issue.
+└ @ CUDA ~/.julia/packages/CUDA/ja0IX/src/initialization.jl:218
+┌ Warning: CUDA runtime library `libnvJitLink.so.12` was loaded from a system path, `/usr/local/cuda-12.6/lib64/libnvJitLink.so.12`.
+│ This may cause errors.
+│ 
+│ If you're running under a profiler, this situation is expected. Otherwise,
+│ ensure that your library path environment variable (e.g., `PATH` on Windows
+│ or `LD_LIBRARY_PATH` on Linux) does not include CUDA library paths.
+│ 
+│ In any other case, please file an issue.
+└ @ CUDA ~/.julia/packages/CUDA/ja0IX/src/initialization.jl:218
+┌ Warning: CUDA runtime library `libcusparse.so.12` was loaded from a system path, `/usr/local/cuda-12.6/lib64/libcusparse.so.12`.
+│ This may cause errors.
+│ 
+│ If you're running under a profiler, this situation is expected. Otherwise,
+│ ensure that your library path environment variable (e.g., `PATH` on Windows
+│ or `LD_LIBRARY_PATH` on Linux) does not include CUDA library paths.
+│ 
+│ In any other case, please file an issue.
+└ @ CUDA ~/.julia/packages/CUDA/ja0IX/src/initialization.jl:218
+Collecting data (sequential):   0%|▏                    |  ETA: 0:10:22[KCollecting data (sequential):   1%|▏                    |  ETA: 0:10:00[KCollecting data (sequential):   1%|▏                    |  ETA: 0:09:28[KCollecting data (sequential):   1%|▎                    |  ETA: 0:08:24[KCollecting data (sequential):   1%|▎                    |  ETA: 0:07:32[KCollecting data (sequential):   1%|▎                    |  ETA: 0:08:58[KCollecting data (sequential):   2%|▍                    |  ETA: 0:08:30[KCollecting data (sequential):   2%|▍                    |  ETA: 0:08:04[KCollecting data (sequential):   2%|▍                    |  ETA: 0:07:43[KCollecting data (sequential):   2%|▌                    |  ETA: 0:07:24[KCollecting data (sequential):   2%|▌                    |  ETA: 0:08:05[KCollecting data (sequential):   3%|▌                    |  ETA: 0:07:55[KCollecting data (sequential):   3%|▋                    |  ETA: 0:07:46[KCollecting data (sequential):   3%|▋                    |  ETA: 0:07:36[KCollecting data (sequential):   3%|▋                    |  ETA: 0:07:22[KCollecting data (sequential):   3%|▊                    |  ETA: 0:07:09[KCollecting data (sequential):   4%|▊                    |  ETA: 0:07:13[KCollecting data (sequential):   4%|▊                    |  ETA: 0:07:10[KCollecting data (sequential):   4%|▉                    |  ETA: 0:06:56[KCollecting data (sequential):   4%|▉                    |  ETA: 0:06:49[KCollecting data (sequential):   4%|▉                    |  ETA: 0:06:47[KCollecting data (sequential):   5%|█                    |  ETA: 0:07:02[KCollecting data (sequential):   5%|█                    |  ETA: 0:06:57[KCollecting data (sequential):   5%|█                    |  ETA: 0:06:51[KCollecting data (sequential):   5%|█▏                   |  ETA: 0:06:42[KCollecting data (sequential):   5%|█▏                   |  ETA: 0:06:34[KCollecting data (sequential):   6%|█▏                   |  ETA: 0:06:29[KCollecting data (sequential):   6%|█▎                   |  ETA: 0:06:28[KCollecting data (sequential):   6%|█▎                   |  ETA: 0:06:44[KCollecting data (sequential):   6%|█▎                   |  ETA: 0:06:45[KCollecting data (sequential):   6%|█▍                   |  ETA: 0:06:40[KCollecting data (sequential):   7%|█▍                   |  ETA: 0:06:35[KCollecting data (sequential):   7%|█▍                   |  ETA: 0:06:28[KCollecting data (sequential):   7%|█▌                   |  ETA: 0:06:21[KCollecting data (sequential):   7%|█▌                   |  ETA: 0:06:17[KCollecting data (sequential):   7%|█▌                   |  ETA: 0:06:12[KCollecting data (sequential):   8%|█▋                   |  ETA: 0:06:15[KCollecting data (sequential):   8%|█▋                   |  ETA: 0:06:13[KCollecting data (sequential):   8%|█▋                   |  ETA: 0:06:09[KCollecting data (sequential):   8%|█▊                   |  ETA: 0:06:07[KCollecting data (sequential):   8%|█▊                   |  ETA: 0:06:19[KCollecting data (sequential):   9%|█▊                   |  ETA: 0:06:14[KCollecting data (sequential):   9%|█▉                   |  ETA: 0:06:11[KCollecting data (sequential):   9%|█▉                   |  ETA: 0:06:08[KCollecting data (sequential):   9%|█▉                   |  ETA: 0:06:05[KCollecting data (sequential):   9%|██                   |  ETA: 0:05:59[KCollecting data (sequential):  10%|██                   |  ETA: 0:06:09[KCollecting data (sequential):  10%|██                   |  ETA: 0:06:05[KCollecting data (sequential):  10%|██▏                  |  ETA: 0:06:03[KCollecting data (sequential):  10%|██▏                  |  ETA: 0:05:59[KCollecting data (sequential):  10%|██▏                  |  ETA: 0:06:08[KCollecting data (sequential):  11%|██▎                  |  ETA: 0:06:03[KCollecting data (sequential):  11%|██▎                  |  ETA: 0:06:02[KCollecting data (sequential):  11%|██▎                  |  ETA: 0:05:59[KCollecting data (sequential):  11%|██▍                  |  ETA: 0:05:57[KCollecting data (sequential):  11%|██▍                  |  ETA: 0:05:53[KCollecting data (sequential):  12%|██▍                  |  ETA: 0:05:50[KCollecting data (sequential):  12%|██▌                  |  ETA: 0:05:47[KCollecting data (sequential):  12%|██▌                  |  ETA: 0:05:43[KCollecting data (sequential):  12%|██▌                  |  ETA: 0:05:41[KCollecting data (sequential):  12%|██▋                  |  ETA: 0:05:39[KCollecting data (sequential):  13%|██▋                  |  ETA: 0:05:36[KCollecting data (sequential):  13%|██▊                  |  ETA: 0:05:34[KCollecting data (sequential):  13%|██▊                  |  ETA: 0:05:41[KCollecting data (sequential):  13%|██▊                  |  ETA: 0:05:41[KCollecting data (sequential):  13%|██▉                  |  ETA: 0:05:37[KCollecting data (sequential):  14%|██▉                  |  ETA: 0:05:38[KCollecting data (sequential):  14%|██▉                  |  ETA: 0:05:36[KCollecting data (sequential):  14%|███                  |  ETA: 0:05:37[KCollecting data (sequential):  14%|███                  |  ETA: 0:05:34[KCollecting data (sequential):  14%|███                  |  ETA: 0:05:33[KCollecting data (sequential):  15%|███▏                 |  ETA: 0:05:31[KCollecting data (sequential):  15%|███▏                 |  ETA: 0:05:28[KCollecting data (sequential):  15%|███▏                 |  ETA: 0:05:26[KCollecting data (sequential):  15%|███▎                 |  ETA: 0:05:26[KCollecting data (sequential):  15%|███▎                 |  ETA: 0:05:24[KCollecting data (sequential):  16%|███▎                 |  ETA: 0:05:22[KCollecting data (sequential):  16%|███▍                 |  ETA: 0:05:20[KCollecting data (sequential):  16%|███▍                 |  ETA: 0:05:19[KCollecting data (sequential):  16%|███▍                 |  ETA: 0:05:17[KCollecting data (sequential):  16%|███▌                 |  ETA: 0:05:15[KCollecting data (sequential):  17%|███▌                 |  ETA: 0:05:13[KCollecting data (sequential):  17%|███▌                 |  ETA: 0:05:11[KCollecting data (sequential):  17%|███▋                 |  ETA: 0:05:10[KCollecting data (sequential):  17%|███▋                 |  ETA: 0:05:07[KCollecting data (sequential):  17%|███▋                 |  ETA: 0:05:05[KCollecting data (sequential):  18%|███▊                 |  ETA: 0:05:05[KCollecting data (sequential):  18%|███▊                 |  ETA: 0:05:03[KCollecting data (sequential):  18%|███▊                 |  ETA: 0:05:02[KCollecting data (sequential):  18%|███▉                 |  ETA: 0:05:03[KCollecting data (sequential):  18%|███▉                 |  ETA: 0:05:01[KCollecting data (sequential):  19%|███▉                 |  ETA: 0:04:59[KCollecting data (sequential):  19%|████                 |  ETA: 0:05:04[KCollecting data (sequential):  19%|████                 |  ETA: 0:05:04[KCollecting data (sequential):  19%|████                 |  ETA: 0:05:03[KCollecting data (sequential):  19%|████▏                |  ETA: 0:05:01[KCollecting data (sequential):  20%|████▏                |  ETA: 0:05:00[KCollecting data (sequential):  20%|████▏                |  ETA: 0:04:58[KCollecting data (sequential):  20%|████▎                |  ETA: 0:04:55[KCollecting data (sequential):  20%|████▎                |  ETA: 0:04:55[KCollecting data (sequential):  20%|████▎                |  ETA: 0:04:54[KCollecting data (sequential):  21%|████▍                |  ETA: 0:04:53[KCollecting data (sequential):  21%|████▍                |  ETA: 0:04:51[KCollecting data (sequential):  21%|████▍                |  ETA: 0:04:49[KCollecting data (sequential):  21%|████▌                |  ETA: 0:04:48[KCollecting data (sequential):  21%|████▌                |  ETA: 0:04:46[KCollecting data (sequential):  22%|████▌                |  ETA: 0:04:45[KCollecting data (sequential):  22%|████▋                |  ETA: 0:04:43[KCollecting data (sequential):  22%|████▋                |  ETA: 0:04:43[KCollecting data (sequential):  22%|████▋                |  ETA: 0:04:41[KCollecting data (sequential):  22%|████▊                |  ETA: 0:04:39[KCollecting data (sequential):  23%|████▊                |  ETA: 0:04:38[KCollecting data (sequential):  23%|████▊                |  ETA: 0:04:36[KCollecting data (sequential):  23%|████▉                |  ETA: 0:04:35[KCollecting data (sequential):  23%|████▉                |  ETA: 0:04:33[KCollecting data (sequential):  23%|████▉                |  ETA: 0:04:31[KCollecting data (sequential):  24%|█████                |  ETA: 0:04:29[KCollecting data (sequential):  24%|█████                |  ETA: 0:04:28[KCollecting data (sequential):  24%|█████                |  ETA: 0:04:28[KCollecting data (sequential):  24%|█████▏               |  ETA: 0:04:31[KCollecting data (sequential):  24%|█████▏               |  ETA: 0:04:30[KCollecting data (sequential):  25%|█████▏               |  ETA: 0:04:28[KCollecting data (sequential):  25%|█████▎               |  ETA: 0:04:26[KCollecting data (sequential):  25%|█████▎               |  ETA: 0:04:26[KCollecting data (sequential):  25%|█████▎               |  ETA: 0:04:25[KCollecting data (sequential):  25%|█████▍               |  ETA: 0:04:24[KCollecting data (sequential):  26%|█████▍               |  ETA: 0:04:22[KCollecting data (sequential):  26%|█████▍               |  ETA: 0:04:20[KCollecting data (sequential):  26%|█████▌               |  ETA: 0:04:19[KCollecting data (sequential):  26%|█████▌               |  ETA: 0:04:17[KCollecting data (sequential):  26%|█████▌               |  ETA: 0:04:16[KCollecting data (sequential):  27%|█████▋               |  ETA: 0:04:15[KCollecting data (sequential):  27%|█████▋               |  ETA: 0:04:15[KCollecting data (sequential):  27%|█████▋               |  ETA: 0:04:14[KCollecting data (sequential):  27%|█████▊               |  ETA: 0:04:12[KCollecting data (sequential):  27%|█████▊               |  ETA: 0:04:11[KCollecting data (sequential):  28%|█████▊               |  ETA: 0:04:11[KCollecting data (sequential):  28%|█████▉               |  ETA: 0:04:10[KCollecting data (sequential):  28%|█████▉               |  ETA: 0:04:09[KCollecting data (sequential):  28%|█████▉               |  ETA: 0:04:08[KCollecting data (sequential):  28%|██████               |  ETA: 0:04:07[KCollecting data (sequential):  29%|██████               |  ETA: 0:04:06[KCollecting data (sequential):  29%|██████               |  ETA: 0:04:05[KCollecting data (sequential):  29%|██████▏              |  ETA: 0:04:08[KCollecting data (sequential):  29%|██████▏              |  ETA: 0:04:07[KCollecting data (sequential):  29%|██████▏              |  ETA: 0:04:06[KCollecting data (sequential):  30%|██████▎              |  ETA: 0:04:05[KCollecting data (sequential):  30%|██████▎              |  ETA: 0:04:03[KCollecting data (sequential):  30%|██████▎              |  ETA: 0:04:02[KCollecting data (sequential):  30%|██████▍              |  ETA: 0:04:01[KCollecting data (sequential):  30%|██████▍              |  ETA: 0:04:00[KCollecting data (sequential):  31%|██████▍              |  ETA: 0:03:59[KCollecting data (sequential):  31%|██████▌              |  ETA: 0:03:58[KCollecting data (sequential):  31%|██████▌              |  ETA: 0:03:57[KCollecting data (sequential):  31%|██████▌              |  ETA: 0:03:56[KCollecting data (sequential):  31%|██████▋              |  ETA: 0:03:56[KCollecting data (sequential):  32%|██████▋              |  ETA: 0:03:55[KCollecting data (sequential):  32%|██████▋              |  ETA: 0:03:54[KCollecting data (sequential):  32%|██████▊              |  ETA: 0:03:54[KCollecting data (sequential):  32%|██████▊              |  ETA: 0:03:53[KCollecting data (sequential):  32%|██████▊              |  ETA: 0:03:52[KCollecting data (sequential):  33%|██████▉              |  ETA: 0:03:51[KCollecting data (sequential):  33%|██████▉              |  ETA: 0:03:50[KCollecting data (sequential):  33%|██████▉              |  ETA: 0:03:51[KCollecting data (sequential):  33%|███████              |  ETA: 0:03:50[KCollecting data (sequential):  33%|███████              |  ETA: 0:03:49[KCollecting data (sequential):  34%|███████              |  ETA: 0:03:48[KCollecting data (sequential):  34%|███████▏             |  ETA: 0:03:48[KCollecting data (sequential):  34%|███████▏             |  ETA: 0:03:47[KCollecting data (sequential):  34%|███████▏             |  ETA: 0:03:46[KCollecting data (sequential):  34%|███████▎             |  ETA: 0:03:44[KCollecting data (sequential):  35%|███████▎             |  ETA: 0:03:44[KCollecting data (sequential):  35%|███████▎             |  ETA: 0:03:43[KCollecting data (sequential):  35%|███████▍             |  ETA: 0:03:42[KCollecting data (sequential):  35%|███████▍             |  ETA: 0:03:41[KCollecting data (sequential):  35%|███████▍             |  ETA: 0:03:41[KCollecting data (sequential):  36%|███████▌             |  ETA: 0:03:40[KCollecting data (sequential):  36%|███████▌             |  ETA: 0:03:39[KCollecting data (sequential):  36%|███████▌             |  ETA: 0:03:38[KCollecting data (sequential):  36%|███████▋             |  ETA: 0:03:38[KCollecting data (sequential):  36%|███████▋             |  ETA: 0:03:37[KCollecting data (sequential):  37%|███████▋             |  ETA: 0:03:36[KCollecting data (sequential):  37%|███████▊             |  ETA: 0:03:35[KCollecting data (sequential):  37%|███████▊             |  ETA: 0:03:33[KCollecting data (sequential):  37%|███████▊             |  ETA: 0:03:32[KCollecting data (sequential):  37%|███████▉             |  ETA: 0:03:32[KCollecting data (sequential):  38%|███████▉             |  ETA: 0:03:31[KCollecting data (sequential):  38%|████████             |  ETA: 0:03:30[KCollecting data (sequential):  38%|████████             |  ETA: 0:03:29[KCollecting data (sequential):  38%|████████             |  ETA: 0:03:28[KCollecting data (sequential):  38%|████████▏            |  ETA: 0:03:27[KCollecting data (sequential):  39%|████████▏            |  ETA: 0:03:27[KCollecting data (sequential):  39%|████████▏            |  ETA: 0:03:28[KCollecting data (sequential):  39%|████████▎            |  ETA: 0:03:27[KCollecting data (sequential):  39%|████████▎            |  ETA: 0:03:26[KCollecting data (sequential):  39%|████████▎            |  ETA: 0:03:25[KCollecting data (sequential):  40%|████████▍            |  ETA: 0:03:24[KCollecting data (sequential):  40%|████████▍            |  ETA: 0:03:23[KCollecting data (sequential):  40%|████████▍            |  ETA: 0:03:22[KCollecting data (sequential):  40%|████████▌            |  ETA: 0:03:21[KCollecting data (sequential):  40%|████████▌            |  ETA: 0:03:21[KCollecting data (sequential):  41%|████████▌            |  ETA: 0:03:20[KCollecting data (sequential):  41%|████████▋            |  ETA: 0:03:21[KCollecting data (sequential):  41%|████████▋            |  ETA: 0:03:20[KCollecting data (sequential):  41%|████████▋            |  ETA: 0:03:20[KCollecting data (sequential):  41%|████████▊            |  ETA: 0:03:19[KCollecting data (sequential):  42%|████████▊            |  ETA: 0:03:18[KCollecting data (sequential):  42%|████████▊            |  ETA: 0:03:17[KCollecting data (sequential):  42%|████████▉            |  ETA: 0:03:16[KCollecting data (sequential):  42%|████████▉            |  ETA: 0:03:15[KCollecting data (sequential):  42%|████████▉            |  ETA: 0:03:14[KCollecting data (sequential):  43%|█████████            |  ETA: 0:03:13[KCollecting data (sequential):  43%|█████████            |  ETA: 0:03:12[KCollecting data (sequential):  43%|█████████            |  ETA: 0:03:11[KCollecting data (sequential):  43%|█████████▏           |  ETA: 0:03:10[KCollecting data (sequential):  43%|█████████▏           |  ETA: 0:03:09[KCollecting data (sequential):  44%|█████████▏           |  ETA: 0:03:09[KCollecting data (sequential):  44%|█████████▎           |  ETA: 0:03:08[KCollecting data (sequential):  44%|█████████▎           |  ETA: 0:03:09[KCollecting data (sequential):  44%|█████████▎           |  ETA: 0:03:09[KCollecting data (sequential):  44%|█████████▍           |  ETA: 0:03:10[KCollecting data (sequential):  45%|█████████▍           |  ETA: 0:03:09[KCollecting data (sequential):  45%|█████████▍           |  ETA: 0:03:08[KCollecting data (sequential):  45%|█████████▌           |  ETA: 0:03:08[KCollecting data (sequential):  45%|█████████▌           |  ETA: 0:03:07[KCollecting data (sequential):  45%|█████████▌           |  ETA: 0:03:06[KCollecting data (sequential):  46%|█████████▋           |  ETA: 0:03:05[KCollecting data (sequential):  46%|█████████▋           |  ETA: 0:03:04[KCollecting data (sequential):  46%|█████████▋           |  ETA: 0:03:03[KCollecting data (sequential):  46%|█████████▊           |  ETA: 0:03:02[KCollecting data (sequential):  46%|█████████▊           |  ETA: 0:03:02[KCollecting data (sequential):  47%|█████████▊           |  ETA: 0:03:01[KCollecting data (sequential):  47%|█████████▉           |  ETA: 0:03:00[KCollecting data (sequential):  47%|█████████▉           |  ETA: 0:02:59[KCollecting data (sequential):  47%|█████████▉           |  ETA: 0:02:58[KCollecting data (sequential):  47%|██████████           |  ETA: 0:02:58[KCollecting data (sequential):  48%|██████████           |  ETA: 0:02:57[KCollecting data (sequential):  48%|██████████           |  ETA: 0:02:56[KCollecting data (sequential):  48%|██████████▏          |  ETA: 0:02:55[KCollecting data (sequential):  48%|██████████▏          |  ETA: 0:02:54[KCollecting data (sequential):  48%|██████████▏          |  ETA: 0:02:53[KCollecting data (sequential):  49%|██████████▎          |  ETA: 0:02:53[KCollecting data (sequential):  49%|██████████▎          |  ETA: 0:02:52[KCollecting data (sequential):  49%|██████████▎          |  ETA: 0:02:51[KCollecting data (sequential):  49%|██████████▍          |  ETA: 0:02:51[KCollecting data (sequential):  49%|██████████▍          |  ETA: 0:02:50[KCollecting data (sequential):  50%|██████████▍          |  ETA: 0:02:49[KCollecting data (sequential):  50%|██████████▌          |  ETA: 0:02:48[KCollecting data (sequential):  50%|██████████▌          |  ETA: 0:02:48[KCollecting data (sequential):  50%|██████████▌          |  ETA: 0:02:47[KCollecting data (sequential):  50%|██████████▋          |  ETA: 0:02:46[KCollecting data (sequential):  51%|██████████▋          |  ETA: 0:02:45[KCollecting data (sequential):  51%|██████████▋          |  ETA: 0:02:45[KCollecting data (sequential):  51%|██████████▊          |  ETA: 0:02:44[KCollecting data (sequential):  51%|██████████▊          |  ETA: 0:02:43[KCollecting data (sequential):  51%|██████████▊          |  ETA: 0:02:42[KCollecting data (sequential):  52%|██████████▉          |  ETA: 0:02:42[KCollecting data (sequential):  52%|██████████▉          |  ETA: 0:02:41[KCollecting data (sequential):  52%|██████████▉          |  ETA: 0:02:40[KCollecting data (sequential):  52%|███████████          |  ETA: 0:02:41[KCollecting data (sequential):  52%|███████████          |  ETA: 0:02:40[KCollecting data (sequential):  53%|███████████          |  ETA: 0:02:39[KCollecting data (sequential):  53%|███████████▏         |  ETA: 0:02:39[KCollecting data (sequential):  53%|███████████▏         |  ETA: 0:02:38[KCollecting data (sequential):  53%|███████████▏         |  ETA: 0:02:37[KCollecting data (sequential):  53%|███████████▎         |  ETA: 0:02:36[KCollecting data (sequential):  54%|███████████▎         |  ETA: 0:02:36[KCollecting data (sequential):  54%|███████████▎         |  ETA: 0:02:35[KCollecting data (sequential):  54%|███████████▍         |  ETA: 0:02:34[KCollecting data (sequential):  54%|███████████▍         |  ETA: 0:02:34[KCollecting data (sequential):  54%|███████████▍         |  ETA: 0:02:33[KCollecting data (sequential):  55%|███████████▌         |  ETA: 0:02:33[KCollecting data (sequential):  55%|███████████▌         |  ETA: 0:02:32[KCollecting data (sequential):  55%|███████████▌         |  ETA: 0:02:32[KCollecting data (sequential):  55%|███████████▋         |  ETA: 0:02:31[KCollecting data (sequential):  55%|███████████▋         |  ETA: 0:02:30[KCollecting data (sequential):  56%|███████████▋         |  ETA: 0:02:29[KCollecting data (sequential):  56%|███████████▊         |  ETA: 0:02:29[KCollecting data (sequential):  56%|███████████▊         |  ETA: 0:02:28[KCollecting data (sequential):  56%|███████████▊         |  ETA: 0:02:27[KCollecting data (sequential):  56%|███████████▉         |  ETA: 0:02:26[KCollecting data (sequential):  57%|███████████▉         |  ETA: 0:02:26[KCollecting data (sequential):  57%|███████████▉         |  ETA: 0:02:25[KCollecting data (sequential):  57%|████████████         |  ETA: 0:02:24[KCollecting data (sequential):  57%|████████████         |  ETA: 0:02:24[KCollecting data (sequential):  57%|████████████         |  ETA: 0:02:23[KCollecting data (sequential):  58%|████████████▏        |  ETA: 0:02:23[KCollecting data (sequential):  58%|████████████▏        |  ETA: 0:02:22[KCollecting data (sequential):  58%|████████████▏        |  ETA: 0:02:21[KCollecting data (sequential):  58%|████████████▎        |  ETA: 0:02:20[KCollecting data (sequential):  58%|████████████▎        |  ETA: 0:02:19[KCollecting data (sequential):  59%|████████████▎        |  ETA: 0:02:19[KCollecting data (sequential):  59%|████████████▍        |  ETA: 0:02:18[KCollecting data (sequential):  59%|████████████▍        |  ETA: 0:02:17[KCollecting data (sequential):  59%|████████████▍        |  ETA: 0:02:17[KCollecting data (sequential):  59%|████████████▌        |  ETA: 0:02:16[KCollecting data (sequential):  60%|████████████▌        |  ETA: 0:02:15[KCollecting data (sequential):  60%|████████████▌        |  ETA: 0:02:15[KCollecting data (sequential):  60%|████████████▋        |  ETA: 0:02:15[KCollecting data (sequential):  60%|████████████▋        |  ETA: 0:02:14[KCollecting data (sequential):  60%|████████████▋        |  ETA: 0:02:13[KCollecting data (sequential):  61%|████████████▊        |  ETA: 0:02:13[KCollecting data (sequential):  61%|████████████▊        |  ETA: 0:02:12[KCollecting data (sequential):  61%|████████████▊        |  ETA: 0:02:12[KCollecting data (sequential):  61%|████████████▉        |  ETA: 0:02:11[KCollecting data (sequential):  61%|████████████▉        |  ETA: 0:02:10[KCollecting data (sequential):  62%|████████████▉        |  ETA: 0:02:09[KCollecting data (sequential):  62%|█████████████        |  ETA: 0:02:09[KCollecting data (sequential):  62%|█████████████        |  ETA: 0:02:08[KCollecting data (sequential):  62%|█████████████        |  ETA: 0:02:07[KCollecting data (sequential):  62%|█████████████▏       |  ETA: 0:02:07[KCollecting data (sequential):  63%|█████████████▏       |  ETA: 0:02:06[KCollecting data (sequential):  63%|█████████████▎       |  ETA: 0:02:05[KCollecting data (sequential):  63%|█████████████▎       |  ETA: 0:02:04[KCollecting data (sequential):  63%|█████████████▎       |  ETA: 0:02:04[KCollecting data (sequential):  63%|█████████████▍       |  ETA: 0:02:03[KCollecting data (sequential):  64%|█████████████▍       |  ETA: 0:02:02[KCollecting data (sequential):  64%|█████████████▍       |  ETA: 0:02:01[KCollecting data (sequential):  64%|█████████████▌       |  ETA: 0:02:01[KCollecting data (sequential):  64%|█████████████▌       |  ETA: 0:02:00[KCollecting data (sequential):  64%|█████████████▌       |  ETA: 0:01:59[KCollecting data (sequential):  65%|█████████████▋       |  ETA: 0:01:59[KCollecting data (sequential):  65%|█████████████▋       |  ETA: 0:01:58[KCollecting data (sequential):  65%|█████████████▋       |  ETA: 0:01:58[KCollecting data (sequential):  65%|█████████████▊       |  ETA: 0:01:57[KCollecting data (sequential):  65%|█████████████▊       |  ETA: 0:01:56[KCollecting data (sequential):  66%|█████████████▊       |  ETA: 0:01:55[KCollecting data (sequential):  66%|█████████████▉       |  ETA: 0:01:55[KCollecting data (sequential):  66%|█████████████▉       |  ETA: 0:01:54[KCollecting data (sequential):  66%|█████████████▉       |  ETA: 0:01:53[KCollecting data (sequential):  66%|██████████████       |  ETA: 0:01:53[KCollecting data (sequential):  67%|██████████████       |  ETA: 0:01:52[KCollecting data (sequential):  67%|██████████████       |  ETA: 0:01:51[KCollecting data (sequential):  67%|██████████████▏      |  ETA: 0:01:51[KCollecting data (sequential):  67%|██████████████▏      |  ETA: 0:01:50[KCollecting data (sequential):  67%|██████████████▏      |  ETA: 0:01:49[KCollecting data (sequential):  68%|██████████████▎      |  ETA: 0:01:49[KCollecting data (sequential):  68%|██████████████▎      |  ETA: 0:01:48[KCollecting data (sequential):  68%|██████████████▎      |  ETA: 0:01:47[KCollecting data (sequential):  68%|██████████████▍      |  ETA: 0:01:46[KCollecting data (sequential):  68%|██████████████▍      |  ETA: 0:01:46[KCollecting data (sequential):  69%|██████████████▍      |  ETA: 0:01:45[KCollecting data (sequential):  69%|██████████████▌      |  ETA: 0:01:44[KCollecting data (sequential):  69%|██████████████▌      |  ETA: 0:01:44[KCollecting data (sequential):  69%|██████████████▌      |  ETA: 0:01:43[KCollecting data (sequential):  69%|██████████████▋      |  ETA: 0:01:42[KCollecting data (sequential):  70%|██████████████▋      |  ETA: 0:01:42[KCollecting data (sequential):  70%|██████████████▋      |  ETA: 0:01:41[KCollecting data (sequential):  70%|██████████████▊      |  ETA: 0:01:40[KCollecting data (sequential):  70%|██████████████▊      |  ETA: 0:01:39[KCollecting data (sequential):  70%|██████████████▊      |  ETA: 0:01:39[KCollecting data (sequential):  71%|██████████████▉      |  ETA: 0:01:38[KCollecting data (sequential):  71%|██████████████▉      |  ETA: 0:01:37[KCollecting data (sequential):  71%|██████████████▉      |  ETA: 0:01:36[KCollecting data (sequential):  71%|███████████████      |  ETA: 0:01:36[KCollecting data (sequential):  71%|███████████████      |  ETA: 0:01:35[KCollecting data (sequential):  72%|███████████████      |  ETA: 0:01:34[KCollecting data (sequential):  72%|███████████████▏     |  ETA: 0:01:34[KCollecting data (sequential):  72%|███████████████▏     |  ETA: 0:01:33[KCollecting data (sequential):  72%|███████████████▏     |  ETA: 0:01:32[KCollecting data (sequential):  72%|███████████████▎     |  ETA: 0:01:32[KCollecting data (sequential):  73%|███████████████▎     |  ETA: 0:01:31[KCollecting data (sequential):  73%|███████████████▎     |  ETA: 0:01:30[KCollecting data (sequential):  73%|███████████████▍     |  ETA: 0:01:29[KCollecting data (sequential):  73%|███████████████▍     |  ETA: 0:01:29[KCollecting data (sequential):  73%|███████████████▍     |  ETA: 0:01:28[KCollecting data (sequential):  74%|███████████████▌     |  ETA: 0:01:27[KCollecting data (sequential):  74%|███████████████▌     |  ETA: 0:01:27[KCollecting data (sequential):  74%|███████████████▌     |  ETA: 0:01:26[KCollecting data (sequential):  74%|███████████████▋     |  ETA: 0:01:25[KCollecting data (sequential):  74%|███████████████▋     |  ETA: 0:01:25[KCollecting data (sequential):  75%|███████████████▋     |  ETA: 0:01:24[KCollecting data (sequential):  75%|███████████████▊     |  ETA: 0:01:23[KCollecting data (sequential):  75%|███████████████▊     |  ETA: 0:01:23[KCollecting data (sequential):  75%|███████████████▊     |  ETA: 0:01:22[KCollecting data (sequential):  75%|███████████████▉     |  ETA: 0:01:21[KCollecting data (sequential):  76%|███████████████▉     |  ETA: 0:01:21[KCollecting data (sequential):  76%|███████████████▉     |  ETA: 0:01:20[KCollecting data (sequential):  76%|████████████████     |  ETA: 0:01:19[KCollecting data (sequential):  76%|████████████████     |  ETA: 0:01:19[KCollecting data (sequential):  76%|████████████████     |  ETA: 0:01:18[KCollecting data (sequential):  77%|████████████████▏    |  ETA: 0:01:17[KCollecting data (sequential):  77%|████████████████▏    |  ETA: 0:01:17[KCollecting data (sequential):  77%|████████████████▏    |  ETA: 0:01:16[KCollecting data (sequential):  77%|████████████████▎    |  ETA: 0:01:15[KCollecting data (sequential):  77%|████████████████▎    |  ETA: 0:01:15[KCollecting data (sequential):  78%|████████████████▎    |  ETA: 0:01:14[KCollecting data (sequential):  78%|████████████████▍    |  ETA: 0:01:13[KCollecting data (sequential):  78%|████████████████▍    |  ETA: 0:01:13[KCollecting data (sequential):  78%|████████████████▍    |  ETA: 0:01:12[KCollecting data (sequential):  78%|████████████████▌    |  ETA: 0:01:11[KCollecting data (sequential):  79%|████████████████▌    |  ETA: 0:01:11[KCollecting data (sequential):  79%|████████████████▌    |  ETA: 0:01:10[KCollecting data (sequential):  79%|████████████████▋    |  ETA: 0:01:09[KCollecting data (sequential):  79%|████████████████▋    |  ETA: 0:01:09[KCollecting data (sequential):  79%|████████████████▋    |  ETA: 0:01:08[KCollecting data (sequential):  80%|████████████████▊    |  ETA: 0:01:07[KCollecting data (sequential):  80%|████████████████▊    |  ETA: 0:01:07[KCollecting data (sequential):  80%|████████████████▊    |  ETA: 0:01:06[KCollecting data (sequential):  80%|████████████████▉    |  ETA: 0:01:05[KCollecting data (sequential):  80%|████████████████▉    |  ETA: 0:01:04[KCollecting data (sequential):  81%|████████████████▉    |  ETA: 0:01:04[KCollecting data (sequential):  81%|█████████████████    |  ETA: 0:01:03[KCollecting data (sequential):  81%|█████████████████    |  ETA: 0:01:02[KCollecting data (sequential):  81%|█████████████████    |  ETA: 0:01:02[KCollecting data (sequential):  81%|█████████████████▏   |  ETA: 0:01:01[KCollecting data (sequential):  82%|█████████████████▏   |  ETA: 0:01:01[KCollecting data (sequential):  82%|█████████████████▏   |  ETA: 0:01:00[KCollecting data (sequential):  82%|█████████████████▎   |  ETA: 0:00:59[KCollecting data (sequential):  82%|█████████████████▎   |  ETA: 0:00:59[KCollecting data (sequential):  82%|█████████████████▎   |  ETA: 0:00:58[KCollecting data (sequential):  83%|█████████████████▍   |  ETA: 0:00:57[KCollecting data (sequential):  83%|█████████████████▍   |  ETA: 0:00:57[KCollecting data (sequential):  83%|█████████████████▍   |  ETA: 0:00:56[KCollecting data (sequential):  83%|█████████████████▌   |  ETA: 0:00:55[KCollecting data (sequential):  83%|█████████████████▌   |  ETA: 0:00:55[KCollecting data (sequential):  84%|█████████████████▌   |  ETA: 0:00:54[KCollecting data (sequential):  84%|█████████████████▋   |  ETA: 0:00:53[KCollecting data (sequential):  84%|█████████████████▋   |  ETA: 0:00:53[KCollecting data (sequential):  84%|█████████████████▋   |  ETA: 0:00:52[KCollecting data (sequential):  84%|█████████████████▊   |  ETA: 0:00:51[KCollecting data (sequential):  85%|█████████████████▊   |  ETA: 0:00:51[KCollecting data (sequential):  85%|█████████████████▊   |  ETA: 0:00:50[KCollecting data (sequential):  85%|█████████████████▉   |  ETA: 0:00:49[KCollecting data (sequential):  85%|█████████████████▉   |  ETA: 0:00:49[KCollecting data (sequential):  85%|█████████████████▉   |  ETA: 0:00:48[KCollecting data (sequential):  86%|██████████████████   |  ETA: 0:00:47[KCollecting data (sequential):  86%|██████████████████   |  ETA: 0:00:47[KCollecting data (sequential):  86%|██████████████████   |  ETA: 0:00:46[KCollecting data (sequential):  86%|██████████████████▏  |  ETA: 0:00:45[KCollecting data (sequential):  86%|██████████████████▏  |  ETA: 0:00:45[KCollecting data (sequential):  87%|██████████████████▏  |  ETA: 0:00:44[KCollecting data (sequential):  87%|██████████████████▎  |  ETA: 0:00:43[KCollecting data (sequential):  87%|██████████████████▎  |  ETA: 0:00:43[KCollecting data (sequential):  87%|██████████████████▎  |  ETA: 0:00:42[KCollecting data (sequential):  87%|██████████████████▍  |  ETA: 0:00:41[KCollecting data (sequential):  88%|██████████████████▍  |  ETA: 0:00:41[KCollecting data (sequential):  88%|██████████████████▌  |  ETA: 0:00:40[KCollecting data (sequential):  88%|██████████████████▌  |  ETA: 0:00:39[KCollecting data (sequential):  88%|██████████████████▌  |  ETA: 0:00:39[KCollecting data (sequential):  88%|██████████████████▋  |  ETA: 0:00:38[KCollecting data (sequential):  89%|██████████████████▋  |  ETA: 0:00:37[KCollecting data (sequential):  89%|██████████████████▋  |  ETA: 0:00:37[KCollecting data (sequential):  89%|██████████████████▊  |  ETA: 0:00:36[KCollecting data (sequential):  89%|██████████████████▊  |  ETA: 0:00:35[KCollecting data (sequential):  89%|██████████████████▊  |  ETA: 0:00:35[KCollecting data (sequential):  90%|██████████████████▉  |  ETA: 0:00:34[KCollecting data (sequential):  90%|██████████████████▉  |  ETA: 0:00:33[KCollecting data (sequential):  90%|██████████████████▉  |  ETA: 0:00:33[KCollecting data (sequential):  90%|███████████████████  |  ETA: 0:00:32[KCollecting data (sequential):  90%|███████████████████  |  ETA: 0:00:31[KCollecting data (sequential):  91%|███████████████████  |  ETA: 0:00:31[KCollecting data (sequential):  91%|███████████████████▏ |  ETA: 0:00:30[KCollecting data (sequential):  91%|███████████████████▏ |  ETA: 0:00:29[KCollecting data (sequential):  91%|███████████████████▏ |  ETA: 0:00:29[KCollecting data (sequential):  91%|███████████████████▎ |  ETA: 0:00:28[KCollecting data (sequential):  92%|███████████████████▎ |  ETA: 0:00:27[KCollecting data (sequential):  92%|███████████████████▎ |  ETA: 0:00:27[KCollecting data (sequential):  92%|███████████████████▍ |  ETA: 0:00:26[KCollecting data (sequential):  92%|███████████████████▍ |  ETA: 0:00:25[KCollecting data (sequential):  92%|███████████████████▍ |  ETA: 0:00:25[KCollecting data (sequential):  93%|███████████████████▌ |  ETA: 0:00:24[KCollecting data (sequential):  93%|███████████████████▌ |  ETA: 0:00:23[KCollecting data (sequential):  93%|███████████████████▌ |  ETA: 0:00:23[KCollecting data (sequential):  93%|███████████████████▋ |  ETA: 0:00:22[KCollecting data (sequential):  93%|███████████████████▋ |  ETA: 0:00:22[KCollecting data (sequential):  94%|███████████████████▋ |  ETA: 0:00:21[KCollecting data (sequential):  94%|███████████████████▊ |  ETA: 0:00:20[KCollecting data (sequential):  94%|███████████████████▊ |  ETA: 0:00:20[KCollecting data (sequential):  94%|███████████████████▊ |  ETA: 0:00:19[KCollecting data (sequential):  94%|███████████████████▉ |  ETA: 0:00:18[KCollecting data (sequential):  95%|███████████████████▉ |  ETA: 0:00:18[KCollecting data (sequential):  95%|███████████████████▉ |  ETA: 0:00:17[KCollecting data (sequential):  95%|████████████████████ |  ETA: 0:00:16[KCollecting data (sequential):  95%|████████████████████ |  ETA: 0:00:16[KCollecting data (sequential):  95%|████████████████████ |  ETA: 0:00:15[KCollecting data (sequential):  96%|████████████████████▏|  ETA: 0:00:14[KCollecting data (sequential):  96%|████████████████████▏|  ETA: 0:00:14[KCollecting data (sequential):  96%|████████████████████▏|  ETA: 0:00:13[KCollecting data (sequential):  96%|████████████████████▎|  ETA: 0:00:12[KCollecting data (sequential):  96%|████████████████████▎|  ETA: 0:00:12[KCollecting data (sequential):  97%|████████████████████▎|  ETA: 0:00:11[KCollecting data (sequential):  97%|████████████████████▍|  ETA: 0:00:10[KCollecting data (sequential):  97%|████████████████████▍|  ETA: 0:00:10[KCollecting data (sequential):  97%|████████████████████▍|  ETA: 0:00:09[KCollecting data (sequential):  97%|████████████████████▌|  ETA: 0:00:08[KCollecting data (sequential):  98%|████████████████████▌|  ETA: 0:00:08[KCollecting data (sequential):  98%|████████████████████▌|  ETA: 0:00:07[KCollecting data (sequential):  98%|████████████████████▋|  ETA: 0:00:07[KCollecting data (sequential):  98%|████████████████████▋|  ETA: 0:00:06[KCollecting data (sequential):  98%|████████████████████▋|  ETA: 0:00:05[KCollecting data (sequential):  99%|████████████████████▊|  ETA: 0:00:05[KCollecting data (sequential):  99%|████████████████████▊|  ETA: 0:00:04[KCollecting data (sequential):  99%|████████████████████▊|  ETA: 0:00:03[KCollecting data (sequential):  99%|████████████████████▉|  ETA: 0:00:03[KCollecting data (sequential):  99%|████████████████████▉|  ETA: 0:00:02[KCollecting data (sequential):  99%|████████████████████▉|  ETA: 0:00:01[KCollecting data (sequential):  99%|█████████████████████|  ETA: 0:00:01[KCollecting data (sequential): 100%|█████████████████████| Time: 0:05:25[K
+[ Info: Saved dataset to /home/rajesh/rajesh/research/ltp_pomdp/2_proj_trial/julia_110/BetaZero.jl/data/lightdark/n_mcts_iterations_500_n_collect_500_max_steps30/dataset_20250908_121001.jld2
+[ Info: Dataset stats: Dict("n_samples" => 6213, "n_train" => 4970, "n_valid" => 1243)
+[ Info: Saved new best model for metrics: validation, training, combined
+[ Info: Saved new best model for metrics: validation, training, combined
+[ Info: Saved new best model for metrics: validation, training, combined
+[ Info: Saved new best model for metrics: training, combined
+[ Info: Saved new best model for metrics: training, combined
+[ Info: Saved new best model for metrics: validation, training, combined
+[ Info: Saved new best model for metrics: validation, training, combined
+[ Info: Saved new best model for metrics: validation, training, combined
+[ Info: Saved new best model for metrics: validation, training, combined
+[ Info: Saved new best model for metrics: validation, training, combined
+[ Info: Saved new best model for metrics: training, combined
+[ Info: Saved new best model for metrics: validation, training, combined
+[ Info: Saved new best model for metrics: validation, training, combined
+[ Info: Saved new best model for metrics: training, combined
+[ Info: Saved new best model for metrics: validation, training, combined
+[ Info: Saved new best model for metrics: validation, training, combined
+[ Info: Saved new best model for metrics: validation, training, combined
+[ Info: Saved new best model for metrics: validation, training, combined
+[ Info: Saved new best model for metrics: validation, training, combined
+[ Info: Saved new best model for metrics: validation, training, combined
+[ Info: Saved new best model for metrics: validation, training, combined
+[ Info: Saved new best model for metrics: validation, training, combined
+[ Info: Saved new best model for metrics: validation, training, combined
+[ Info: Saved new best model for metrics: validation, training, combined
+[ Info: Saved new best model for metrics: validation, training, combined
+[ Info: Saved new best model for metrics: validation, training, combined
+[ Info: Saved new best model for metrics: validation, training, combined
+[ Info: Saved new best model for metrics: validation, training, combined
+[ Info: Saved new best model for metrics: validation, training, combined
+[ Info: Saved new best model for metrics: validation, training, combined
+[ Info: Saved new best model for metrics: validation, training, combined
+[ Info: Saved new best model for metrics: validation, training, combined
+[ Info: Saved new best model for metrics: validation, training, combined
+[ Info: Saved new best model for metrics: validation, training, combined
+[ Info: Saved new best model for metrics: validation, training, combined
+[ Info: Saved new best model for metrics: validation, training, combined
+[ Info: Saved new best model for metrics: validation, training, combined
+[ Info: Saved new best model for metrics: validation, training, combined
+[ Info: Saved new best model for metrics: validation, training, combined
+[ Info: Saved new best model for metrics: validation, training, combined
+[ Info: Saved new best model for metrics: validation, training, combined
+[ Info: Saved new best model for metrics: validation, training, combined
+[ Info: Saved new best model for metrics: validation, training, combined
+[ Info: Saved new best model for metrics: validation, training, combined
+[ Info: Saved new best model for metrics: validation, training, combined
+[ Info: Saved new best model for metrics: validation, training, combined
+[ Info: Saved new best model for metrics: validation, training, combined
+[ Info: Saved new best model for metrics: validation, training, combined
+[ Info: Saved new best model for metrics: validation, training, combined
+[ Info: Saved new best model for metrics: validation, training, combined
+[ Info: Saved results to /home/rajesh/rajesh/research/ltp_pomdp/2_proj_trial/julia_110/BetaZero.jl/results/lightdark_lr5e-04_r3_h2_ad0_0_wd0_0001_d500_n_mcts_iterations500_dropout0_1_hidden_dim128_max_steps30/training_main_final_20250908_160940.json
+Evaluating gammazero (RAW_VALUE):   7%|█▏               |  ETA: 0:00:15[KEvaluating gammazero (RAW_VALUE):  10%|█▊               |  ETA: 0:00:14[KEvaluating gammazero (RAW_VALUE):  20%|███▍             |  ETA: 0:00:07[KEvaluating gammazero (RAW_VALUE):  23%|████             |  ETA: 0:00:07[KEvaluating gammazero (RAW_VALUE):  27%|████▌            |  ETA: 0:00:08[KEvaluating gammazero (RAW_VALUE):  30%|█████▏           |  ETA: 0:00:08[KEvaluating gammazero (RAW_VALUE):  33%|█████▋           |  ETA: 0:00:07[KEvaluating gammazero (RAW_VALUE):  40%|██████▊          |  ETA: 0:00:06[KEvaluating gammazero (RAW_VALUE):  53%|█████████▏       |  ETA: 0:00:04[KEvaluating gammazero (RAW_VALUE):  57%|█████████▋       |  ETA: 0:00:04[KEvaluating gammazero (RAW_VALUE):  60%|██████████▎      |  ETA: 0:00:04[KEvaluating gammazero (RAW_VALUE):  67%|███████████▍     |  ETA: 0:00:03[KEvaluating gammazero (RAW_VALUE):  70%|███████████▉     |  ETA: 0:00:03[KEvaluating gammazero (RAW_VALUE):  73%|████████████▌    |  ETA: 0:00:02[KEvaluating gammazero (RAW_VALUE):  77%|█████████████    |  ETA: 0:00:02[KEvaluating gammazero (RAW_VALUE):  80%|█████████████▋   |  ETA: 0:00:02[KEvaluating gammazero (RAW_VALUE):  83%|██████████████▏  |  ETA: 0:00:01[KEvaluating gammazero (RAW_VALUE):  87%|██████████████▊  |  ETA: 0:00:01[KEvaluating gammazero (RAW_VALUE):  90%|███████████████▎ |  ETA: 0:00:01[KEvaluating gammazero (RAW_VALUE):  93%|███████████████▉ |  ETA: 0:00:01[KEvaluating gammazero (RAW_VALUE):  97%|████████████████▍|  ETA: 0:00:00[KEvaluating gammazero (RAW_VALUE): 100%|█████████████████| Time: 0:00:09[K
+Evaluating gammazero (VALUE_AND_POLICY):   7%|▋         |  ETA: 0:19:22[KEvaluating gammazero (VALUE_AND_POLICY):  10%|█         |  ETA: 0:17:43[KEvaluating gammazero (VALUE_AND_POLICY):  13%|█▍        |  ETA: 0:18:51[KEvaluating gammazero (VALUE_AND_POLICY):  17%|█▋        |  ETA: 0:18:51[KEvaluating gammazero (VALUE_AND_POLICY):  20%|██        |  ETA: 0:18:16[KEvaluating gammazero (VALUE_AND_POLICY):  23%|██▍       |  ETA: 0:20:21[KEvaluating gammazero (VALUE_AND_POLICY):  27%|██▋       |  ETA: 0:18:39[KEvaluating gammazero (VALUE_AND_POLICY):  30%|███       |  ETA: 0:17:08[KEvaluating gammazero (VALUE_AND_POLICY):  33%|███▍      |  ETA: 0:17:43[KEvaluating gammazero (VALUE_AND_POLICY):  37%|███▋      |  ETA: 0:16:03[KEvaluating gammazero (VALUE_AND_POLICY):  40%|████      |  ETA: 0:15:05[KEvaluating gammazero (VALUE_AND_POLICY):  43%|████▍     |  ETA: 0:13:57[KEvaluating gammazero (VALUE_AND_POLICY):  47%|████▋     |  ETA: 0:12:53[KEvaluating gammazero (VALUE_AND_POLICY):  50%|█████     |  ETA: 0:11:56[KEvaluating gammazero (VALUE_AND_POLICY):  53%|█████▍    |  ETA: 0:10:54[KEvaluating gammazero (VALUE_AND_POLICY):  57%|█████▋    |  ETA: 0:10:20[KEvaluating gammazero (VALUE_AND_POLICY):  60%|██████    |  ETA: 0:09:39[KEvaluating gammazero (VALUE_AND_POLICY):  63%|██████▍   |  ETA: 0:08:42[KEvaluating gammazero (VALUE_AND_POLICY):  67%|██████▋   |  ETA: 0:07:55[KEvaluating gammazero (VALUE_AND_POLICY):  70%|███████   |  ETA: 0:07:14[KEvaluating gammazero (VALUE_AND_POLICY):  73%|███████▍  |  ETA: 0:06:27[KEvaluating gammazero (VALUE_AND_POLICY):  77%|███████▋  |  ETA: 0:05:36[KEvaluating gammazero (VALUE_AND_POLICY):  80%|████████  |  ETA: 0:04:47[KEvaluating gammazero (VALUE_AND_POLICY):  83%|████████▍ |  ETA: 0:03:58[KEvaluating gammazero (VALUE_AND_POLICY):  87%|████████▋ |  ETA: 0:03:08[KEvaluating gammazero (VALUE_AND_POLICY):  90%|█████████ |  ETA: 0:02:22[KEvaluating gammazero (VALUE_AND_POLICY):  93%|█████████▍|  ETA: 0:01:34[KEvaluating gammazero (VALUE_AND_POLICY):  97%|█████████▋|  ETA: 0:00:47[KEvaluating gammazero (VALUE_AND_POLICY): 100%|██████████| Time: 0:23:22[K
+Evaluating gammazero (RAW_POLICY):   7%|█▏              |  ETA: 0:00:02[KEvaluating gammazero (RAW_POLICY):  60%|█████████▋      |  ETA: 0:00:00[KEvaluating gammazero (RAW_POLICY): 100%|████████████████| Time: 0:00:00[K
+┌ Warning: Attempting to store LightDark.var"#2#6"{Float64}.
+│ JLD2 only stores functions by name.
+│  This may not be useful for anonymous functions.
+└ @ JLD2 ~/.julia/packages/JLD2/SgtOb/src/data/writing_datatypes.jl:447
+============================================================
+Evaluation Framework with TrainingConfig Integration
+============================================================
+Run main(n) where n is 1-8 for different examples.
+
+Quick functions:
+  quick_test()        - Quick test with minimal episodes
+  full_evaluation()   - Full evaluation with all baselines
+  train_and_compare() - Train GammaZero and compare
+
+Recommended: main(1) to use TrainingConfig directly
+============================================================
+Example 2: Train and Test with TrainingConfig
+============================================================
+Running TRAIN + TEST mode...
+
+============================================================
+Training GammaZero
+============================================================
+Collecting new training data...
+Collecting 500 episodes of training data...
+Training GNN model...
+Training GNN with value and policy heads for 500 epochs...
+Train mode from solver.gnn_params: main
+================================================================================
+
+📊 Epoch 1/500:
+  Mode: main
+  Loss: Train = 1.1347, Valid = 0.6519
+  ⏱️  Time breakdown:
+    Training:   67.092s
+    Validation: 3.396s
+    Total:      70.49s
+    🎯 New best validation loss: 0.6519
+    🎯 New best validation loss: 0.5658
+    🎯 New best validation loss: 0.5522
+    🎯 New best validation loss: 0.5514
+    🎯 New best validation loss: 0.5494
+
+  [Epoch 10, Batch 1, Mode: main]
+    Value loss: 0.00248
+    Policy loss: 1.09973
+    Combined (0.5V + 0.5P): 0.5511
+
+📊 Epoch 10/500:
+  Mode: main
+  Loss: Train = 0.5537, Valid = 0.5495
+  ⏱️  Time breakdown:
+    Training:   24.917s
+    Validation: 1.001s
+    Checkpoint: 2.62s
+    Total:      28.539s
+    🎯 New best validation loss: 0.5493
+    🎯 New best validation loss: 0.5493
+
+  [Epoch 20, Batch 1, Mode: main]
+    Value loss: 0.00587
+    Policy loss: 1.09908
+    Combined (0.5V + 0.5P): 0.55248
+
+📊 Epoch 20/500:
+  Mode: main
+  Loss: Train = 0.5513, Valid = 0.5493
+  ⏱️  Time breakdown:
+    Training:   26.528s
+    Validation: 1.005s
+    Checkpoint: 0.079s
+    Total:      27.612s
+
+  [Epoch 30, Batch 1, Mode: main]
+    Value loss: 0.00032
+    Policy loss: 1.09876
+    Combined (0.5V + 0.5P): 0.54954
+
+📊 Epoch 30/500:
+  Mode: main
+  Loss: Train = 0.5504, Valid = 0.5494
+  ⏱️  Time breakdown:
+    Training:   26.408s
+    Validation: 0.899s
+    Checkpoint: 0.078s
+    Total:      27.385s
+
+  [Epoch 40, Batch 1, Mode: main]
+    Value loss: 0.00193
+    Policy loss: 1.09868
+    Combined (0.5V + 0.5P): 0.55031
+
+📊 Epoch 40/500:
+  Mode: main
+  Loss: Train = 0.5499, Valid = 0.5495
+  ⏱️  Time breakdown:
+    Training:   25.888s
+    Validation: 0.696s
+    Checkpoint: 0.076s
+    Total:      26.661s
+    🎯 New best validation loss: 0.5493
+
+  [Epoch 50, Batch 1, Mode: main]
+    Value loss: 0.00013
+    Policy loss: 1.09865
+    Combined (0.5V + 0.5P): 0.54939
+
+📊 Epoch 50/500:
+  Mode: main
+  Loss: Train = 0.5499, Valid = 0.5493
+  ⏱️  Time breakdown:
+    Training:   24.767s
+    Validation: 1.063s
+    Checkpoint: 0.087s
+    Total:      25.917s
+
+  [Epoch 60, Batch 1, Mode: main]
+    Value loss: 0.00014
+    Policy loss: 1.09864
+    Combined (0.5V + 0.5P): 0.54939
+
+📊 Epoch 60/500:
+  Mode: main
+  Loss: Train = 0.5495, Valid = 0.5493
+  ⏱️  Time breakdown:
+    Training:   25.097s
+    Validation: 0.729s
+    Checkpoint: 0.076s
+    Total:      25.902s
+    🎯 New best validation loss: 0.5493
+
+  [Epoch 70, Batch 1, Mode: main]
+    Value loss: 7.0e-5
+    Policy loss: 1.09862
+    Combined (0.5V + 0.5P): 0.54935
+
+📊 Epoch 70/500:
+  Mode: main
+  Loss: Train = 0.5495, Valid = 0.5493
+  ⏱️  Time breakdown:
+    Training:   27.189s
+    Validation: 1.074s
+    Checkpoint: 0.08s
+    Total:      28.344s
+    🎯 New best validation loss: 0.5493
+
+  [Epoch 80, Batch 1, Mode: main]
+    Value loss: 0.0002
+    Policy loss: 1.09868
+    Combined (0.5V + 0.5P): 0.54944
+
+📊 Epoch 80/500:
+  Mode: main
+  Loss: Train = 0.5494, Valid = 0.5493
+  ⏱️  Time breakdown:
+    Training:   26.22s
+    Validation: 1.098s
+    Checkpoint: 0.119s
+    Total:      27.436s
+
+  [Epoch 90, Batch 1, Mode: main]
+    Value loss: 2.0e-5
+    Policy loss: 1.09862
+    Combined (0.5V + 0.5P): 0.54932
+
+📊 Epoch 90/500:
+  Mode: main
+  Loss: Train = 0.5494, Valid = 0.5493
+  ⏱️  Time breakdown:
+    Training:   25.737s
+    Validation: 1.0s
+    Checkpoint: 0.076s
+    Total:      26.813s
+
+  [Epoch 100, Batch 1, Mode: main]
+    Value loss: 4.0e-5
+    Policy loss: 1.09862
+    Combined (0.5V + 0.5P): 0.54933
+
+📊 Epoch 100/500:
+  Mode: main
+  Loss: Train = 0.5493, Valid = 0.5493
+  ⏱️  Time breakdown:
+    Training:   25.746s
+    Validation: 1.002s
+    Checkpoint: 0.077s
+    Total:      26.825s
+
+  [Epoch 110, Batch 1, Mode: main]
+    Value loss: 1.0e-5
+    Policy loss: 1.09861
+    Combined (0.5V + 0.5P): 0.54931
+
+📊 Epoch 110/500:
+  Mode: main
+  Loss: Train = 0.5493, Valid = 0.5493
+  ⏱️  Time breakdown:
+    Training:   26.726s
+    Validation: 0.921s
+    Checkpoint: 0.078s
+    Total:      27.726s
+    🎯 New best validation loss: 0.5493
+
+  [Epoch 120, Batch 1, Mode: main]
+    Value loss: 0.0
+    Policy loss: 1.09861
+    Combined (0.5V + 0.5P): 0.54931
+
+📊 Epoch 120/500:
+  Mode: main
+  Loss: Train = 0.5493, Valid = 0.5493
+  ⏱️  Time breakdown:
+    Training:   25.304s
+    Validation: 0.785s
+    Checkpoint: 0.078s
+    Total:      26.168s
+    🎯 New best validation loss: 0.5493
+
+  [Epoch 130, Batch 1, Mode: main]
+    Value loss: 0.0
+    Policy loss: 1.09861
+    Combined (0.5V + 0.5P): 0.54931
+
+📊 Epoch 130/500:
+  Mode: main
+  Loss: Train = 0.5493, Valid = 0.5493
+  ⏱️  Time breakdown:
+    Training:   25.618s
+    Validation: 0.914s
+    Checkpoint: 0.077s
+    Total:      26.608s
+    🎯 New best validation loss: 0.5493
+
+  [Epoch 140, Batch 1, Mode: main]
+    Value loss: 0.0
+    Policy loss: 1.09861
+    Combined (0.5V + 0.5P): 0.54931
+
+📊 Epoch 140/500:
+  Mode: main
+  Loss: Train = 0.5494, Valid = 0.5493
+  ⏱️  Time breakdown:
+    Training:   25.581s
+    Validation: 0.732s
+    Checkpoint: 0.077s
+    Total:      26.39s
+
+  [Epoch 150, Batch 1, Mode: main]
+    Value loss: 2.0e-5
+    Policy loss: 1.09861
+    Combined (0.5V + 0.5P): 0.54932
+
+📊 Epoch 150/500:
+  Mode: main
+  Loss: Train = 0.5494, Valid = 0.5493
+  ⏱️  Time breakdown:
+    Training:   26.779s
+    Validation: 0.995s
+    Checkpoint: 0.074s
+    Total:      27.848s
+
+  [Epoch 160, Batch 1, Mode: main]
+    Value loss: 3.0e-5
+    Policy loss: 1.09861
+    Combined (0.5V + 0.5P): 0.54932
+
+📊 Epoch 160/500:
+  Mode: main
+  Loss: Train = 0.5493, Valid = 0.5493
+  ⏱️  Time breakdown:
+    Training:   25.188s
+    Validation: 0.993s
+    Checkpoint: 0.075s
+    Total:      26.255s
+    🎯 New best validation loss: 0.5493
+
+  [Epoch 170, Batch 1, Mode: main]
+    Value loss: 0.0
+    Policy loss: 1.09861
+    Combined (0.5V + 0.5P): 0.54931
+
+📊 Epoch 170/500:
+  Mode: main
+  Loss: Train = 0.5493, Valid = 0.5493
+  ⏱️  Time breakdown:
+    Training:   26.197s
+    Validation: 0.72s
+    Checkpoint: 0.077s
+    Total:      26.995s
+
+  [Epoch 180, Batch 1, Mode: main]
+    Value loss: 0.0
+    Policy loss: 1.09861
+    Combined (0.5V + 0.5P): 0.54931
+
+📊 Epoch 180/500:
+  Mode: main
+  Loss: Train = 0.5493, Valid = 0.5493
+  ⏱️  Time breakdown:
+    Training:   26.241s
+    Validation: 0.994s
+    Checkpoint: 0.075s
+    Total:      27.31s
+
+  [Epoch 190, Batch 1, Mode: main]
+    Value loss: 0.0
+    Policy loss: 1.09861
+    Combined (0.5V + 0.5P): 0.54931
+
+📊 Epoch 190/500:
+  Mode: main
+  Loss: Train = 0.5493, Valid = 0.5493
+  ⏱️  Time breakdown:
+    Training:   27.618s
+    Validation: 1.017s
+    Checkpoint: 0.082s
+    Total:      28.718s
+
+  [Epoch 200, Batch 1, Mode: main]
+    Value loss: 0.0
+    Policy loss: 1.09861
+    Combined (0.5V + 0.5P): 0.54931
+
+📊 Epoch 200/500:
+  Mode: main
+  Loss: Train = 0.5493, Valid = 0.5493
+  ⏱️  Time breakdown:
+    Training:   27.697s
+    Validation: 0.728s
+    Checkpoint: 0.077s
+    Total:      28.502s
+
+  [Epoch 210, Batch 1, Mode: main]
+    Value loss: 0.0
+    Policy loss: 1.09861
+    Combined (0.5V + 0.5P): 0.54931
+
+📊 Epoch 210/500:
+  Mode: main
+  Loss: Train = 0.5493, Valid = 0.5493
+  ⏱️  Time breakdown:
+    Training:   26.064s
+    Validation: 0.996s
+    Checkpoint: 0.075s
+    Total:      27.135s
+    🎯 New best validation loss: 0.5493
+
+  [Epoch 220, Batch 1, Mode: main]
+    Value loss: 0.0
+    Policy loss: 1.09861
+    Combined (0.5V + 0.5P): 0.54931
+
+📊 Epoch 220/500:
+  Mode: main
+  Loss: Train = 0.5493, Valid = 0.5493
+  ⏱️  Time breakdown:
+    Training:   27.555s
+    Validation: 0.901s
+    Checkpoint: 0.078s
+    Total:      28.533s
+    🎯 New best validation loss: 0.5493
+
+  [Epoch 230, Batch 1, Mode: main]
+    Value loss: 0.0
+    Policy loss: 1.09861
+    Combined (0.5V + 0.5P): 0.54931
+
+📊 Epoch 230/500:
+  Mode: main
+  Loss: Train = 0.5493, Valid = 0.5493
+  ⏱️  Time breakdown:
+    Training:   25.834s
+    Validation: 0.732s
+    Checkpoint: 0.078s
+    Total:      26.645s
+
+  [Epoch 240, Batch 1, Mode: main]
+    Value loss: 1.0e-5
+    Policy loss: 1.09861
+    Combined (0.5V + 0.5P): 0.54931
+
+📊 Epoch 240/500:
+  Mode: main
+  Loss: Train = 0.5493, Valid = 0.5493
+  ⏱️  Time breakdown:
+    Training:   26.539s
+    Validation: 0.919s
+    Checkpoint: 0.075s
+    Total:      27.533s
+    🎯 New best validation loss: 0.5493
+
+  [Epoch 250, Batch 1, Mode: main]
+    Value loss: 0.0
+    Policy loss: 1.09861
+    Combined (0.5V + 0.5P): 0.54931
+
+📊 Epoch 250/500:
+  Mode: main
+  Loss: Train = 0.5493, Valid = 0.5493
+  ⏱️  Time breakdown:
+    Training:   26.874s
+    Validation: 0.729s
+    Checkpoint: 0.075s
+    Total:      27.678s
+
+  [Epoch 260, Batch 1, Mode: main]
+    Value loss: 0.0
+    Policy loss: 1.09861
+    Combined (0.5V + 0.5P): 0.54931
+
+📊 Epoch 260/500:
+  Mode: main
+  Loss: Train = 0.5493, Valid = 0.5493
+  ⏱️  Time breakdown:
+    Training:   26.434s
+    Validation: 1.049s
+    Checkpoint: 0.078s
+    Total:      27.56s
+    🎯 New best validation loss: 0.5493
+
+  [Epoch 270, Batch 1, Mode: main]
+    Value loss: 0.0
+    Policy loss: 1.09861
+    Combined (0.5V + 0.5P): 0.54931
+
+📊 Epoch 270/500:
+  Mode: main
+  Loss: Train = 0.5493, Valid = 0.5493
+  ⏱️  Time breakdown:
+    Training:   26.819s
+    Validation: 1.122s
+    Checkpoint: 0.078s
+    Total:      28.019s
+
+  [Epoch 280, Batch 1, Mode: main]
+    Value loss: 0.0
+    Policy loss: 1.09861
+    Combined (0.5V + 0.5P): 0.54931
+
+📊 Epoch 280/500:
+  Mode: main
+  Loss: Train = 0.5493, Valid = 0.5493
+  ⏱️  Time breakdown:
+    Training:   28.108s
+    Validation: 0.967s
+    Checkpoint: 0.081s
+    Total:      29.157s
+    🎯 New best validation loss: 0.5493
+    🎯 New best validation loss: 0.5493
+
+  [Epoch 290, Batch 1, Mode: main]
+    Value loss: 0.0
+    Policy loss: 1.09861
+    Combined (0.5V + 0.5P): 0.54931
+
+📊 Epoch 290/500:
+  Mode: main
+  Loss: Train = 0.5493, Valid = 0.5493
+  ⏱️  Time breakdown:
+    Training:   28.264s
+    Validation: 0.728s
+    Checkpoint: 0.075s
+    Total:      29.067s
+
+  [Epoch 300, Batch 1, Mode: main]
+    Value loss: 0.0
+    Policy loss: 1.09861
+    Combined (0.5V + 0.5P): 0.54931
+
+📊 Epoch 300/500:
+  Mode: main
+  Loss: Train = 0.5493, Valid = 0.5493
+  ⏱️  Time breakdown:
+    Training:   26.309s
+    Validation: 0.946s
+    Checkpoint: 0.079s
+    Total:      27.335s
+
+  [Epoch 310, Batch 1, Mode: main]
+    Value loss: 0.0
+    Policy loss: 1.09861
+    Combined (0.5V + 0.5P): 0.54931
+
+📊 Epoch 310/500:
+  Mode: main
+  Loss: Train = 0.5493, Valid = 0.5493
+  ⏱️  Time breakdown:
+    Training:   26.694s
+    Validation: 0.974s
+    Checkpoint: 0.097s
+    Total:      27.765s
+    🎯 New best validation loss: 0.5493
+
+  [Epoch 320, Batch 1, Mode: main]
+    Value loss: 0.0
+    Policy loss: 1.09861
+    Combined (0.5V + 0.5P): 0.54931
+
+📊 Epoch 320/500:
+  Mode: main
+  Loss: Train = 0.5493, Valid = 0.5493
+  ⏱️  Time breakdown:
+    Training:   26.87s
+    Validation: 0.8s
+    Checkpoint: 0.079s
+    Total:      27.749s
+
+  [Epoch 330, Batch 1, Mode: main]
+    Value loss: 0.0
+    Policy loss: 1.09861
+    Combined (0.5V + 0.5P): 0.54931
+
+📊 Epoch 330/500:
+  Mode: main
+  Loss: Train = 0.5493, Valid = 0.5493
+  ⏱️  Time breakdown:
+    Training:   28.866s
+    Validation: 0.841s
+    Checkpoint: 0.08s
+    Total:      29.787s
+
+  [Epoch 340, Batch 1, Mode: main]
+    Value loss: 0.0
+    Policy loss: 1.09861
+    Combined (0.5V + 0.5P): 0.54931
+
+📊 Epoch 340/500:
+  Mode: main
+  Loss: Train = 0.5493, Valid = 0.5493
+  ⏱️  Time breakdown:
+    Training:   26.775s
+    Validation: 1.171s
+    Checkpoint: 0.1s
+    Total:      28.046s
+
+  [Epoch 350, Batch 1, Mode: main]
+    Value loss: 0.0
+    Policy loss: 1.09861
+    Combined (0.5V + 0.5P): 0.54931
+
+📊 Epoch 350/500:
+  Mode: main
+  Loss: Train = 0.5493, Valid = 0.5493
+  ⏱️  Time breakdown:
+    Training:   28.146s
+    Validation: 1.038s
+    Checkpoint: 0.082s
+    Total:      29.266s
+
+  [Epoch 360, Batch 1, Mode: main]
+    Value loss: 0.0
+    Policy loss: 1.09861
+    Combined (0.5V + 0.5P): 0.54931
+
+📊 Epoch 360/500:
+  Mode: main
+  Loss: Train = 0.5493, Valid = 0.5493
+  ⏱️  Time breakdown:
+    Training:   30.221s
+    Validation: 0.983s
+    Checkpoint: 0.081s
+    Total:      31.285s
+    🎯 New best validation loss: 0.5493
+
+  [Epoch 370, Batch 1, Mode: main]
+    Value loss: 0.0
+    Policy loss: 1.09861
+    Combined (0.5V + 0.5P): 0.54931
+
+📊 Epoch 370/500:
+  Mode: main
+  Loss: Train = 0.5493, Valid = 0.5493
+  ⏱️  Time breakdown:
+    Training:   30.933s
+    Validation: 1.088s
+    Checkpoint: 0.133s
+    Total:      32.153s
+
+  [Epoch 380, Batch 1, Mode: main]
+    Value loss: 0.0
+    Policy loss: 1.09861
+    Combined (0.5V + 0.5P): 0.54931
+
+📊 Epoch 380/500:
+  Mode: main
+  Loss: Train = 0.5493, Valid = 0.5493
+  ⏱️  Time breakdown:
+    Training:   27.437s
+    Validation: 1.063s
+    Checkpoint: 0.083s
+    Total:      28.582s
+
+  [Epoch 390, Batch 1, Mode: main]
+    Value loss: 0.0
+    Policy loss: 1.09861
+    Combined (0.5V + 0.5P): 0.54931
+
+📊 Epoch 390/500:
+  Mode: main
+  Loss: Train = 0.5493, Valid = 0.5493
+  ⏱️  Time breakdown:
+    Training:   27.467s
+    Validation: 0.722s
+    Checkpoint: 0.08s
+    Total:      28.269s
+
+  [Epoch 400, Batch 1, Mode: main]
+    Value loss: 4.0e-5
+    Policy loss: 1.09861
+    Combined (0.5V + 0.5P): 0.54933
+
+📊 Epoch 400/500:
+  Mode: main
+  Loss: Train = 0.5493, Valid = 0.5493
+  ⏱️  Time breakdown:
+    Training:   30.529s
+    Validation: 1.436s
+    Checkpoint: 0.145s
+    Total:      32.109s
+
+  [Epoch 410, Batch 1, Mode: main]
+    Value loss: 3.0e-5
+    Policy loss: 1.09861
+    Combined (0.5V + 0.5P): 0.54932
+
+📊 Epoch 410/500:
+  Mode: main
+  Loss: Train = 0.5493, Valid = 0.5493
+  ⏱️  Time breakdown:
+    Training:   43.899s
+    Validation: 1.644s
+    Checkpoint: 0.105s
+    Total:      45.648s
+
+  [Epoch 420, Batch 1, Mode: main]
+    Value loss: 0.0
+    Policy loss: 1.09861
+    Combined (0.5V + 0.5P): 0.54931
+
+📊 Epoch 420/500:
+  Mode: main
+  Loss: Train = 0.5493, Valid = 0.5493
+  ⏱️  Time breakdown:
+    Training:   37.454s
+    Validation: 1.918s
+    Checkpoint: 0.105s
+    Total:      39.477s
+
+  [Epoch 430, Batch 1, Mode: main]
+    Value loss: 0.0
+    Policy loss: 1.09861
+    Combined (0.5V + 0.5P): 0.54931
+
+📊 Epoch 430/500:
+  Mode: main
+  Loss: Train = 0.5493, Valid = 0.5493
+  ⏱️  Time breakdown:
+    Training:   27.989s
+    Validation: 1.009s
+    Checkpoint: 0.096s
+    Total:      29.093s
+
+  [Epoch 440, Batch 1, Mode: main]
+    Value loss: 0.0
+    Policy loss: 1.09861
+    Combined (0.5V + 0.5P): 0.54931
+
+📊 Epoch 440/500:
+  Mode: main
+  Loss: Train = 0.5493, Valid = 0.5493
+  ⏱️  Time breakdown:
+    Training:   28.459s
+    Validation: 0.942s
+    Checkpoint: 0.083s
+    Total:      29.484s
+
+  [Epoch 450, Batch 1, Mode: main]
+    Value loss: 0.0
+    Policy loss: 1.09861
+    Combined (0.5V + 0.5P): 0.54931
+
+📊 Epoch 450/500:
+  Mode: main
+  Loss: Train = 0.5493, Valid = 0.5493
+  ⏱️  Time breakdown:
+    Training:   26.981s
+    Validation: 0.775s
+    Checkpoint: 0.083s
+    Total:      27.839s
+
+  [Epoch 460, Batch 1, Mode: main]
+    Value loss: 0.0
+    Policy loss: 1.09861
+    Combined (0.5V + 0.5P): 0.54931
+
+📊 Epoch 460/500:
+  Mode: main
+  Loss: Train = 0.5493, Valid = 0.5493
+  ⏱️  Time breakdown:
+    Training:   27.771s
+    Validation: 0.804s
+    Checkpoint: 0.081s
+    Total:      28.656s
+
+  [Epoch 470, Batch 1, Mode: main]
+    Value loss: 0.0
+    Policy loss: 1.09861
+    Combined (0.5V + 0.5P): 0.54931
+
+📊 Epoch 470/500:
+  Mode: main
+  Loss: Train = 0.5493, Valid = 0.5493
+  ⏱️  Time breakdown:
+    Training:   27.062s
+    Validation: 0.974s
+    Checkpoint: 0.12s
+    Total:      28.156s
+
+  [Epoch 480, Batch 1, Mode: main]
+    Value loss: 0.0
+    Policy loss: 1.09861
+    Combined (0.5V + 0.5P): 0.54931
+
+📊 Epoch 480/500:
+  Mode: main
+  Loss: Train = 0.5493, Valid = 0.5493
+  ⏱️  Time breakdown:
+    Training:   27.817s
+    Validation: 1.13s
+    Checkpoint: 0.122s
+    Total:      29.068s
+
+  [Epoch 490, Batch 1, Mode: main]
+    Value loss: 0.0
+    Policy loss: 1.09861
+    Combined (0.5V + 0.5P): 0.54931
+
+📊 Epoch 490/500:
+  Mode: main
+  Loss: Train = 0.5493, Valid = 0.5493
+  ⏱️  Time breakdown:
+    Training:   30.962s
+    Validation: 0.813s
+    Checkpoint: 0.086s
+    Total:      31.861s
+
+  [Epoch 500, Batch 1, Mode: main]
+    Value loss: 0.0
+    Policy loss: 1.09861
+    Combined (0.5V + 0.5P): 0.54931
+
+📊 Epoch 500/500:
+  Mode: main
+  Loss: Train = 0.5493, Valid = 0.5493
+  ⏱️  Time breakdown:
+    Training:   28.344s
+    Validation: 0.805s
+    Checkpoint: 0.079s
+    Total:      29.228s
+
+================================================================================
+Training completed in 14372.69 seconds
+Training mode: main
+Best validation loss: 0.5493
+================================================================================
+
+============================================================
+EVALUATION PHASE
+============================================================
+
+Evaluating: gammazero
+  Mode: RAW_VALUE
+
+Model capabilities:
+  Train mode: main
+  Can compute value: true
+  Can compute policy: true
+    Return: -21.48 ± 8.27
+    Accuracy: 20.0%
+  Mode: VALUE_AND_POLICY
+
+Model capabilities:
+  Train mode: main
+  Can compute value: true
+  Can compute policy: true
+    Return: -8.04 ± 6.09
+    Accuracy: 36.7%
+  Mode: RAW_POLICY
+
+Model capabilities:
+  Train mode: main
+  Can compute value: true
+  Can compute policy: true
+    Return: -67.15 ± 8.66
+    Accuracy: 6.7%
+
+================================================================================
+COMPARISON RESULTS
+================================================================================
+3×6 DataFrame
+ Row │ baseline   eval_mode         mean_return  stderr_return  mean_accuracy  mean_actions
+     │ Symbol     Symbol            Float64      Float64        Float64        Float64
+─────┼──────────────────────────────────────────────────────────────────────────────────────
+   1 │ gammazero  RAW_POLICY          -67.1479         8.65656      0.0666667       3.56667
+   2 │ gammazero  RAW_VALUE           -21.4799         8.2685       0.2            16.1667
+   3 │ gammazero  VALUE_AND_POLICY     -8.04381        6.09196      0.366667       13.0667
+================================================================================
+Saved comparison plots to: /home/rajesh/rajesh/research/ltp_pomdp/2_proj_trial/julia_110/BetaZero.jl/results/lightdark/lr0p0005_rounds3_hidden128_heads2/plots/2025-09-08_16-33-14/comparison_plots.png
+Saved comparison results to: /home/rajesh/rajesh/research/ltp_pomdp/2_proj_trial/julia_110/BetaZero.jl/results/lightdark/lr0p0005_rounds3_hidden128_heads2/evaluation/2025-09-08_16-33-15/comparison_results.csv
+Saved detailed results to: /home/rajesh/rajesh/research/ltp_pomdp/2_proj_trial/julia_110/BetaZero.jl/results/lightdark/lr0p0005_rounds3_hidden128_heads2/evaluation/2025-09-08_16-33-15/detailed_results.jld2
+Saved evaluation summary to: /home/rajesh/rajesh/research/ltp_pomdp/2_proj_trial/julia_110/BetaZero.jl/results/lightdark/lr0p0005_rounds3_hidden128_heads2/evaluation/2025-09-08_16-33-15/evaluation_summary.json
+
+Detailed Results Summary:
+
+gammazero:
+  RAW_POLICY:
+    Return: -67.15 ± 8.66
+    Accuracy: 6.7%
+  RAW_VALUE:
+    Return: -21.48 ± 8.27
+    Accuracy: 20.0%
+  VALUE_AND_POLICY:
+    Return: -8.04 ± 6.09
+    Accuracy: 36.7%

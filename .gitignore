@@ -1,0 +1,14 @@
+
+*.bson
+
+*json
+!.vscode/launch.json
+!.vscode/settings.json
+*.png
+*.jld2
+*.csv
+*.gif
+*.pomdpx
+*.out
+*.pdf
+*.DS_Store

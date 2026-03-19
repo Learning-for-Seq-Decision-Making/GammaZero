@@ -1,0 +1,106 @@
+WARNING: both UnicodePlots and Plots export "savefig"; uses of it in module BetaZero must be qualified
+┌ Warning: CUDA runtime library `libcublasLt.so.12` was loaded from a system path, `/usr/local/cuda-12.6/lib64/libcublasLt.so.12`.
+│ This may cause errors.
+│ 
+│ If you're running under a profiler, this situation is expected. Otherwise,
+│ ensure that your library path environment variable (e.g., `PATH` on Windows
+│ or `LD_LIBRARY_PATH` on Linux) does not include CUDA library paths.
+│ 
+│ In any other case, please file an issue.
+└ @ CUDA ~/.julia/packages/CUDA/ja0IX/src/initialization.jl:218
+┌ Warning: CUDA runtime library `libnvJitLink.so.12` was loaded from a system path, `/usr/local/cuda-12.6/lib64/libnvJitLink.so.12`.
+│ This may cause errors.
+│ 
+│ If you're running under a profiler, this situation is expected. Otherwise,
+│ ensure that your library path environment variable (e.g., `PATH` on Windows
+│ or `LD_LIBRARY_PATH` on Linux) does not include CUDA library paths.
+│ 
+│ In any other case, please file an issue.
+└ @ CUDA ~/.julia/packages/CUDA/ja0IX/src/initialization.jl:218
+┌ Warning: CUDA runtime library `libcusparse.so.12` was loaded from a system path, `/usr/local/cuda-12.6/lib64/libcusparse.so.12`.
+│ This may cause errors.
+│ 
+│ If you're running under a profiler, this situation is expected. Otherwise,
+│ ensure that your library path environment variable (e.g., `PATH` on Windows
+│ or `LD_LIBRARY_PATH` on Linux) does not include CUDA library paths.
+│ 
+│ In any other case, please file an issue.
+└ @ CUDA ~/.julia/packages/CUDA/ja0IX/src/initialization.jl:218
+Collecting data (sequential):  20%|████▎                |  ETA: 0:00:07[KCollecting data (sequential):  60%|████████████▋        |  ETA: 0:00:02[KCollecting data (sequential):  70%|██████████████▊      |  ETA: 0:00:01[KCollecting data (sequential): 100%|█████████████████████| Time: 0:00:03[K
+WARNING: both ProgressMeter and DataStructures export "update!"; uses of it in module BetaZero must be qualified
+WARNING: both Optim and Flux export "AdaMax"; uses of it in module BetaZero must be qualified
+WARNING: both Optim and Flux export "Adam"; uses of it in module BetaZero must be qualified
+WARNING: both StatsBase and ParticleFilters export "predict"; uses of it in module BetaZero must be qualified
+WARNING: both UnicodePlots and Plots export "annotate!"; uses of it in module BetaZero must be qualified
+WARNING: both UnicodePlots and Plots export "boxplot"; uses of it in module BetaZero must be qualified
+WARNING: both UnicodePlots and Plots export "boxplot!"; uses of it in module BetaZero must be qualified
+WARNING: both UnicodePlots and Plots export "heatmap"; uses of it in module BetaZero must be qualified
+WARNING: both UnicodePlots and Plots export "histogram"; uses of it in module BetaZero must be qualified
+WARNING: both UnicodePlots and Plots export "hline!"; uses of it in module BetaZero must be qualified
+WARNING: both LinearAlgebra and Plots export "rotate!"; uses of it in module BetaZero must be qualified
+WARNING: both UnicodePlots and Plots export "spy"; uses of it in module BetaZero must be qualified
+WARNING: both UnicodePlots and Plots export "title!"; uses of it in module BetaZero must be qualified
+WARNING: both UnicodePlots and Plots export "vline!"; uses of it in module BetaZero must be qualified
+WARNING: both UnicodePlots and Plots export "xlabel!"; uses of it in module BetaZero must be qualified
+WARNING: both UnicodePlots and Plots export "ylabel!"; uses of it in module BetaZero must be qualified
+WARNING: both UnicodePlots and Plots export "zlabel!"; uses of it in module BetaZero must be qualified
+WARNING: both StatsBase and ParticleFilters export "predict!"; uses of it in module BetaZero must be qualified
+WARNING: both StatsBase and ParticleFilters export "weights"; uses of it in module BetaZero must be qualified
+WARNING: both CUDA and StatsBase export "trim"; uses of it in module BetaZero must be qualified
+WARNING: both DataStructures and Graphs export "complement"; uses of it in module GammaZero must be qualified
+WARNING: both StatsBase and Graphs export "weights"; uses of it in module GammaZero must be qualified
+WARNING: both ProgressMeter and DataStructures export "update!"; uses of it in module GammaZero must be qualified
+ERROR: LoadError: AssertionError: UCB was NaN (q=NaN, c=1.0, ltn=0.0, n=1)
+Stacktrace:
+  [1] best_sanode_UCB(mdp::BeliefMDP{LightDarkPOMDP, ParticleHistoryBeliefUpdater, ParticleHistoryBelief{LightDarkState}, Int64}, tree::BetaZero.MCTS.DPWTree{ParticleHistoryBelief{LightDarkState}, Int64}, snode::Int64, c::Float64)
+    @ BetaZero.MCTS ~/rajesh/research/ltp_pomdp/2_proj_trial/julia_110/BetaZero.jl/submodules/MCTS/src/dpw.jl:197
+  [2] simulate(dpw::DPWPlanner{BeliefMDP{LightDarkPOMDP, ParticleHistoryBeliefUpdater, ParticleHistoryBelief{LightDarkState}, Int64}, ParticleHistoryBelief{LightDarkState}, Int64, Main.GammaZeroEvaluation.var"#4#10"{GNN_Val_Fast, var"#graph_converter#30"}, RandomActionGenerator{Random._GLOBAL_RNG}, BetaZero.MCTS.var"#18#22", Random._GLOBAL_RNG}, snode::Int64, d::Int64)
+    @ BetaZero.MCTS ~/rajesh/research/ltp_pomdp/2_proj_trial/julia_110/BetaZero.jl/submodules/MCTS/src/dpw.jl:122
+  [3] action_info(p::DPWPlanner{BeliefMDP{LightDarkPOMDP, ParticleHistoryBeliefUpdater, ParticleHistoryBelief{LightDarkState}, Int64}, ParticleHistoryBelief{LightDarkState}, Int64, Main.GammaZeroEvaluation.var"#4#10"{GNN_Val_Fast, var"#graph_converter#30"}, RandomActionGenerator{Random._GLOBAL_RNG}, BetaZero.MCTS.var"#18#22", Random._GLOBAL_RNG}, s::ParticleHistoryBelief{LightDarkState}; tree_in_info::Bool, counts_in_info::Bool)
+    @ BetaZero.MCTS ~/rajesh/research/ltp_pomdp/2_proj_trial/julia_110/BetaZero.jl/submodules/MCTS/src/dpw.jl:50
+  [4] action_info
+    @ ~/rajesh/research/ltp_pomdp/2_proj_trial/julia_110/BetaZero.jl/submodules/MCTS/src/dpw.jl:18 [inlined]
+  [5] action(p::DPWPlanner{BeliefMDP{LightDarkPOMDP, ParticleHistoryBeliefUpdater, ParticleHistoryBelief{LightDarkState}, Int64}, ParticleHistoryBelief{LightDarkState}, Int64, Main.GammaZeroEvaluation.var"#4#10"{GNN_Val_Fast, var"#graph_converter#30"}, RandomActionGenerator{Random._GLOBAL_RNG}, BetaZero.MCTS.var"#18#22", Random._GLOBAL_RNG}, s::ParticleHistoryBelief{LightDarkState})
+    @ BetaZero.MCTS ~/rajesh/research/ltp_pomdp/2_proj_trial/julia_110/BetaZero.jl/submodules/MCTS/src/dpw.jl:13
+  [6] evaluate_gammazero_policy(pomdp::LightDarkPOMDP, policy::GammaZeroPolicy{GNN_Val_Fast}, updater::ParticleHistoryBeliefUpdater; n_episodes::Int64, eval_mode::EvalMode, n_mcts_iterations::Int64, exploration_constant::Float64, use_mcts::Bool, max_steps::Int64, verbose::Bool, seed::Nothing, accuracy_fn::var"#27#32")
+    @ Main.GammaZeroEvaluation ~/rajesh/research/ltp_pomdp/2_proj_trial/julia_110/BetaZero.jl/src/gammazero_evaluation.jl:244
+  [7] train_lightdark_gnn_sequential(; use_lightdark_5::Bool, n_collect::Int64, n_epochs::Int64, batch_size::Int64, learning_rate::Float64, n_mcts_iterations_train::Int64, n_mcts_iterations_eval::Int64, n_eval_episodes::Int64, eval_modes::Vector{EvalMode}, save_dir::String, load_pretrained::String, verbose::Bool)
+    @ Main ~/rajesh/research/ltp_pomdp/2_proj_trial/julia_110/BetaZero.jl/scripts/train_lightdark_graph_seq.jl:369
+  [8] train_lightdark_gnn_sequential
+    @ ~/rajesh/research/ltp_pomdp/2_proj_trial/julia_110/BetaZero.jl/scripts/train_lightdark_graph_seq.jl:213 [inlined]
+  [9] run_training(config::TrainingConfig; verbose::Bool)
+    @ Main ~/rajesh/research/ltp_pomdp/2_proj_trial/julia_110/BetaZero.jl/scripts/solver_lightdark_graph_seq.jl:114
+ [10] run_training
+    @ ~/rajesh/research/ltp_pomdp/2_proj_trial/julia_110/BetaZero.jl/scripts/solver_lightdark_graph_seq.jl:95 [inlined]
+ [11] quick_test()
+    @ Main ~/rajesh/research/ltp_pomdp/2_proj_trial/julia_110/BetaZero.jl/scripts/solver_lightdark_graph_seq.jl:139
+ [12] top-level scope
+    @ ~/rajesh/research/ltp_pomdp/2_proj_trial/julia_110/BetaZero.jl/scripts/solver_lightdark_graph_seq.jl:203
+in expression starting at /home/rajesh/rajesh/research/ltp_pomdp/2_proj_trial/julia_110/BetaZero.jl/scripts/solver_lightdark_graph_seq.jl:198
+Running quick test configuration...
+============================================================
+Starting GammaZero Training for LightDark
+============================================================
+Configuration:
+  Problem: LightDark(10)
+  Episodes: 10
+  Epochs: 5
+  Batch size: 4
+  Learning rate: 0.001
+  MCTS iterations (train): 30
+  MCTS iterations (eval): 30
+  Evaluation modes: EvalMode[VALUE_ONLY]
+  Save directory: lightdark_test_results/
+============================================================
+Using LightDark(10)
+Collecting graph data (sequential mode)...
+Collected 212 graph samples
+Created dataloaders with batch size 4
+Training GNN...
+Training GNN for 5 epochs...
+
+============================================================
+FINAL POLICY EVALUATION
+============================================================
+
+Evaluating with mode: VALUE_ONLY

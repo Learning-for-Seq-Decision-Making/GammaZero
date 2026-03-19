@@ -1,0 +1,559 @@
+
+————————————————————————————————————————
+
+ 11.559321 seconds (186.27 M allocations: 9.559 GiB, 8.71% gc time, 43.80% compilation time)
+Epoch: 1	 Loss Train: 0.00066 [0.00012, 0.00053]	 Loss Val: 0.00068 [0.00014, 0.00054]	|	 Sign Acc. Train: 0.54924	 Sign Acc. Val: 0.50480 [Checkpoint]
+Epoch: 3	 Loss Train: 0.00066 [0.00012, 0.00053]	 Loss Val: 0.00068 [0.00014, 0.00054]	|	 Sign Acc. Train: 0.54924	 Sign Acc. Val: 0.50480 [Checkpoint]
+Epoch: 10	 Loss Train: 0.00066 [0.00012, 0.00053]	 Loss Val: 0.00068 [0.00014, 0.00054]	|	 Sign Acc. Train: 0.54924	 Sign Acc. Val: 0.50480 [Checkpoint]
+Epoch: 39	 Loss Train: 0.00066 [0.00012, 0.00053]	 Loss Val: 0.00068 [0.00014, 0.00054]	|	 Sign Acc. Train: 0.54924	 Sign Acc. Val: 0.50480 [Checkpoint]
+Epoch: 43	 Loss Train: 0.00066 [0.00012, 0.00053]	 Loss Val: 0.00068 [0.00014, 0.00054]	|	 Sign Acc. Train: 0.54924	 Sign Acc. Val: 0.50480 [Checkpoint]
+Epoch: 50	 Loss Train: 0.00066 [0.00012, 0.00053]	 Loss Val: 0.00068 [0.00014, 0.00054]	|	 Sign Acc. Train: 0.54924	 Sign Acc. Val: 0.50480
+ 37.995613 seconds (122.45 M allocations: 6.464 GiB, 3.95% gc time, 70.32% compilation time: <1% of which was recompilation)
+Epoch: 43	 Loss Train: 0.00066 [0.00012, 0.00053]	 Loss Val: 0.00068 [0.00014, 0.00054]	|	 Sign Acc. Train: 0.54924	 Sign Acc. Val: 0.50480 [Final network checkpoint]
+
+————————————————————————————————————————
+
+  6.238571 seconds (149.08 M allocations: 7.921 GiB, 5.39% gc time, 7.93% compilation time)
+Epoch: 1	 Loss Train: 0.00067 [0.00013, 0.00053]	 Loss Val: 0.00066 [0.00012, 0.00054]	|	 Sign Acc. Train: 0.57245	 Sign Acc. Val: 0.55490 [Checkpoint]
+Epoch: 2	 Loss Train: 0.00067 [0.00013, 0.00053]	 Loss Val: 0.00066 [0.00012, 0.00054]	|	 Sign Acc. Train: 0.57245	 Sign Acc. Val: 0.55490 [Checkpoint]
+Epoch: 3	 Loss Train: 0.00067 [0.00013, 0.00053]	 Loss Val: 0.00066 [0.00012, 0.00054]	|	 Sign Acc. Train: 0.57245	 Sign Acc. Val: 0.55490 [Checkpoint]
+Epoch: 7	 Loss Train: 0.00067 [0.00013, 0.00053]	 Loss Val: 0.00066 [0.00012, 0.00054]	|	 Sign Acc. Train: 0.57245	 Sign Acc. Val: 0.55490 [Checkpoint]
+Epoch: 14	 Loss Train: 0.00067 [0.00013, 0.00053]	 Loss Val: 0.00066 [0.00012, 0.00054]	|	 Sign Acc. Train: 0.57245	 Sign Acc. Val: 0.55490 [Checkpoint]
+Epoch: 23	 Loss Train: 0.00067 [0.00013, 0.00053]	 Loss Val: 0.00066 [0.00012, 0.00054]	|	 Sign Acc. Train: 0.57245	 Sign Acc. Val: 0.55490 [Checkpoint]
+Epoch: 50	 Loss Train: 0.00067 [0.00013, 0.00053]	 Loss Val: 0.00066 [0.00012, 0.00054]	|	 Sign Acc. Train: 0.57245	 Sign Acc. Val: 0.55490
+  9.647769 seconds (61.84 M allocations: 2.601 GiB, 4.18% gc time)
+Epoch: 23	 Loss Train: 0.00067 [0.00013, 0.00053]	 Loss Val: 0.00066 [0.00012, 0.00054]	|	 Sign Acc. Train: 0.57245	 Sign Acc. Val: 0.55490 [Final network checkpoint]
+
+————————————————————————————————————————
+
+  8.093768 seconds (230.84 M allocations: 10.221 GiB, 5.00% gc time)
+Epoch: 1	 Loss Train: 0.00063 [0.0001, 0.00053]	 Loss Val: 0.00064 [0.0001, 0.00054]	|	 Sign Acc. Train: 0.64069	 Sign Acc. Val: 0.63755 [Checkpoint]
+Epoch: 5	 Loss Train: 0.00063 [0.0001, 0.00053]	 Loss Val: 0.00064 [0.0001, 0.00054]	|	 Sign Acc. Train: 0.64069	 Sign Acc. Val: 0.63755 [Checkpoint]
+Epoch: 11	 Loss Train: 0.00063 [0.0001, 0.00053]	 Loss Val: 0.00064 [0.0001, 0.00054]	|	 Sign Acc. Train: 0.64069	 Sign Acc. Val: 0.63755 [Checkpoint]
+Epoch: 12	 Loss Train: 0.00063 [0.0001, 0.00053]	 Loss Val: 0.00064 [0.0001, 0.00054]	|	 Sign Acc. Train: 0.64069	 Sign Acc. Val: 0.63755 [Checkpoint]
+Epoch: 41	 Loss Train: 0.00063 [0.0001, 0.00053]	 Loss Val: 0.00064 [0.0001, 0.00054]	|	 Sign Acc. Train: 0.64069	 Sign Acc. Val: 0.63755 [Checkpoint]
+Epoch: 50	 Loss Train: 0.00063 [0.0001, 0.00053]	 Loss Val: 0.00064 [0.0001, 0.00054]	|	 Sign Acc. Train: 0.64069	 Sign Acc. Val: 0.63755
+  9.508056 seconds (61.84 M allocations: 2.601 GiB, 4.03% gc time)
+Epoch: 41	 Loss Train: 0.00063 [0.0001, 0.00053]	 Loss Val: 0.00064 [0.0001, 0.00054]	|	 Sign Acc. Train: 0.64069	 Sign Acc. Val: 0.63755 [Final network checkpoint]
+
+————————————————————————————————————————
+
+  5.999635 seconds (159.03 M allocations: 8.506 GiB, 5.64% gc time)
+Epoch: 1	 Loss Train: 0.00066 [0.00013, 0.00053]	 Loss Val: 0.00068 [0.00014, 0.00054]	|	 Sign Acc. Train: 0.56576	 Sign Acc. Val: 0.60835 [Checkpoint]
+Epoch: 2	 Loss Train: 0.00066 [0.00013, 0.00053]	 Loss Val: 0.00068 [0.00014, 0.00054]	|	 Sign Acc. Train: 0.56576	 Sign Acc. Val: 0.60835 [Checkpoint]
+Epoch: 6	 Loss Train: 0.00066 [0.00013, 0.00053]	 Loss Val: 0.00068 [0.00014, 0.00054]	|	 Sign Acc. Train: 0.56576	 Sign Acc. Val: 0.60835 [Checkpoint]
+Epoch: 7	 Loss Train: 0.00066 [0.00013, 0.00053]	 Loss Val: 0.00068 [0.00014, 0.00054]	|	 Sign Acc. Train: 0.56576	 Sign Acc. Val: 0.60835 [Checkpoint]
+Epoch: 18	 Loss Train: 0.00066 [0.00013, 0.00053]	 Loss Val: 0.00068 [0.00014, 0.00054]	|	 Sign Acc. Train: 0.56576	 Sign Acc. Val: 0.60835 [Checkpoint]
+Epoch: 50	 Loss Train: 0.00066 [0.00013, 0.00053]	 Loss Val: 0.00068 [0.00014, 0.00054]	|	 Sign Acc. Train: 0.56576	 Sign Acc. Val: 0.60835
+  9.819260 seconds (61.84 M allocations: 2.601 GiB, 4.00% gc time)
+Epoch: 18	 Loss Train: 0.00066 [0.00013, 0.00053]	 Loss Val: 0.00068 [0.00014, 0.00054]	|	 Sign Acc. Train: 0.56576	 Sign Acc. Val: 0.60835 [Final network checkpoint]
+
+————————————————————————————————————————
+
+  8.066075 seconds (236.83 M allocations: 10.071 GiB, 4.95% gc time)
+Epoch: 1	 Loss Train: 0.00062 [9.0e-5, 0.00053]	 Loss Val: 0.00064 [0.0001, 0.00054]	|	 Sign Acc. Train: 0.60408	 Sign Acc. Val: 0.57090 [Checkpoint]
+Epoch: 3	 Loss Train: 0.00062 [9.0e-5, 0.00053]	 Loss Val: 0.00064 [0.0001, 0.00054]	|	 Sign Acc. Train: 0.60408	 Sign Acc. Val: 0.57090 [Checkpoint]
+Epoch: 28	 Loss Train: 0.00062 [9.0e-5, 0.00053]	 Loss Val: 0.00064 [0.0001, 0.00054]	|	 Sign Acc. Train: 0.60408	 Sign Acc. Val: 0.57090 [Checkpoint]
+Epoch: 42	 Loss Train: 0.00062 [9.0e-5, 0.00053]	 Loss Val: 0.00064 [0.0001, 0.00054]	|	 Sign Acc. Train: 0.60408	 Sign Acc. Val: 0.57090 [Checkpoint]
+Epoch: 50	 Loss Train: 0.00062 [9.0e-5, 0.00053]	 Loss Val: 0.00064 [0.0001, 0.00054]	|	 Sign Acc. Train: 0.60408	 Sign Acc. Val: 0.57090
+  9.674800 seconds (61.84 M allocations: 2.601 GiB, 4.02% gc time)
+Epoch: 42	 Loss Train: 0.00062 [9.0e-5, 0.00053]	 Loss Val: 0.00064 [0.0001, 0.00054]	|	 Sign Acc. Train: 0.60408	 Sign Acc. Val: 0.57090 [Final network checkpoint]
+
+————————————————————————————————————————
+
+  7.469389 seconds (206.95 M allocations: 9.675 GiB, 5.54% gc time)
+Epoch: 1	 Loss Train: 0.00064 [0.00011, 0.00053]	 Loss Val: 0.00065 [0.00012, 0.00054]	|	 Sign Acc. Train: 0.69428	 Sign Acc. Val: 0.63990 [Checkpoint]
+Epoch: 3	 Loss Train: 0.00064 [0.00011, 0.00053]	 Loss Val: 0.00065 [0.00012, 0.00054]	|	 Sign Acc. Train: 0.69428	 Sign Acc. Val: 0.63990 [Checkpoint]
+Epoch: 50	 Loss Train: 0.00064 [0.00011, 0.00053]	 Loss Val: 0.00065 [0.00012, 0.00054]	|	 Sign Acc. Train: 0.69428	 Sign Acc. Val: 0.63990
+  9.893921 seconds (61.84 M allocations: 2.601 GiB, 4.06% gc time)
+Epoch: 3	 Loss Train: 0.00064 [0.00011, 0.00053]	 Loss Val: 0.00065 [0.00012, 0.00054]	|	 Sign Acc. Train: 0.69428	 Sign Acc. Val: 0.63990 [Final network checkpoint]
+
+————————————————————————————————————————
+
+  7.304785 seconds (207.70 M allocations: 9.565 GiB, 5.05% gc time)
+Epoch: 1	 Loss Train: 0.00065 [0.00012, 0.00053]	 Loss Val: 0.00064 [0.0001, 0.00054]	|	 Sign Acc. Train: 0.65722	 Sign Acc. Val: 0.64865 [Checkpoint]
+Epoch: 2	 Loss Train: 0.00065 [0.00012, 0.00053]	 Loss Val: 0.00064 [0.0001, 0.00054]	|	 Sign Acc. Train: 0.65722	 Sign Acc. Val: 0.64865 [Checkpoint]
+Epoch: 3	 Loss Train: 0.00065 [0.00012, 0.00053]	 Loss Val: 0.00064 [0.0001, 0.00054]	|	 Sign Acc. Train: 0.65722	 Sign Acc. Val: 0.64865 [Checkpoint]
+Epoch: 4	 Loss Train: 0.00065 [0.00012, 0.00053]	 Loss Val: 0.00064 [0.0001, 0.00054]	|	 Sign Acc. Train: 0.65722	 Sign Acc. Val: 0.64865 [Checkpoint]
+Epoch: 12	 Loss Train: 0.00065 [0.00012, 0.00053]	 Loss Val: 0.00064 [0.0001, 0.00054]	|	 Sign Acc. Train: 0.65722	 Sign Acc. Val: 0.64865 [Checkpoint]
+Epoch: 35	 Loss Train: 0.00065 [0.00012, 0.00053]	 Loss Val: 0.00064 [0.0001, 0.00054]	|	 Sign Acc. Train: 0.65722	 Sign Acc. Val: 0.64865 [Checkpoint]
+Epoch: 50	 Loss Train: 0.00065 [0.00012, 0.00053]	 Loss Val: 0.00064 [0.0001, 0.00054]	|	 Sign Acc. Train: 0.65722	 Sign Acc. Val: 0.64865
+ 10.211456 seconds (61.84 M allocations: 2.601 GiB, 3.95% gc time)
+Epoch: 35	 Loss Train: 0.00065 [0.00012, 0.00053]	 Loss Val: 0.00064 [0.0001, 0.00054]	|	 Sign Acc. Train: 0.65722	 Sign Acc. Val: 0.64865 [Final network checkpoint]
+
+————————————————————————————————————————
+
+  5.826274 seconds (151.00 M allocations: 8.247 GiB, 5.70% gc time)
+Epoch: 1	 Loss Train: 0.00069 [0.00015, 0.00053]	 Loss Val: 0.00067 [0.00014, 0.00054]	|	 Sign Acc. Train: 0.52530	 Sign Acc. Val: 0.53965 [Checkpoint]
+Epoch: 4	 Loss Train: 0.00069 [0.00015, 0.00053]	 Loss Val: 0.00067 [0.00014, 0.00054]	|	 Sign Acc. Train: 0.52530	 Sign Acc. Val: 0.53965 [Checkpoint]
+Epoch: 29	 Loss Train: 0.00069 [0.00015, 0.00053]	 Loss Val: 0.00067 [0.00014, 0.00054]	|	 Sign Acc. Train: 0.52530	 Sign Acc. Val: 0.53965 [Checkpoint]
+Epoch: 50	 Loss Train: 0.00069 [0.00015, 0.00053]	 Loss Val: 0.00067 [0.00014, 0.00054]	|	 Sign Acc. Train: 0.52530	 Sign Acc. Val: 0.53965
+  9.937469 seconds (61.84 M allocations: 2.601 GiB, 4.09% gc time)
+Epoch: 29	 Loss Train: 0.00069 [0.00015, 0.00053]	 Loss Val: 0.00067 [0.00014, 0.00054]	|	 Sign Acc. Train: 0.52530	 Sign Acc. Val: 0.53965 [Final network checkpoint]
+
+————————————————————————————————————————
+
+  7.981222 seconds (227.02 M allocations: 10.076 GiB, 5.17% gc time)
+Epoch: 1	 Loss Train: 0.00063 [0.0001, 0.00053]	 Loss Val: 0.00065 [0.00011, 0.00054]	|	 Sign Acc. Train: 0.70484	 Sign Acc. Val: 0.68650 [Checkpoint]
+Epoch: 5	 Loss Train: 0.00063 [0.0001, 0.00053]	 Loss Val: 0.00065 [0.00011, 0.00054]	|	 Sign Acc. Train: 0.70484	 Sign Acc. Val: 0.68650 [Checkpoint]
+Epoch: 15	 Loss Train: 0.00063 [0.0001, 0.00053]	 Loss Val: 0.00065 [0.00011, 0.00054]	|	 Sign Acc. Train: 0.70484	 Sign Acc. Val: 0.68650 [Checkpoint]
+Epoch: 19	 Loss Train: 0.00063 [0.0001, 0.00053]	 Loss Val: 0.00064 [0.00011, 0.00054]	|	 Sign Acc. Train: 0.70484	 Sign Acc. Val: 0.68650 [Checkpoint]
+Epoch: 50	 Loss Train: 0.00063 [0.0001, 0.00053]	 Loss Val: 0.00065 [0.00011, 0.00054]	|	 Sign Acc. Train: 0.70484	 Sign Acc. Val: 0.68650
+  9.615444 seconds (61.84 M allocations: 2.601 GiB, 4.06% gc time)
+Epoch: 19	 Loss Train: 0.00063 [0.0001, 0.00053]	 Loss Val: 0.00064 [0.00011, 0.00054]	|	 Sign Acc. Train: 0.70484	 Sign Acc. Val: 0.68650 [Final network checkpoint]
+
+————————————————————————————————————————
+
+  5.372372 seconds (143.61 M allocations: 7.714 GiB, 5.24% gc time)
+Epoch: 1	 Loss Train: 0.00069 [0.00016, 0.00053]	 Loss Val: 0.00068 [0.00014, 0.00054]	|	 Sign Acc. Train: 0.53390	 Sign Acc. Val: 0.54060 [Checkpoint]
+Epoch: 18	 Loss Train: 0.00069 [0.00016, 0.00053]	 Loss Val: 0.00068 [0.00014, 0.00054]	|	 Sign Acc. Train: 0.53390	 Sign Acc. Val: 0.54060 [Checkpoint]
+Epoch: 31	 Loss Train: 0.00069 [0.00016, 0.00053]	 Loss Val: 0.00068 [0.00014, 0.00054]	|	 Sign Acc. Train: 0.53390	 Sign Acc. Val: 0.54060 [Checkpoint]
+Epoch: 50	 Loss Train: 0.00069 [0.00016, 0.00053]	 Loss Val: 0.00068 [0.00014, 0.00054]	|	 Sign Acc. Train: 0.53390	 Sign Acc. Val: 0.54060
+ 10.077998 seconds (61.84 M allocations: 2.601 GiB, 4.02% gc time)
+Epoch: 31	 Loss Train: 0.00069 [0.00016, 0.00053]	 Loss Val: 0.00068 [0.00014, 0.00054]	|	 Sign Acc. Train: 0.53390	 Sign Acc. Val: 0.54060 [Final network checkpoint]
+
+————————————————————————————————————————
+
+  7.940727 seconds (232.57 M allocations: 10.191 GiB, 4.91% gc time)
+Epoch: 1	 Loss Train: 0.00063 [0.0001, 0.00053]	 Loss Val: 0.00064 [0.0001, 0.00054]	|	 Sign Acc. Train: 0.61565	 Sign Acc. Val: 0.62050 [Checkpoint]
+Epoch: 2	 Loss Train: 0.00063 [0.0001, 0.00053]	 Loss Val: 0.00064 [0.0001, 0.00054]	|	 Sign Acc. Train: 0.61565	 Sign Acc. Val: 0.62050 [Checkpoint]
+Epoch: 8	 Loss Train: 0.00063 [0.0001, 0.00053]	 Loss Val: 0.00064 [0.0001, 0.00054]	|	 Sign Acc. Train: 0.61565	 Sign Acc. Val: 0.62050 [Checkpoint]
+Epoch: 19	 Loss Train: 0.00063 [0.0001, 0.00053]	 Loss Val: 0.00064 [0.0001, 0.00054]	|	 Sign Acc. Train: 0.61565	 Sign Acc. Val: 0.62050 [Checkpoint]
+Epoch: 23	 Loss Train: 0.00063 [0.0001, 0.00053]	 Loss Val: 0.00064 [0.0001, 0.00054]	|	 Sign Acc. Train: 0.61565	 Sign Acc. Val: 0.62050 [Checkpoint]
+Epoch: 25	 Loss Train: 0.00063 [0.0001, 0.00053]	 Loss Val: 0.00064 [0.0001, 0.00054]	|	 Sign Acc. Train: 0.61565	 Sign Acc. Val: 0.62050 [Checkpoint]
+Epoch: 50	 Loss Train: 0.00063 [0.0001, 0.00053]	 Loss Val: 0.00064 [0.0001, 0.00054]	|	 Sign Acc. Train: 0.61565	 Sign Acc. Val: 0.62050
+  9.398593 seconds (61.84 M allocations: 2.601 GiB, 4.07% gc time)
+Epoch: 25	 Loss Train: 0.00063 [0.0001, 0.00053]	 Loss Val: 0.00064 [0.0001, 0.00054]	|	 Sign Acc. Train: 0.61565	 Sign Acc. Val: 0.62050 [Final network checkpoint]
+
+————————————————————————————————————————
+
+  7.135865 seconds (198.69 M allocations: 9.886 GiB, 5.02% gc time)
+Epoch: 1	 Loss Train: 0.00066 [0.00012, 0.00053]	 Loss Val: 0.00064 [0.00011, 0.00054]	|	 Sign Acc. Train: 0.67122	 Sign Acc. Val: 0.68385 [Checkpoint]
+Epoch: 9	 Loss Train: 0.00066 [0.00012, 0.00053]	 Loss Val: 0.00064 [0.00011, 0.00054]	|	 Sign Acc. Train: 0.67122	 Sign Acc. Val: 0.68385 [Checkpoint]
+Epoch: 10	 Loss Train: 0.00066 [0.00012, 0.00053]	 Loss Val: 0.00064 [0.00011, 0.00054]	|	 Sign Acc. Train: 0.67122	 Sign Acc. Val: 0.68385 [Checkpoint]
+Epoch: 50	 Loss Train: 0.00066 [0.00012, 0.00053]	 Loss Val: 0.00064 [0.00011, 0.00054]	|	 Sign Acc. Train: 0.67122	 Sign Acc. Val: 0.68385
+  9.387800 seconds (61.84 M allocations: 2.601 GiB, 4.08% gc time)
+Epoch: 10	 Loss Train: 0.00066 [0.00012, 0.00053]	 Loss Val: 0.00064 [0.00011, 0.00054]	|	 Sign Acc. Train: 0.67122	 Sign Acc. Val: 0.68385 [Final network checkpoint]
+
+————————————————————————————————————————
+
+  5.832630 seconds (159.68 M allocations: 8.472 GiB, 5.07% gc time)
+Epoch: 1	 Loss Train: 0.00067 [0.00014, 0.00053]	 Loss Val: 0.00069 [0.00015, 0.00054]	|	 Sign Acc. Train: 0.63515	 Sign Acc. Val: 0.61140 [Checkpoint]
+Epoch: 2	 Loss Train: 0.00067 [0.00014, 0.00053]	 Loss Val: 0.00069 [0.00015, 0.00054]	|	 Sign Acc. Train: 0.63515	 Sign Acc. Val: 0.61140 [Checkpoint]
+Epoch: 6	 Loss Train: 0.00067 [0.00014, 0.00053]	 Loss Val: 0.00069 [0.00015, 0.00054]	|	 Sign Acc. Train: 0.63515	 Sign Acc. Val: 0.61140 [Checkpoint]
+Epoch: 14	 Loss Train: 0.00067 [0.00014, 0.00053]	 Loss Val: 0.00069 [0.00015, 0.00054]	|	 Sign Acc. Train: 0.63515	 Sign Acc. Val: 0.61140 [Checkpoint]
+Epoch: 50	 Loss Train: 0.00067 [0.00014, 0.00053]	 Loss Val: 0.00069 [0.00015, 0.00054]	|	 Sign Acc. Train: 0.63515	 Sign Acc. Val: 0.61140
+  9.631530 seconds (61.84 M allocations: 2.601 GiB, 4.13% gc time)
+Epoch: 14	 Loss Train: 0.00067 [0.00014, 0.00053]	 Loss Val: 0.00069 [0.00015, 0.00054]	|	 Sign Acc. Train: 0.63515	 Sign Acc. Val: 0.61140 [Final network checkpoint]
+
+————————————————————————————————————————
+
+  7.657804 seconds (209.97 M allocations: 9.836 GiB, 5.53% gc time)
+Epoch: 1	 Loss Train: 0.00064 [0.00011, 0.00053]	 Loss Val: 0.00064 [0.0001, 0.00054]	|	 Sign Acc. Train: 0.75581	 Sign Acc. Val: 0.79065 [Checkpoint]
+Epoch: 8	 Loss Train: 0.00064 [0.00011, 0.00053]	 Loss Val: 0.00064 [0.0001, 0.00054]	|	 Sign Acc. Train: 0.75581	 Sign Acc. Val: 0.79065 [Checkpoint]
+Epoch: 48	 Loss Train: 0.00064 [0.00011, 0.00053]	 Loss Val: 0.00064 [0.0001, 0.00054]	|	 Sign Acc. Train: 0.75581	 Sign Acc. Val: 0.79065 [Checkpoint]
+Epoch: 50	 Loss Train: 0.00064 [0.00011, 0.00053]	 Loss Val: 0.00064 [0.0001, 0.00054]	|	 Sign Acc. Train: 0.75581	 Sign Acc. Val: 0.79065
+ 10.299981 seconds (61.84 M allocations: 2.601 GiB, 3.91% gc time)
+Epoch: 48	 Loss Train: 0.00064 [0.00011, 0.00053]	 Loss Val: 0.00064 [0.0001, 0.00054]	|	 Sign Acc. Train: 0.75581	 Sign Acc. Val: 0.79065 [Final network checkpoint]
+
+————————————————————————————————————————
+
+  6.931156 seconds (189.67 M allocations: 9.103 GiB, 5.44% gc time)
+Epoch: 1	 Loss Train: 0.00065 [0.00012, 0.00053]	 Loss Val: 0.00067 [0.00013, 0.00054]	|	 Sign Acc. Train: 0.58467	 Sign Acc. Val: 0.53930 [Checkpoint]
+Epoch: 50	 Loss Train: 0.00065 [0.00012, 0.00053]	 Loss Val: 0.00067 [0.00013, 0.00054]	|	 Sign Acc. Train: 0.58467	 Sign Acc. Val: 0.53930
+ 10.379699 seconds (61.84 M allocations: 2.601 GiB, 3.99% gc time)
+Epoch: 1	 Loss Train: 0.00065 [0.00012, 0.00053]	 Loss Val: 0.00067 [0.00013, 0.00054]	|	 Sign Acc. Train: 0.58467	 Sign Acc. Val: 0.53930 [Final network checkpoint]
+
+————————————————————————————————————————
+
+  6.292391 seconds (166.88 M allocations: 8.785 GiB, 5.67% gc time)
+Epoch: 1	 Loss Train: 0.00067 [0.00013, 0.00053]	 Loss Val: 0.00069 [0.00015, 0.00054]	|	 Sign Acc. Train: 0.63489	 Sign Acc. Val: 0.62220 [Checkpoint]
+Epoch: 8	 Loss Train: 0.00067 [0.00013, 0.00053]	 Loss Val: 0.00069 [0.00015, 0.00054]	|	 Sign Acc. Train: 0.63489	 Sign Acc. Val: 0.62220 [Checkpoint]
+Epoch: 26	 Loss Train: 0.00067 [0.00013, 0.00053]	 Loss Val: 0.00069 [0.00015, 0.00054]	|	 Sign Acc. Train: 0.63489	 Sign Acc. Val: 0.62220 [Checkpoint]
+Epoch: 50	 Loss Train: 0.00067 [0.00013, 0.00053]	 Loss Val: 0.00069 [0.00015, 0.00054]	|	 Sign Acc. Train: 0.63489	 Sign Acc. Val: 0.62220
+Epoch: 50	 Loss Train: 0.00067 [0.00013, 0.00053]	 Loss Val: 0.00069 [0.00015, 0.00054]	|	 Sign Acc. Train: 0.63489	 Sign Acc. Val: 0.62220 [Checkpoint]
+  9.914564 seconds (61.84 M allocations: 2.601 GiB, 4.08% gc time)
+Epoch: 50	 Loss Train: 0.00067 [0.00013, 0.00053]	 Loss Val: 0.00069 [0.00015, 0.00054]	|	 Sign Acc. Train: 0.63489	 Sign Acc. Val: 0.62220 [Final network checkpoint]
+
+————————————————————————————————————————
+
+  5.962982 seconds (157.76 M allocations: 8.363 GiB, 5.71% gc time)
+Epoch: 1	 Loss Train: 0.00067 [0.00014, 0.00053]	 Loss Val: 0.00071 [0.00016, 0.00054]	|	 Sign Acc. Train: 0.57795	 Sign Acc. Val: 0.63715 [Checkpoint]
+Epoch: 5	 Loss Train: 0.00067 [0.00014, 0.00053]	 Loss Val: 0.00071 [0.00016, 0.00054]	|	 Sign Acc. Train: 0.57795	 Sign Acc. Val: 0.63715 [Checkpoint]
+Epoch: 50	 Loss Train: 0.00067 [0.00014, 0.00053]	 Loss Val: 0.00071 [0.00016, 0.00054]	|	 Sign Acc. Train: 0.57795	 Sign Acc. Val: 0.63715
+ 10.462836 seconds (61.84 M allocations: 2.601 GiB, 3.99% gc time)
+Epoch: 5	 Loss Train: 0.00067 [0.00014, 0.00053]	 Loss Val: 0.00071 [0.00016, 0.00054]	|	 Sign Acc. Train: 0.57795	 Sign Acc. Val: 0.63715 [Final network checkpoint]
+
+————————————————————————————————————————
+
+  6.948763 seconds (187.51 M allocations: 9.387 GiB, 5.59% gc time)
+Epoch: 1	 Loss Train: 0.00066 [0.00012, 0.00053]	 Loss Val: 0.00066 [0.00012, 0.00054]	|	 Sign Acc. Train: 0.62681	 Sign Acc. Val: 0.63835 [Checkpoint]
+Epoch: 5	 Loss Train: 0.00066 [0.00012, 0.00053]	 Loss Val: 0.00066 [0.00012, 0.00054]	|	 Sign Acc. Train: 0.62681	 Sign Acc. Val: 0.63835 [Checkpoint]
+Epoch: 21	 Loss Train: 0.00066 [0.00012, 0.00053]	 Loss Val: 0.00066 [0.00012, 0.00054]	|	 Sign Acc. Train: 0.62681	 Sign Acc. Val: 0.63835 [Checkpoint]
+Epoch: 50	 Loss Train: 0.00066 [0.00012, 0.00053]	 Loss Val: 0.00066 [0.00012, 0.00054]	|	 Sign Acc. Train: 0.62681	 Sign Acc. Val: 0.63835
+  9.853861 seconds (61.84 M allocations: 2.601 GiB, 4.11% gc time)
+Epoch: 21	 Loss Train: 0.00066 [0.00012, 0.00053]	 Loss Val: 0.00066 [0.00012, 0.00054]	|	 Sign Acc. Train: 0.62681	 Sign Acc. Val: 0.63835 [Final network checkpoint]
+
+————————————————————————————————————————
+
+  6.671718 seconds (181.10 M allocations: 9.034 GiB, 5.48% gc time)
+Epoch: 1	 Loss Train: 0.00066 [0.00013, 0.00053]	 Loss Val: 0.00066 [0.00012, 0.00054]	|	 Sign Acc. Train: 0.61803	 Sign Acc. Val: 0.66490 [Checkpoint]
+Epoch: 7	 Loss Train: 0.00066 [0.00013, 0.00053]	 Loss Val: 0.00066 [0.00012, 0.00054]	|	 Sign Acc. Train: 0.61803	 Sign Acc. Val: 0.66490 [Checkpoint]
+Epoch: 49	 Loss Train: 0.00066 [0.00013, 0.00053]	 Loss Val: 0.00066 [0.00012, 0.00054]	|	 Sign Acc. Train: 0.61803	 Sign Acc. Val: 0.66490 [Checkpoint]
+Epoch: 50	 Loss Train: 0.00066 [0.00013, 0.00053]	 Loss Val: 0.00066 [0.00012, 0.00054]	|	 Sign Acc. Train: 0.61803	 Sign Acc. Val: 0.66490
+  9.909879 seconds (61.84 M allocations: 2.601 GiB, 4.08% gc time)
+Epoch: 49	 Loss Train: 0.00066 [0.00013, 0.00053]	 Loss Val: 0.00066 [0.00012, 0.00054]	|	 Sign Acc. Train: 0.61803	 Sign Acc. Val: 0.66490 [Final network checkpoint]
+
+————————————————————————————————————————
+
+  7.220040 seconds (195.10 M allocations: 9.606 GiB, 5.58% gc time)
+Epoch: 1	 Loss Train: 0.00065 [0.00012, 0.00053]	 Loss Val: 0.00066 [0.00012, 0.00054]	|	 Sign Acc. Train: 0.58888	 Sign Acc. Val: 0.62730 [Checkpoint]
+Epoch: 4	 Loss Train: 0.00065 [0.00012, 0.00053]	 Loss Val: 0.00066 [0.00012, 0.00054]	|	 Sign Acc. Train: 0.58888	 Sign Acc. Val: 0.62730 [Checkpoint]
+Epoch: 5	 Loss Train: 0.00065 [0.00012, 0.00053]	 Loss Val: 0.00066 [0.00012, 0.00054]	|	 Sign Acc. Train: 0.58888	 Sign Acc. Val: 0.62730 [Checkpoint]
+Epoch: 7	 Loss Train: 0.00065 [0.00012, 0.00053]	 Loss Val: 0.00066 [0.00012, 0.00054]	|	 Sign Acc. Train: 0.58888	 Sign Acc. Val: 0.62730 [Checkpoint]
+Epoch: 24	 Loss Train: 0.00065 [0.00012, 0.00053]	 Loss Val: 0.00066 [0.00012, 0.00054]	|	 Sign Acc. Train: 0.58888	 Sign Acc. Val: 0.62730 [Checkpoint]
+Epoch: 50	 Loss Train: 0.00065 [0.00012, 0.00053]	 Loss Val: 0.00066 [0.00012, 0.00054]	|	 Sign Acc. Train: 0.58888	 Sign Acc. Val: 0.62730
+ 10.042635 seconds (61.84 M allocations: 2.601 GiB, 3.97% gc time)
+Epoch: 24	 Loss Train: 0.00065 [0.00012, 0.00053]	 Loss Val: 0.00066 [0.00012, 0.00054]	|	 Sign Acc. Train: 0.58888	 Sign Acc. Val: 0.62730 [Final network checkpoint]
+
+————————————————————————————————————————
+
+  5.221118 seconds (136.70 M allocations: 7.984 GiB, 5.37% gc time)
+Epoch: 1	 Loss Train: 0.00069 [0.00016, 0.00053]	 Loss Val: 0.00071 [0.00018, 0.00054]	|	 Sign Acc. Train: 0.37038	 Sign Acc. Val: 0.43900 [Checkpoint]
+Epoch: 7	 Loss Train: 0.00069 [0.00016, 0.00053]	 Loss Val: 0.00071 [0.00018, 0.00054]	|	 Sign Acc. Train: 0.37038	 Sign Acc. Val: 0.43900 [Checkpoint]
+Epoch: 40	 Loss Train: 0.00069 [0.00016, 0.00053]	 Loss Val: 0.00071 [0.00018, 0.00054]	|	 Sign Acc. Train: 0.37038	 Sign Acc. Val: 0.43900 [Checkpoint]
+Epoch: 50	 Loss Train: 0.00069 [0.00016, 0.00053]	 Loss Val: 0.00071 [0.00018, 0.00054]	|	 Sign Acc. Train: 0.37038	 Sign Acc. Val: 0.43900
+Epoch: 50	 Loss Train: 0.00069 [0.00016, 0.00053]	 Loss Val: 0.00071 [0.00018, 0.00054]	|	 Sign Acc. Train: 0.37038	 Sign Acc. Val: 0.43900 [Checkpoint]
+  9.328337 seconds (61.83 M allocations: 2.601 GiB, 4.07% gc time)
+Epoch: 50	 Loss Train: 0.00069 [0.00016, 0.00053]	 Loss Val: 0.00071 [0.00018, 0.00054]	|	 Sign Acc. Train: 0.37038	 Sign Acc. Val: 0.43900 [Final network checkpoint]
+
+————————————————————————————————————————
+
+ 13.591798 seconds (407.41 M allocations: 15.050 GiB, 4.46% gc time)
+Epoch: 1	 Loss Train: 0.00058 [5.0e-5, 0.00053]	 Loss Val: 0.0006 [5.0e-5, 0.00054]	|	 Sign Acc. Train: 0.86965	 Sign Acc. Val: 0.87565 [Checkpoint]
+Epoch: 2	 Loss Train: 0.00058 [5.0e-5, 0.00053]	 Loss Val: 0.0006 [5.0e-5, 0.00054]	|	 Sign Acc. Train: 0.86965	 Sign Acc. Val: 0.87565 [Checkpoint]
+Epoch: 3	 Loss Train: 0.00058 [5.0e-5, 0.00053]	 Loss Val: 0.0006 [5.0e-5, 0.00054]	|	 Sign Acc. Train: 0.86965	 Sign Acc. Val: 0.87565 [Checkpoint]
+Epoch: 41	 Loss Train: 0.00058 [5.0e-5, 0.00053]	 Loss Val: 0.0006 [5.0e-5, 0.00054]	|	 Sign Acc. Train: 0.86965	 Sign Acc. Val: 0.87565 [Checkpoint]
+Epoch: 50	 Loss Train: 0.00058 [5.0e-5, 0.00053]	 Loss Val: 0.0006 [5.0e-5, 0.00054]	|	 Sign Acc. Train: 0.86965	 Sign Acc. Val: 0.87565
+  9.628611 seconds (61.84 M allocations: 2.601 GiB, 4.12% gc time)
+Epoch: 41	 Loss Train: 0.00058 [5.0e-5, 0.00053]	 Loss Val: 0.0006 [5.0e-5, 0.00054]	|	 Sign Acc. Train: 0.86965	 Sign Acc. Val: 0.87565 [Final network checkpoint]
+
+————————————————————————————————————————
+
+  6.380515 seconds (175.63 M allocations: 9.104 GiB, 5.21% gc time)
+Epoch: 1	 Loss Train: 0.00067 [0.00013, 0.00053]	 Loss Val: 0.00068 [0.00014, 0.00054]	|	 Sign Acc. Train: 0.64890	 Sign Acc. Val: 0.68875 [Checkpoint]
+Epoch: 2	 Loss Train: 0.00066 [0.00013, 0.00053]	 Loss Val: 0.00068 [0.00014, 0.00054]	|	 Sign Acc. Train: 0.64890	 Sign Acc. Val: 0.68875 [Checkpoint]
+Epoch: 4	 Loss Train: 0.00067 [0.00013, 0.00053]	 Loss Val: 0.00068 [0.00014, 0.00054]	|	 Sign Acc. Train: 0.64890	 Sign Acc. Val: 0.68875 [Checkpoint]
+Epoch: 50	 Loss Train: 0.00067 [0.00013, 0.00053]	 Loss Val: 0.00068 [0.00014, 0.00054]	|	 Sign Acc. Train: 0.64890	 Sign Acc. Val: 0.68875
+  9.666836 seconds (61.84 M allocations: 2.601 GiB, 4.04% gc time)
+Epoch: 4	 Loss Train: 0.00067 [0.00013, 0.00053]	 Loss Val: 0.00068 [0.00014, 0.00054]	|	 Sign Acc. Train: 0.64890	 Sign Acc. Val: 0.68875 [Final network checkpoint]
+
+————————————————————————————————————————
+
+  7.494913 seconds (206.04 M allocations: 9.786 GiB, 5.35% gc time)
+Epoch: 1	 Loss Train: 0.00065 [0.00012, 0.00053]	 Loss Val: 0.00065 [0.00011, 0.00054]	|	 Sign Acc. Train: 0.64079	 Sign Acc. Val: 0.61835 [Checkpoint]
+Epoch: 5	 Loss Train: 0.00065 [0.00012, 0.00053]	 Loss Val: 0.00065 [0.00011, 0.00054]	|	 Sign Acc. Train: 0.64079	 Sign Acc. Val: 0.61835 [Checkpoint]
+Epoch: 6	 Loss Train: 0.00065 [0.00012, 0.00053]	 Loss Val: 0.00065 [0.00011, 0.00054]	|	 Sign Acc. Train: 0.64079	 Sign Acc. Val: 0.61835 [Checkpoint]
+Epoch: 7	 Loss Train: 0.00065 [0.00012, 0.00053]	 Loss Val: 0.00065 [0.00011, 0.00054]	|	 Sign Acc. Train: 0.64079	 Sign Acc. Val: 0.61835 [Checkpoint]
+Epoch: 27	 Loss Train: 0.00065 [0.00012, 0.00053]	 Loss Val: 0.00065 [0.00011, 0.00054]	|	 Sign Acc. Train: 0.64079	 Sign Acc. Val: 0.61835 [Checkpoint]
+Epoch: 50	 Loss Train: 0.00065 [0.00012, 0.00053]	 Loss Val: 0.00065 [0.00011, 0.00054]	|	 Sign Acc. Train: 0.64079	 Sign Acc. Val: 0.61835
+ 10.124482 seconds (61.84 M allocations: 2.601 GiB, 3.96% gc time)
+Epoch: 27	 Loss Train: 0.00065 [0.00012, 0.00053]	 Loss Val: 0.00065 [0.00011, 0.00054]	|	 Sign Acc. Train: 0.64079	 Sign Acc. Val: 0.61835 [Final network checkpoint]
+
+————————————————————————————————————————
+
+  5.834500 seconds (155.16 M allocations: 8.510 GiB, 5.41% gc time)
+Epoch: 1	 Loss Train: 0.00068 [0.00015, 0.00053]	 Loss Val: 0.00068 [0.00015, 0.00054]	|	 Sign Acc. Train: 0.47398	 Sign Acc. Val: 0.43525 [Checkpoint]
+Epoch: 2	 Loss Train: 0.00068 [0.00015, 0.00053]	 Loss Val: 0.00068 [0.00015, 0.00054]	|	 Sign Acc. Train: 0.47398	 Sign Acc. Val: 0.43525 [Checkpoint]
+Epoch: 4	 Loss Train: 0.00068 [0.00015, 0.00053]	 Loss Val: 0.00068 [0.00015, 0.00054]	|	 Sign Acc. Train: 0.47398	 Sign Acc. Val: 0.43525 [Checkpoint]
+Epoch: 7	 Loss Train: 0.00068 [0.00015, 0.00053]	 Loss Val: 0.00068 [0.00015, 0.00054]	|	 Sign Acc. Train: 0.47398	 Sign Acc. Val: 0.43525 [Checkpoint]
+Epoch: 13	 Loss Train: 0.00068 [0.00015, 0.00053]	 Loss Val: 0.00068 [0.00015, 0.00054]	|	 Sign Acc. Train: 0.47398	 Sign Acc. Val: 0.43525 [Checkpoint]
+Epoch: 20	 Loss Train: 0.00068 [0.00015, 0.00053]	 Loss Val: 0.00068 [0.00015, 0.00054]	|	 Sign Acc. Train: 0.47398	 Sign Acc. Val: 0.43525 [Checkpoint]
+Epoch: 50	 Loss Train: 0.00068 [0.00015, 0.00053]	 Loss Val: 0.00068 [0.00015, 0.00054]	|	 Sign Acc. Train: 0.47398	 Sign Acc. Val: 0.43525
+  9.617371 seconds (61.83 M allocations: 2.601 GiB, 4.01% gc time)
+Epoch: 20	 Loss Train: 0.00068 [0.00015, 0.00053]	 Loss Val: 0.00068 [0.00015, 0.00054]	|	 Sign Acc. Train: 0.47398	 Sign Acc. Val: 0.43525 [Final network checkpoint]
+
+————————————————————————————————————————
+
+  8.845537 seconds (256.72 M allocations: 11.058 GiB, 5.02% gc time)
+Epoch: 1	 Loss Train: 0.00062 [9.0e-5, 0.00053]	 Loss Val: 0.00062 [8.0e-5, 0.00054]	|	 Sign Acc. Train: 0.70168	 Sign Acc. Val: 0.69505 [Checkpoint]
+Epoch: 3	 Loss Train: 0.00062 [9.0e-5, 0.00053]	 Loss Val: 0.00062 [8.0e-5, 0.00054]	|	 Sign Acc. Train: 0.70168	 Sign Acc. Val: 0.69505 [Checkpoint]
+Epoch: 5	 Loss Train: 0.00062 [9.0e-5, 0.00053]	 Loss Val: 0.00062 [8.0e-5, 0.00054]	|	 Sign Acc. Train: 0.70168	 Sign Acc. Val: 0.69505 [Checkpoint]
+Epoch: 25	 Loss Train: 0.00062 [9.0e-5, 0.00053]	 Loss Val: 0.00062 [8.0e-5, 0.00054]	|	 Sign Acc. Train: 0.70168	 Sign Acc. Val: 0.69505 [Checkpoint]
+Epoch: 50	 Loss Train: 0.00062 [9.0e-5, 0.00053]	 Loss Val: 0.00062 [8.0e-5, 0.00054]	|	 Sign Acc. Train: 0.70168	 Sign Acc. Val: 0.69505
+  9.682257 seconds (61.84 M allocations: 2.601 GiB, 4.11% gc time)
+Epoch: 25	 Loss Train: 0.00062 [9.0e-5, 0.00053]	 Loss Val: 0.00062 [8.0e-5, 0.00054]	|	 Sign Acc. Train: 0.70168	 Sign Acc. Val: 0.69505 [Final network checkpoint]
+
+————————————————————————————————————————
+
+  6.413120 seconds (174.13 M allocations: 8.824 GiB, 5.46% gc time)
+Epoch: 1	 Loss Train: 0.00067 [0.00013, 0.00053]	 Loss Val: 0.00067 [0.00013, 0.00054]	|	 Sign Acc. Train: 0.54264	 Sign Acc. Val: 0.49440 [Checkpoint]
+Epoch: 2	 Loss Train: 0.00067 [0.00013, 0.00053]	 Loss Val: 0.00067 [0.00013, 0.00054]	|	 Sign Acc. Train: 0.54264	 Sign Acc. Val: 0.49440 [Checkpoint]
+Epoch: 3	 Loss Train: 0.00067 [0.00013, 0.00053]	 Loss Val: 0.00067 [0.00013, 0.00054]	|	 Sign Acc. Train: 0.54264	 Sign Acc. Val: 0.49440 [Checkpoint]
+Epoch: 12	 Loss Train: 0.00067 [0.00013, 0.00053]	 Loss Val: 0.00067 [0.00013, 0.00054]	|	 Sign Acc. Train: 0.54264	 Sign Acc. Val: 0.49440 [Checkpoint]
+Epoch: 50	 Loss Train: 0.00067 [0.00013, 0.00053]	 Loss Val: 0.00067 [0.00013, 0.00054]	|	 Sign Acc. Train: 0.54264	 Sign Acc. Val: 0.49440
+Epoch: 50	 Loss Train: 0.00067 [0.00013, 0.00053]	 Loss Val: 0.00067 [0.00013, 0.00054]	|	 Sign Acc. Train: 0.54264	 Sign Acc. Val: 0.49440 [Checkpoint]
+  9.573543 seconds (61.84 M allocations: 2.601 GiB, 4.10% gc time)
+Epoch: 50	 Loss Train: 0.00067 [0.00013, 0.00053]	 Loss Val: 0.00067 [0.00013, 0.00054]	|	 Sign Acc. Train: 0.54264	 Sign Acc. Val: 0.49440 [Final network checkpoint]
+
+————————————————————————————————————————
+
+  7.622835 seconds (217.42 M allocations: 10.348 GiB, 5.05% gc time)
+Epoch: 1	 Loss Train: 0.00064 [0.00011, 0.00053]	 Loss Val: 0.00065 [0.00011, 0.00054]	|	 Sign Acc. Train: 0.61177	 Sign Acc. Val: 0.58675 [Checkpoint]
+Epoch: 7	 Loss Train: 0.00064 [0.00011, 0.00053]	 Loss Val: 0.00065 [0.00011, 0.00054]	|	 Sign Acc. Train: 0.61177	 Sign Acc. Val: 0.58675 [Checkpoint]
+Epoch: 13	 Loss Train: 0.00064 [0.00011, 0.00053]	 Loss Val: 0.00065 [0.00011, 0.00054]	|	 Sign Acc. Train: 0.61177	 Sign Acc. Val: 0.58675 [Checkpoint]
+Epoch: 36	 Loss Train: 0.00064 [0.00011, 0.00053]	 Loss Val: 0.00065 [0.00011, 0.00054]	|	 Sign Acc. Train: 0.61177	 Sign Acc. Val: 0.58675 [Checkpoint]
+Epoch: 50	 Loss Train: 0.00064 [0.00011, 0.00053]	 Loss Val: 0.00065 [0.00011, 0.00054]	|	 Sign Acc. Train: 0.61177	 Sign Acc. Val: 0.58675
+  9.309773 seconds (61.84 M allocations: 2.601 GiB, 4.13% gc time)
+Epoch: 36	 Loss Train: 0.00064 [0.00011, 0.00053]	 Loss Val: 0.00065 [0.00011, 0.00054]	|	 Sign Acc. Train: 0.61177	 Sign Acc. Val: 0.58675 [Final network checkpoint]
+
+————————————————————————————————————————
+
+  7.376507 seconds (212.63 M allocations: 9.886 GiB, 4.94% gc time)
+Epoch: 1	 Loss Train: 0.00064 [0.00011, 0.00053]	 Loss Val: 0.00065 [0.00011, 0.00054]	|	 Sign Acc. Train: 0.66719	 Sign Acc. Val: 0.71260 [Checkpoint]
+Epoch: 2	 Loss Train: 0.00064 [0.00011, 0.00053]	 Loss Val: 0.00065 [0.00011, 0.00054]	|	 Sign Acc. Train: 0.66719	 Sign Acc. Val: 0.71260 [Checkpoint]
+Epoch: 5	 Loss Train: 0.00064 [0.00011, 0.00053]	 Loss Val: 0.00065 [0.00011, 0.00054]	|	 Sign Acc. Train: 0.66719	 Sign Acc. Val: 0.71260 [Checkpoint]
+Epoch: 8	 Loss Train: 0.00064 [0.00011, 0.00053]	 Loss Val: 0.00065 [0.00011, 0.00054]	|	 Sign Acc. Train: 0.66719	 Sign Acc. Val: 0.71260 [Checkpoint]
+Epoch: 17	 Loss Train: 0.00064 [0.00011, 0.00053]	 Loss Val: 0.00065 [0.00011, 0.00054]	|	 Sign Acc. Train: 0.66719	 Sign Acc. Val: 0.71260 [Checkpoint]
+Epoch: 24	 Loss Train: 0.00064 [0.00011, 0.00053]	 Loss Val: 0.00065 [0.00011, 0.00054]	|	 Sign Acc. Train: 0.66719	 Sign Acc. Val: 0.71260 [Checkpoint]
+Epoch: 50	 Loss Train: 0.00064 [0.00011, 0.00053]	 Loss Val: 0.00065 [0.00011, 0.00054]	|	 Sign Acc. Train: 0.66719	 Sign Acc. Val: 0.71260
+  9.368863 seconds (61.84 M allocations: 2.601 GiB, 4.13% gc time)
+Epoch: 24	 Loss Train: 0.00064 [0.00011, 0.00053]	 Loss Val: 0.00065 [0.00011, 0.00054]	|	 Sign Acc. Train: 0.66719	 Sign Acc. Val: 0.71260 [Final network checkpoint]
+
+————————————————————————————————————————
+
+  6.852584 seconds (193.61 M allocations: 9.512 GiB, 5.03% gc time)
+Epoch: 1	 Loss Train: 0.00065 [0.00012, 0.00053]	 Loss Val: 0.00068 [0.00014, 0.00054]	|	 Sign Acc. Train: 0.52729	 Sign Acc. Val: 0.46165 [Checkpoint]
+Epoch: 2	 Loss Train: 0.00065 [0.00012, 0.00053]	 Loss Val: 0.00068 [0.00014, 0.00054]	|	 Sign Acc. Train: 0.52729	 Sign Acc. Val: 0.46165 [Checkpoint]
+Epoch: 3	 Loss Train: 0.00065 [0.00012, 0.00053]	 Loss Val: 0.00068 [0.00014, 0.00054]	|	 Sign Acc. Train: 0.52729	 Sign Acc. Val: 0.46165 [Checkpoint]
+Epoch: 5	 Loss Train: 0.00065 [0.00012, 0.00053]	 Loss Val: 0.00068 [0.00014, 0.00054]	|	 Sign Acc. Train: 0.52729	 Sign Acc. Val: 0.46165 [Checkpoint]
+Epoch: 21	 Loss Train: 0.00065 [0.00012, 0.00053]	 Loss Val: 0.00068 [0.00014, 0.00054]	|	 Sign Acc. Train: 0.52729	 Sign Acc. Val: 0.46165 [Checkpoint]
+Epoch: 50	 Loss Train: 0.00065 [0.00012, 0.00053]	 Loss Val: 0.00068 [0.00014, 0.00054]	|	 Sign Acc. Train: 0.52729	 Sign Acc. Val: 0.46165
+  9.374770 seconds (61.84 M allocations: 2.601 GiB, 4.11% gc time)
+Epoch: 21	 Loss Train: 0.00065 [0.00012, 0.00053]	 Loss Val: 0.00068 [0.00014, 0.00054]	|	 Sign Acc. Train: 0.52729	 Sign Acc. Val: 0.46165 [Final network checkpoint]
+
+————————————————————————————————————————
+
+  6.819579 seconds (197.16 M allocations: 9.111 GiB, 4.97% gc time)
+Epoch: 1	 Loss Train: 0.00065 [0.00012, 0.00053]	 Loss Val: 0.00066 [0.00012, 0.00054]	|	 Sign Acc. Train: 0.67718	 Sign Acc. Val: 0.69995 [Checkpoint]
+Epoch: 2	 Loss Train: 0.00065 [0.00012, 0.00053]	 Loss Val: 0.00066 [0.00012, 0.00054]	|	 Sign Acc. Train: 0.67718	 Sign Acc. Val: 0.69995 [Checkpoint]
+Epoch: 7	 Loss Train: 0.00065 [0.00012, 0.00053]	 Loss Val: 0.00066 [0.00012, 0.00054]	|	 Sign Acc. Train: 0.67718	 Sign Acc. Val: 0.69995 [Checkpoint]
+Epoch: 41	 Loss Train: 0.00065 [0.00012, 0.00053]	 Loss Val: 0.00066 [0.00012, 0.00054]	|	 Sign Acc. Train: 0.67718	 Sign Acc. Val: 0.69995 [Checkpoint]
+Epoch: 45	 Loss Train: 0.00065 [0.00012, 0.00053]	 Loss Val: 0.00066 [0.00012, 0.00054]	|	 Sign Acc. Train: 0.67718	 Sign Acc. Val: 0.69995 [Checkpoint]
+Epoch: 50	 Loss Train: 0.00065 [0.00012, 0.00053]	 Loss Val: 0.00066 [0.00012, 0.00054]	|	 Sign Acc. Train: 0.67718	 Sign Acc. Val: 0.69995
+  9.368670 seconds (61.84 M allocations: 2.601 GiB, 4.16% gc time)
+Epoch: 45	 Loss Train: 0.00065 [0.00012, 0.00053]	 Loss Val: 0.00066 [0.00012, 0.00054]	|	 Sign Acc. Train: 0.67718	 Sign Acc. Val: 0.69995 [Final network checkpoint]
+
+————————————————————————————————————————
+
+  7.169161 seconds (204.29 M allocations: 9.714 GiB, 4.95% gc time)
+Epoch: 1	 Loss Train: 0.00065 [0.00012, 0.00053]	 Loss Val: 0.00065 [0.00011, 0.00054]	|	 Sign Acc. Train: 0.62774	 Sign Acc. Val: 0.61030 [Checkpoint]
+Epoch: 2	 Loss Train: 0.00065 [0.00012, 0.00053]	 Loss Val: 0.00065 [0.00011, 0.00054]	|	 Sign Acc. Train: 0.62774	 Sign Acc. Val: 0.61030 [Checkpoint]
+Epoch: 5	 Loss Train: 0.00065 [0.00012, 0.00053]	 Loss Val: 0.00065 [0.00011, 0.00054]	|	 Sign Acc. Train: 0.62774	 Sign Acc. Val: 0.61030 [Checkpoint]
+Epoch: 9	 Loss Train: 0.00065 [0.00012, 0.00053]	 Loss Val: 0.00065 [0.00011, 0.00054]	|	 Sign Acc. Train: 0.62774	 Sign Acc. Val: 0.61030 [Checkpoint]
+Epoch: 30	 Loss Train: 0.00065 [0.00012, 0.00053]	 Loss Val: 0.00065 [0.00011, 0.00054]	|	 Sign Acc. Train: 0.62774	 Sign Acc. Val: 0.61030 [Checkpoint]
+Epoch: 34	 Loss Train: 0.00065 [0.00012, 0.00053]	 Loss Val: 0.00065 [0.00011, 0.00054]	|	 Sign Acc. Train: 0.62774	 Sign Acc. Val: 0.61030 [Checkpoint]
+Epoch: 45	 Loss Train: 0.00065 [0.00012, 0.00053]	 Loss Val: 0.00065 [0.00011, 0.00054]	|	 Sign Acc. Train: 0.62774	 Sign Acc. Val: 0.61030 [Checkpoint]
+Epoch: 50	 Loss Train: 0.00065 [0.00012, 0.00053]	 Loss Val: 0.00065 [0.00011, 0.00054]	|	 Sign Acc. Train: 0.62774	 Sign Acc. Val: 0.61030
+  9.323306 seconds (61.84 M allocations: 2.601 GiB, 4.10% gc time)
+Epoch: 45	 Loss Train: 0.00065 [0.00012, 0.00053]	 Loss Val: 0.00065 [0.00011, 0.00054]	|	 Sign Acc. Train: 0.62774	 Sign Acc. Val: 0.61030 [Final network checkpoint]
+
+————————————————————————————————————————
+
+  6.755559 seconds (191.03 M allocations: 9.195 GiB, 5.02% gc time)
+Epoch: 1	 Loss Train: 0.00065 [0.00012, 0.00053]	 Loss Val: 0.00067 [0.00013, 0.00054]	|	 Sign Acc. Train: 0.63271	 Sign Acc. Val: 0.65810 [Checkpoint]
+Epoch: 3	 Loss Train: 0.00065 [0.00012, 0.00053]	 Loss Val: 0.00067 [0.00013, 0.00054]	|	 Sign Acc. Train: 0.63271	 Sign Acc. Val: 0.65810 [Checkpoint]
+Epoch: 9	 Loss Train: 0.00065 [0.00012, 0.00053]	 Loss Val: 0.00067 [0.00013, 0.00054]	|	 Sign Acc. Train: 0.63271	 Sign Acc. Val: 0.65810 [Checkpoint]
+Epoch: 31	 Loss Train: 0.00065 [0.00012, 0.00053]	 Loss Val: 0.00067 [0.00013, 0.00054]	|	 Sign Acc. Train: 0.63271	 Sign Acc. Val: 0.65810 [Checkpoint]
+Epoch: 50	 Loss Train: 0.00065 [0.00012, 0.00053]	 Loss Val: 0.00067 [0.00013, 0.00054]	|	 Sign Acc. Train: 0.63271	 Sign Acc. Val: 0.65810
+  9.367072 seconds (61.84 M allocations: 2.601 GiB, 4.14% gc time)
+Epoch: 31	 Loss Train: 0.00065 [0.00012, 0.00053]	 Loss Val: 0.00067 [0.00013, 0.00054]	|	 Sign Acc. Train: 0.63271	 Sign Acc. Val: 0.65810 [Final network checkpoint]
+
+————————————————————————————————————————
+
+  7.348117 seconds (213.37 M allocations: 9.799 GiB, 4.94% gc time)
+Epoch: 1	 Loss Train: 0.00064 [0.00011, 0.00053]	 Loss Val: 0.00065 [0.00011, 0.00054]	|	 Sign Acc. Train: 0.62489	 Sign Acc. Val: 0.58460 [Checkpoint]
+Epoch: 3	 Loss Train: 0.00064 [0.00011, 0.00053]	 Loss Val: 0.00065 [0.00011, 0.00054]	|	 Sign Acc. Train: 0.62489	 Sign Acc. Val: 0.58460 [Checkpoint]
+Epoch: 6	 Loss Train: 0.00064 [0.00011, 0.00053]	 Loss Val: 0.00065 [0.00011, 0.00054]	|	 Sign Acc. Train: 0.62489	 Sign Acc. Val: 0.58460 [Checkpoint]
+Epoch: 15	 Loss Train: 0.00064 [0.00011, 0.00053]	 Loss Val: 0.00065 [0.00011, 0.00054]	|	 Sign Acc. Train: 0.62489	 Sign Acc. Val: 0.58460 [Checkpoint]
+Epoch: 20	 Loss Train: 0.00064 [0.00011, 0.00053]	 Loss Val: 0.00065 [0.00011, 0.00054]	|	 Sign Acc. Train: 0.62489	 Sign Acc. Val: 0.58460 [Checkpoint]
+Epoch: 50	 Loss Train: 0.00064 [0.00011, 0.00053]	 Loss Val: 0.00065 [0.00011, 0.00054]	|	 Sign Acc. Train: 0.62489	 Sign Acc. Val: 0.58460
+  9.324227 seconds (61.84 M allocations: 2.601 GiB, 4.11% gc time)
+Epoch: 20	 Loss Train: 0.00064 [0.00011, 0.00053]	 Loss Val: 0.00065 [0.00011, 0.00054]	|	 Sign Acc. Train: 0.62489	 Sign Acc. Val: 0.58460 [Final network checkpoint]
+
+————————————————————————————————————————
+
+  6.284800 seconds (174.59 M allocations: 8.901 GiB, 5.07% gc time)
+Epoch: 1	 Loss Train: 0.00067 [0.00013, 0.00053]	 Loss Val: 0.00068 [0.00014, 0.00054]	|	 Sign Acc. Train: 0.50487	 Sign Acc. Val: 0.49965 [Checkpoint]
+Epoch: 5	 Loss Train: 0.00067 [0.00013, 0.00053]	 Loss Val: 0.00068 [0.00014, 0.00054]	|	 Sign Acc. Train: 0.50487	 Sign Acc. Val: 0.49965 [Checkpoint]
+Epoch: 10	 Loss Train: 0.00067 [0.00013, 0.00053]	 Loss Val: 0.00068 [0.00014, 0.00054]	|	 Sign Acc. Train: 0.50487	 Sign Acc. Val: 0.49965 [Checkpoint]
+Epoch: 20	 Loss Train: 0.00067 [0.00013, 0.00053]	 Loss Val: 0.00068 [0.00014, 0.00054]	|	 Sign Acc. Train: 0.50487	 Sign Acc. Val: 0.49965 [Checkpoint]
+Epoch: 28	 Loss Train: 0.00067 [0.00013, 0.00053]	 Loss Val: 0.00068 [0.00014, 0.00054]	|	 Sign Acc. Train: 0.50487	 Sign Acc. Val: 0.49965 [Checkpoint]
+Epoch: 50	 Loss Train: 0.00067 [0.00013, 0.00053]	 Loss Val: 0.00068 [0.00014, 0.00054]	|	 Sign Acc. Train: 0.50487	 Sign Acc. Val: 0.49965
+  9.863072 seconds (61.84 M allocations: 2.601 GiB, 3.98% gc time)
+Epoch: 28	 Loss Train: 0.00067 [0.00013, 0.00053]	 Loss Val: 0.00068 [0.00014, 0.00054]	|	 Sign Acc. Train: 0.50487	 Sign Acc. Val: 0.49965 [Final network checkpoint]
+
+————————————————————————————————————————
+
+  6.353887 seconds (174.46 M allocations: 8.688 GiB, 5.28% gc time)
+Epoch: 1	 Loss Train: 0.00067 [0.00013, 0.00053]	 Loss Val: 0.00068 [0.00014, 0.00054]	|	 Sign Acc. Train: 0.63076	 Sign Acc. Val: 0.63515 [Checkpoint]
+Epoch: 2	 Loss Train: 0.00067 [0.00013, 0.00053]	 Loss Val: 0.00068 [0.00014, 0.00054]	|	 Sign Acc. Train: 0.63076	 Sign Acc. Val: 0.63515 [Checkpoint]
+Epoch: 5	 Loss Train: 0.00067 [0.00013, 0.00053]	 Loss Val: 0.00068 [0.00014, 0.00054]	|	 Sign Acc. Train: 0.63076	 Sign Acc. Val: 0.63515 [Checkpoint]
+Epoch: 6	 Loss Train: 0.00067 [0.00013, 0.00053]	 Loss Val: 0.00068 [0.00014, 0.00054]	|	 Sign Acc. Train: 0.63076	 Sign Acc. Val: 0.63515 [Checkpoint]
+Epoch: 37	 Loss Train: 0.00067 [0.00013, 0.00053]	 Loss Val: 0.00068 [0.00014, 0.00054]	|	 Sign Acc. Train: 0.63076	 Sign Acc. Val: 0.63515 [Checkpoint]
+Epoch: 50	 Loss Train: 0.00067 [0.00013, 0.00053]	 Loss Val: 0.00068 [0.00014, 0.00054]	|	 Sign Acc. Train: 0.63076	 Sign Acc. Val: 0.63515
+  9.624360 seconds (61.84 M allocations: 2.601 GiB, 4.11% gc time)
+Epoch: 37	 Loss Train: 0.00067 [0.00013, 0.00053]	 Loss Val: 0.00068 [0.00014, 0.00054]	|	 Sign Acc. Train: 0.63076	 Sign Acc. Val: 0.63515 [Final network checkpoint]
+
+————————————————————————————————————————
+
+  6.139680 seconds (167.96 M allocations: 8.482 GiB, 5.33% gc time)
+Epoch: 1	 Loss Train: 0.00067 [0.00014, 0.00053]	 Loss Val: 0.00069 [0.00015, 0.00054]	|	 Sign Acc. Train: 0.62032	 Sign Acc. Val: 0.58060 [Checkpoint]
+Epoch: 3	 Loss Train: 0.00067 [0.00014, 0.00053]	 Loss Val: 0.00069 [0.00015, 0.00054]	|	 Sign Acc. Train: 0.62032	 Sign Acc. Val: 0.58060 [Checkpoint]
+Epoch: 6	 Loss Train: 0.00067 [0.00014, 0.00053]	 Loss Val: 0.00069 [0.00015, 0.00054]	|	 Sign Acc. Train: 0.62032	 Sign Acc. Val: 0.58060 [Checkpoint]
+Epoch: 17	 Loss Train: 0.00067 [0.00014, 0.00053]	 Loss Val: 0.00069 [0.00015, 0.00054]	|	 Sign Acc. Train: 0.62032	 Sign Acc. Val: 0.58060 [Checkpoint]
+Epoch: 50	 Loss Train: 0.00067 [0.00014, 0.00053]	 Loss Val: 0.00069 [0.00015, 0.00054]	|	 Sign Acc. Train: 0.62032	 Sign Acc. Val: 0.58060
+ 10.008148 seconds (61.84 M allocations: 2.601 GiB, 4.08% gc time)
+Epoch: 17	 Loss Train: 0.00067 [0.00014, 0.00053]	 Loss Val: 0.00069 [0.00015, 0.00054]	|	 Sign Acc. Train: 0.62032	 Sign Acc. Val: 0.58060 [Final network checkpoint]
+
+————————————————————————————————————————
+
+  8.208366 seconds (232.01 M allocations: 10.331 GiB, 5.23% gc time)
+Epoch: 1	 Loss Train: 0.00063 [0.0001, 0.00053]	 Loss Val: 0.00064 [0.0001, 0.00054]	|	 Sign Acc. Train: 0.64726	 Sign Acc. Val: 0.68655 [Checkpoint]
+Epoch: 4	 Loss Train: 0.00063 [0.0001, 0.00053]	 Loss Val: 0.00064 [0.0001, 0.00054]	|	 Sign Acc. Train: 0.64726	 Sign Acc. Val: 0.68655 [Checkpoint]
+Epoch: 11	 Loss Train: 0.00063 [0.0001, 0.00053]	 Loss Val: 0.00064 [0.0001, 0.00054]	|	 Sign Acc. Train: 0.64726	 Sign Acc. Val: 0.68655 [Checkpoint]
+Epoch: 50	 Loss Train: 0.00063 [0.0001, 0.00053]	 Loss Val: 0.00064 [0.0001, 0.00054]	|	 Sign Acc. Train: 0.64726	 Sign Acc. Val: 0.68655
+  9.750775 seconds (61.84 M allocations: 2.601 GiB, 4.08% gc time)
+Epoch: 11	 Loss Train: 0.00063 [0.0001, 0.00053]	 Loss Val: 0.00064 [0.0001, 0.00054]	|	 Sign Acc. Train: 0.64726	 Sign Acc. Val: 0.68655 [Final network checkpoint]
+
+————————————————————————————————————————
+
+  5.155001 seconds (135.50 M allocations: 7.757 GiB, 5.48% gc time)
+Epoch: 1	 Loss Train: 0.0007 [0.00017, 0.00053]	 Loss Val: 0.00069 [0.00015, 0.00053]	|	 Sign Acc. Train: 0.54055	 Sign Acc. Val: 0.52420 [Checkpoint]
+Epoch: 4	 Loss Train: 0.0007 [0.00017, 0.00053]	 Loss Val: 0.00069 [0.00015, 0.00053]	|	 Sign Acc. Train: 0.54055	 Sign Acc. Val: 0.52420 [Checkpoint]
+Epoch: 6	 Loss Train: 0.0007 [0.00017, 0.00053]	 Loss Val: 0.00069 [0.00015, 0.00053]	|	 Sign Acc. Train: 0.54055	 Sign Acc. Val: 0.52420 [Checkpoint]
+Epoch: 9	 Loss Train: 0.0007 [0.00017, 0.00053]	 Loss Val: 0.00069 [0.00015, 0.00053]	|	 Sign Acc. Train: 0.54055	 Sign Acc. Val: 0.52420 [Checkpoint]
+Epoch: 19	 Loss Train: 0.0007 [0.00017, 0.00053]	 Loss Val: 0.00069 [0.00015, 0.00053]	|	 Sign Acc. Train: 0.54055	 Sign Acc. Val: 0.52420 [Checkpoint]
+Epoch: 50	 Loss Train: 0.0007 [0.00017, 0.00053]	 Loss Val: 0.00069 [0.00015, 0.00053]	|	 Sign Acc. Train: 0.54055	 Sign Acc. Val: 0.52420
+  9.685950 seconds (61.84 M allocations: 2.601 GiB, 4.01% gc time)
+Epoch: 19	 Loss Train: 0.0007 [0.00017, 0.00053]	 Loss Val: 0.00069 [0.00015, 0.00053]	|	 Sign Acc. Train: 0.54055	 Sign Acc. Val: 0.52420 [Final network checkpoint]
+
+————————————————————————————————————————
+
+ 15.749427 seconds (475.80 M allocations: 16.712 GiB, 4.53% gc time)
+Epoch: 1	 Loss Train: 0.00057 [4.0e-5, 0.00053]	 Loss Val: 0.00059 [5.0e-5, 0.00054]	|	 Sign Acc. Train: 0.89048	 Sign Acc. Val: 0.88815 [Checkpoint]
+Epoch: 2	 Loss Train: 0.00057 [4.0e-5, 0.00053]	 Loss Val: 0.00059 [5.0e-5, 0.00054]	|	 Sign Acc. Train: 0.89048	 Sign Acc. Val: 0.88815 [Checkpoint]
+Epoch: 4	 Loss Train: 0.00057 [4.0e-5, 0.00053]	 Loss Val: 0.00059 [4.0e-5, 0.00054]	|	 Sign Acc. Train: 0.89048	 Sign Acc. Val: 0.88815 [Checkpoint]
+Epoch: 17	 Loss Train: 0.00057 [4.0e-5, 0.00053]	 Loss Val: 0.00059 [4.0e-5, 0.00054]	|	 Sign Acc. Train: 0.89048	 Sign Acc. Val: 0.88815 [Checkpoint]
+Epoch: 50	 Loss Train: 0.00057 [4.0e-5, 0.00053]	 Loss Val: 0.00059 [5.0e-5, 0.00054]	|	 Sign Acc. Train: 0.89048	 Sign Acc. Val: 0.88815
+  9.770472 seconds (61.84 M allocations: 2.601 GiB, 4.11% gc time)
+Epoch: 17	 Loss Train: 0.00057 [4.0e-5, 0.00053]	 Loss Val: 0.00059 [4.0e-5, 0.00054]	|	 Sign Acc. Train: 0.89048	 Sign Acc. Val: 0.88815 [Final network checkpoint]
+
+————————————————————————————————————————
+
+  5.959771 seconds (154.85 M allocations: 8.534 GiB, 5.72% gc time)
+Epoch: 1	 Loss Train: 0.00069 [0.00016, 0.00053]	 Loss Val: 0.00067 [0.00014, 0.00053]	|	 Sign Acc. Train: 0.31054	 Sign Acc. Val: 0.35610 [Checkpoint]
+Epoch: 5	 Loss Train: 0.00069 [0.00016, 0.00053]	 Loss Val: 0.00067 [0.00014, 0.00053]	|	 Sign Acc. Train: 0.31054	 Sign Acc. Val: 0.35610 [Checkpoint]
+Epoch: 18	 Loss Train: 0.00069 [0.00016, 0.00053]	 Loss Val: 0.00067 [0.00014, 0.00053]	|	 Sign Acc. Train: 0.31054	 Sign Acc. Val: 0.35610 [Checkpoint]
+Epoch: 50	 Loss Train: 0.00069 [0.00016, 0.00053]	 Loss Val: 0.00067 [0.00014, 0.00053]	|	 Sign Acc. Train: 0.31054	 Sign Acc. Val: 0.35610
+  9.726765 seconds (61.83 M allocations: 2.601 GiB, 4.09% gc time)
+Epoch: 18	 Loss Train: 0.00069 [0.00016, 0.00053]	 Loss Val: 0.00067 [0.00014, 0.00053]	|	 Sign Acc. Train: 0.31054	 Sign Acc. Val: 0.35610 [Final network checkpoint]
+
+————————————————————————————————————————
+
+  7.923826 seconds (224.18 M allocations: 10.336 GiB, 4.98% gc time)
+Epoch: 1	 Loss Train: 0.00064 [0.0001, 0.00053]	 Loss Val: 0.00064 [0.0001, 0.00054]	|	 Sign Acc. Train: 0.69310	 Sign Acc. Val: 0.66700 [Checkpoint]
+Epoch: 2	 Loss Train: 0.00064 [0.0001, 0.00053]	 Loss Val: 0.00064 [0.0001, 0.00054]	|	 Sign Acc. Train: 0.69310	 Sign Acc. Val: 0.66700 [Checkpoint]
+Epoch: 3	 Loss Train: 0.00064 [0.0001, 0.00053]	 Loss Val: 0.00064 [0.0001, 0.00054]	|	 Sign Acc. Train: 0.69310	 Sign Acc. Val: 0.66700 [Checkpoint]
+Epoch: 4	 Loss Train: 0.00064 [0.0001, 0.00053]	 Loss Val: 0.00064 [0.0001, 0.00054]	|	 Sign Acc. Train: 0.69310	 Sign Acc. Val: 0.66700 [Checkpoint]
+Epoch: 5	 Loss Train: 0.00064 [0.0001, 0.00053]	 Loss Val: 0.00064 [0.0001, 0.00054]	|	 Sign Acc. Train: 0.69310	 Sign Acc. Val: 0.66700 [Checkpoint]
+Epoch: 14	 Loss Train: 0.00064 [0.0001, 0.00053]	 Loss Val: 0.00064 [0.0001, 0.00054]	|	 Sign Acc. Train: 0.69310	 Sign Acc. Val: 0.66700 [Checkpoint]
+Epoch: 28	 Loss Train: 0.00064 [0.0001, 0.00053]	 Loss Val: 0.00064 [0.0001, 0.00054]	|	 Sign Acc. Train: 0.69310	 Sign Acc. Val: 0.66700 [Checkpoint]
+Epoch: 50	 Loss Train: 0.00064 [0.0001, 0.00053]	 Loss Val: 0.00064 [0.0001, 0.00054]	|	 Sign Acc. Train: 0.69310	 Sign Acc. Val: 0.66700
+  9.363119 seconds (61.84 M allocations: 2.601 GiB, 4.14% gc time)
+Epoch: 28	 Loss Train: 0.00064 [0.0001, 0.00053]	 Loss Val: 0.00064 [0.0001, 0.00054]	|	 Sign Acc. Train: 0.69310	 Sign Acc. Val: 0.66700 [Final network checkpoint]
+
+————————————————————————————————————————
+
+  5.416598 seconds (146.79 M allocations: 7.983 GiB, 5.31% gc time)
+Epoch: 1	 Loss Train: 0.00069 [0.00016, 0.00053]	 Loss Val: 0.0007 [0.00016, 0.00054]	|	 Sign Acc. Train: 0.59042	 Sign Acc. Val: 0.62525 [Checkpoint]
+Epoch: 5	 Loss Train: 0.00069 [0.00016, 0.00053]	 Loss Val: 0.0007 [0.00016, 0.00054]	|	 Sign Acc. Train: 0.59042	 Sign Acc. Val: 0.62525 [Checkpoint]
+Epoch: 6	 Loss Train: 0.00069 [0.00016, 0.00053]	 Loss Val: 0.0007 [0.00016, 0.00054]	|	 Sign Acc. Train: 0.59042	 Sign Acc. Val: 0.62525 [Checkpoint]
+Epoch: 7	 Loss Train: 0.00069 [0.00016, 0.00053]	 Loss Val: 0.0007 [0.00016, 0.00054]	|	 Sign Acc. Train: 0.59042	 Sign Acc. Val: 0.62525 [Checkpoint]
+Epoch: 37	 Loss Train: 0.00069 [0.00016, 0.00053]	 Loss Val: 0.0007 [0.00016, 0.00054]	|	 Sign Acc. Train: 0.59042	 Sign Acc. Val: 0.62525 [Checkpoint]
+Epoch: 50	 Loss Train: 0.00069 [0.00016, 0.00053]	 Loss Val: 0.0007 [0.00016, 0.00054]	|	 Sign Acc. Train: 0.59042	 Sign Acc. Val: 0.62525
+  9.430036 seconds (61.84 M allocations: 2.601 GiB, 4.16% gc time)
+Epoch: 37	 Loss Train: 0.00069 [0.00016, 0.00053]	 Loss Val: 0.0007 [0.00016, 0.00054]	|	 Sign Acc. Train: 0.59042	 Sign Acc. Val: 0.62525 [Final network checkpoint]
+
+————————————————————————————————————————
+
+  7.381696 seconds (211.51 M allocations: 9.787 GiB, 4.97% gc time)
+Epoch: 1	 Loss Train: 0.00064 [0.00011, 0.00053]	 Loss Val: 0.00066 [0.00013, 0.00054]	|	 Sign Acc. Train: 0.61118	 Sign Acc. Val: 0.64780 [Checkpoint]
+Epoch: 2	 Loss Train: 0.00064 [0.00011, 0.00053]	 Loss Val: 0.00066 [0.00013, 0.00054]	|	 Sign Acc. Train: 0.61118	 Sign Acc. Val: 0.64780 [Checkpoint]
+Epoch: 26	 Loss Train: 0.00064 [0.00011, 0.00053]	 Loss Val: 0.00066 [0.00013, 0.00054]	|	 Sign Acc. Train: 0.61118	 Sign Acc. Val: 0.64780 [Checkpoint]
+Epoch: 50	 Loss Train: 0.00064 [0.00011, 0.00053]	 Loss Val: 0.00067 [0.00013, 0.00054]	|	 Sign Acc. Train: 0.61118	 Sign Acc. Val: 0.64780
+  9.440930 seconds (61.84 M allocations: 2.601 GiB, 4.08% gc time)
+Epoch: 26	 Loss Train: 0.00064 [0.00011, 0.00053]	 Loss Val: 0.00066 [0.00013, 0.00054]	|	 Sign Acc. Train: 0.61118	 Sign Acc. Val: 0.64780 [Final network checkpoint]
+
+————————————————————————————————————————
+
+  5.271730 seconds (139.58 M allocations: 8.008 GiB, 5.38% gc time)
+Epoch: 1	 Loss Train: 0.00069 [0.00016, 0.00053]	 Loss Val: 0.00071 [0.00017, 0.00054]	|	 Sign Acc. Train: 0.48070	 Sign Acc. Val: 0.53250 [Checkpoint]
+Epoch: 2	 Loss Train: 0.00069 [0.00016, 0.00053]	 Loss Val: 0.00071 [0.00017, 0.00054]	|	 Sign Acc. Train: 0.48070	 Sign Acc. Val: 0.53250 [Checkpoint]
+Epoch: 3	 Loss Train: 0.00069 [0.00016, 0.00053]	 Loss Val: 0.00071 [0.00017, 0.00054]	|	 Sign Acc. Train: 0.48070	 Sign Acc. Val: 0.53250 [Checkpoint]
+Epoch: 6	 Loss Train: 0.00069 [0.00016, 0.00053]	 Loss Val: 0.00071 [0.00017, 0.00054]	|	 Sign Acc. Train: 0.48070	 Sign Acc. Val: 0.53250 [Checkpoint]
+Epoch: 9	 Loss Train: 0.00069 [0.00016, 0.00053]	 Loss Val: 0.00071 [0.00017, 0.00054]	|	 Sign Acc. Train: 0.48070	 Sign Acc. Val: 0.53250 [Checkpoint]
+Epoch: 50	 Loss Train: 0.00069 [0.00016, 0.00053]	 Loss Val: 0.00071 [0.00017, 0.00054]	|	 Sign Acc. Train: 0.48070	 Sign Acc. Val: 0.53250
+Epoch: 50	 Loss Train: 0.00069 [0.00016, 0.00053]	 Loss Val: 0.00071 [0.00017, 0.00054]	|	 Sign Acc. Train: 0.48070	 Sign Acc. Val: 0.53250 [Checkpoint]
+  9.462262 seconds (61.83 M allocations: 2.601 GiB, 4.16% gc time)
+Epoch: 50	 Loss Train: 0.00069 [0.00016, 0.00053]	 Loss Val: 0.00071 [0.00017, 0.00054]	|	 Sign Acc. Train: 0.48070	 Sign Acc. Val: 0.53250 [Final network checkpoint]
+
+————————————————————————————————————————
+
+ 15.698621 seconds (475.80 M allocations: 16.776 GiB, 4.40% gc time)
+Epoch: 1	 Loss Train: 0.00058 [4.0e-5, 0.00053]	 Loss Val: 0.00058 [4.0e-5, 0.00054]	|	 Sign Acc. Train: 0.86496	 Sign Acc. Val: 0.85585 [Checkpoint]
+Epoch: 3	 Loss Train: 0.00058 [4.0e-5, 0.00053]	 Loss Val: 0.00058 [4.0e-5, 0.00054]	|	 Sign Acc. Train: 0.86496	 Sign Acc. Val: 0.85585 [Checkpoint]
+Epoch: 38	 Loss Train: 0.00058 [4.0e-5, 0.00053]	 Loss Val: 0.00058 [4.0e-5, 0.00054]	|	 Sign Acc. Train: 0.86496	 Sign Acc. Val: 0.85585 [Checkpoint]
+Epoch: 50	 Loss Train: 0.00058 [4.0e-5, 0.00053]	 Loss Val: 0.00058 [4.0e-5, 0.00054]	|	 Sign Acc. Train: 0.86496	 Sign Acc. Val: 0.85585
+  9.344086 seconds (61.84 M allocations: 2.601 GiB, 4.08% gc time)
+Epoch: 38	 Loss Train: 0.00058 [4.0e-5, 0.00053]	 Loss Val: 0.00058 [4.0e-5, 0.00054]	|	 Sign Acc. Train: 0.86496	 Sign Acc. Val: 0.85585 [Final network checkpoint]
+
+————————————————————————————————————————
+
+  6.367106 seconds (175.38 M allocations: 9.292 GiB, 5.22% gc time)
+Epoch: 1	 Loss Train: 0.00067 [0.00014, 0.00053]	 Loss Val: 0.00068 [0.00014, 0.00054]	|	 Sign Acc. Train: 0.60893	 Sign Acc. Val: 0.63085 [Checkpoint]
+Epoch: 2	 Loss Train: 0.00067 [0.00014, 0.00053]	 Loss Val: 0.00068 [0.00014, 0.00054]	|	 Sign Acc. Train: 0.60893	 Sign Acc. Val: 0.63085 [Checkpoint]
+Epoch: 5	 Loss Train: 0.00067 [0.00014, 0.00053]	 Loss Val: 0.00068 [0.00014, 0.00054]	|	 Sign Acc. Train: 0.60893	 Sign Acc. Val: 0.63085 [Checkpoint]
+Epoch: 21	 Loss Train: 0.00067 [0.00014, 0.00053]	 Loss Val: 0.00068 [0.00014, 0.00054]	|	 Sign Acc. Train: 0.60893	 Sign Acc. Val: 0.63085 [Checkpoint]
+Epoch: 27	 Loss Train: 0.00067 [0.00014, 0.00053]	 Loss Val: 0.00068 [0.00014, 0.00054]	|	 Sign Acc. Train: 0.60893	 Sign Acc. Val: 0.63085 [Checkpoint]
+Epoch: 50	 Loss Train: 0.00067 [0.00014, 0.00053]	 Loss Val: 0.00068 [0.00014, 0.00054]	|	 Sign Acc. Train: 0.60893	 Sign Acc. Val: 0.63085
+  9.391412 seconds (61.84 M allocations: 2.601 GiB, 4.14% gc time)
+Epoch: 27	 Loss Train: 0.00067 [0.00014, 0.00053]	 Loss Val: 0.00068 [0.00014, 0.00054]	|	 Sign Acc. Train: 0.60893	 Sign Acc. Val: 0.63085 [Final network checkpoint]
+
+————————————————————————————————————————
+
+  7.074019 seconds (197.62 M allocations: 9.688 GiB, 5.14% gc time)
+Epoch: 1	 Loss Train: 0.00066 [0.00012, 0.00053]	 Loss Val: 0.00066 [0.00011, 0.00054]	|	 Sign Acc. Train: 0.65424	 Sign Acc. Val: 0.68705 [Checkpoint]
+Epoch: 2	 Loss Train: 0.00066 [0.00012, 0.00053]	 Loss Val: 0.00066 [0.00011, 0.00054]	|	 Sign Acc. Train: 0.65424	 Sign Acc. Val: 0.68705 [Checkpoint]
+Epoch: 8	 Loss Train: 0.00065 [0.00012, 0.00053]	 Loss Val: 0.00066 [0.00011, 0.00054]	|	 Sign Acc. Train: 0.65424	 Sign Acc. Val: 0.68705 [Checkpoint]
+Epoch: 43	 Loss Train: 0.00066 [0.00012, 0.00053]	 Loss Val: 0.00065 [0.00011, 0.00054]	|	 Sign Acc. Train: 0.65424	 Sign Acc. Val: 0.68705 [Checkpoint]
+Epoch: 50	 Loss Train: 0.00066 [0.00012, 0.00053]	 Loss Val: 0.00066 [0.00011, 0.00054]	|	 Sign Acc. Train: 0.65424	 Sign Acc. Val: 0.68705
+  9.381283 seconds (61.84 M allocations: 2.601 GiB, 4.09% gc time)
+Epoch: 43	 Loss Train: 0.00066 [0.00012, 0.00053]	 Loss Val: 0.00065 [0.00011, 0.00054]	|	 Sign Acc. Train: 0.65424	 Sign Acc. Val: 0.68705 [Final network checkpoint]
+
+————————————————————————————————————————
+
+  5.205988 seconds (137.69 M allocations: 8.003 GiB, 5.39% gc time)
+Epoch: 1	 Loss Train: 0.00069 [0.00016, 0.00053]	 Loss Val: 0.00071 [0.00017, 0.00054]	|	 Sign Acc. Train: 0.57135	 Sign Acc. Val: 0.53340 [Checkpoint]
+Epoch: 2	 Loss Train: 0.00069 [0.00016, 0.00053]	 Loss Val: 0.00071 [0.00017, 0.00054]	|	 Sign Acc. Train: 0.57135	 Sign Acc. Val: 0.53340 [Checkpoint]
+Epoch: 5	 Loss Train: 0.00069 [0.00016, 0.00053]	 Loss Val: 0.00071 [0.00017, 0.00054]	|	 Sign Acc. Train: 0.57135	 Sign Acc. Val: 0.53340 [Checkpoint]
+Epoch: 9	 Loss Train: 0.00069 [0.00016, 0.00053]	 Loss Val: 0.00071 [0.00017, 0.00054]	|	 Sign Acc. Train: 0.57135	 Sign Acc. Val: 0.53340 [Checkpoint]
+Epoch: 20	 Loss Train: 0.00069 [0.00016, 0.00053]	 Loss Val: 0.00071 [0.00017, 0.00054]	|	 Sign Acc. Train: 0.57135	 Sign Acc. Val: 0.53340 [Checkpoint]
+Epoch: 50	 Loss Train: 0.00069 [0.00016, 0.00053]	 Loss Val: 0.00071 [0.00017, 0.00054]	|	 Sign Acc. Train: 0.57135	 Sign Acc. Val: 0.53340
+  9.357545 seconds (61.84 M allocations: 2.601 GiB, 4.14% gc time)
+Epoch: 20	 Loss Train: 0.00069 [0.00016, 0.00053]	 Loss Val: 0.00071 [0.00017, 0.00054]	|	 Sign Acc. Train: 0.57135	 Sign Acc. Val: 0.53340 [Final network checkpoint]
+
+————————————————————————————————————————
+
+ 13.593295 seconds (407.92 M allocations: 15.511 GiB, 4.63% gc time)
+900.421477 seconds (13.58 G allocations: 622.414 GiB, 5.87% gc time, 4.23% compilation time: 2% of which was recompilation)

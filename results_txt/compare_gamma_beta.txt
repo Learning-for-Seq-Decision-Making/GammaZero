@@ -1,0 +1,115 @@
+WARNING: both UnicodePlots and Plots export "title!"; uses of it in module BetaZero must be qualified
+WARNING: both UnicodePlots and Plots export "ylabel!"; uses of it in module BetaZero must be qualified
+WARNING: both UnicodePlots and Plots export "xlabel!"; uses of it in module BetaZero must be qualified
+WARNING: both UnicodePlots and Plots export "savefig"; uses of it in module BetaZero must be qualified
+┌ Warning: CUDA runtime library `libcublasLt.so.12` was loaded from a system path, `/usr/local/cuda-12.6/lib64/libcublasLt.so.12`.
+│ This may cause errors.
+│ 
+│ If you're running under a profiler, this situation is expected. Otherwise,
+│ ensure that your library path environment variable (e.g., `PATH` on Windows
+│ or `LD_LIBRARY_PATH` on Linux) does not include CUDA library paths.
+│ 
+│ In any other case, please file an issue.
+└ @ CUDA ~/.julia/packages/CUDA/ja0IX/src/initialization.jl:218
+┌ Warning: CUDA runtime library `libnvJitLink.so.12` was loaded from a system path, `/usr/local/cuda-12.6/lib64/libnvJitLink.so.12`.
+│ This may cause errors.
+│ 
+│ If you're running under a profiler, this situation is expected. Otherwise,
+│ ensure that your library path environment variable (e.g., `PATH` on Windows
+│ or `LD_LIBRARY_PATH` on Linux) does not include CUDA library paths.
+│ 
+│ In any other case, please file an issue.
+└ @ CUDA ~/.julia/packages/CUDA/ja0IX/src/initialization.jl:218
+┌ Warning: CUDA runtime library `libcusparse.so.12` was loaded from a system path, `/usr/local/cuda-12.6/lib64/libcusparse.so.12`.
+│ This may cause errors.
+│ 
+│ If you're running under a profiler, this situation is expected. Otherwise,
+│ ensure that your library path environment variable (e.g., `PATH` on Windows
+│ or `LD_LIBRARY_PATH` on Linux) does not include CUDA library paths.
+│ 
+│ In any other case, please file an issue.
+└ @ CUDA ~/.julia/packages/CUDA/ja0IX/src/initialization.jl:218
+┌ Error: Error loading tracking data: MethodError(convert, (String, :n_mcts_iterations), 0x0000000000007f2c)
+└ @ Main.GammaZero ~/rajesh/research/ltp_pomdp/2_proj_trial/julia_110/BetaZero.jl/src/model_manager.jl:239
+Evaluating gammazero (RAW_VALUE):   2%|▍                |  ETA: 0:09:05[KEvaluating gammazero (RAW_VALUE):   3%|▌                |  ETA: 0:07:40[KEvaluating gammazero (RAW_VALUE):   4%|▋                |  ETA: 0:06:44[KEvaluating gammazero (RAW_VALUE):   5%|▉                |  ETA: 0:06:12[KEvaluating gammazero (RAW_VALUE):   6%|█                |  ETA: 0:05:49[KEvaluating gammazero (RAW_VALUE):   7%|█▎               |  ETA: 0:05:31[KEvaluating gammazero (RAW_VALUE):   8%|█▍               |  ETA: 0:05:22[KEvaluating gammazero (RAW_VALUE):   9%|█▌               |  ETA: 0:05:12[KEvaluating gammazero (RAW_VALUE):  10%|█▊               |  ETA: 0:05:03[KEvaluating gammazero (RAW_VALUE):  11%|█▉               |  ETA: 0:04:54[KEvaluating gammazero (RAW_VALUE):  12%|██               |  ETA: 0:04:46[KEvaluating gammazero (RAW_VALUE):  13%|██▎              |  ETA: 0:04:42[KEvaluating gammazero (RAW_VALUE):  14%|██▍              |  ETA: 0:04:38[KEvaluating gammazero (RAW_VALUE):  15%|██▌              |  ETA: 0:04:32[KEvaluating gammazero (RAW_VALUE):  16%|██▊              |  ETA: 0:04:27[KEvaluating gammazero (RAW_VALUE):  17%|██▉              |  ETA: 0:04:21[KEvaluating gammazero (RAW_VALUE):  18%|███              |  ETA: 0:04:17[KEvaluating gammazero (RAW_VALUE):  19%|███▎             |  ETA: 0:04:12[KEvaluating gammazero (RAW_VALUE):  20%|███▍             |  ETA: 0:04:08[KEvaluating gammazero (RAW_VALUE):  21%|███▋             |  ETA: 0:04:03[KEvaluating gammazero (RAW_VALUE):  22%|███▊             |  ETA: 0:03:59[K
+[25710] signal (2): Interrupt
+in expression starting at /home/rajesh/rajesh/research/ltp_pomdp/2_proj_trial/julia_110/BetaZero.jl/scripts/run_graph_evaluations.jl:544
+sgemm_itcopy_HASWELL at /home/rajesh/.julia/juliaup/julia-1.10.10+0.x64.linux.gnu/bin/../lib/julia/libopenblas64_.so (unknown line)
+sgemm_nn at /home/rajesh/.julia/juliaup/julia-1.10.10+0.x64.linux.gnu/bin/../lib/julia/libopenblas64_.so (unknown line)
+sgemm_64_ at /home/rajesh/.julia/juliaup/julia-1.10.10+0.x64.linux.gnu/bin/../lib/julia/libopenblas64_.so (unknown line)
+gemm! at /cache/build/builder-amdci5-7/julialang/julia-release-1-dot-10/usr/share/julia/stdlib/v1.10/LinearAlgebra/src/blas.jl:1524
+gemm_wrapper! at /cache/build/builder-amdci5-7/julialang/julia-release-1-dot-10/usr/share/julia/stdlib/v1.10/LinearAlgebra/src/matmul.jl:605
+generic_matmatmul! at /cache/build/builder-amdci5-7/julialang/julia-release-1-dot-10/usr/share/julia/stdlib/v1.10/LinearAlgebra/src/matmul.jl:352 [inlined]
+mul! at /cache/build/builder-amdci5-7/julialang/julia-release-1-dot-10/usr/share/julia/stdlib/v1.10/LinearAlgebra/src/matmul.jl:263 [inlined]
+mul! at /cache/build/builder-amdci5-7/julialang/julia-release-1-dot-10/usr/share/julia/stdlib/v1.10/LinearAlgebra/src/matmul.jl:237 [inlined]
+* at /cache/build/builder-amdci5-7/julialang/julia-release-1-dot-10/usr/share/julia/stdlib/v1.10/LinearAlgebra/src/matmul.jl:113
+Dense at /home/rajesh/.julia/packages/Flux/uRn8o/src/layers/basic.jl:199 [inlined]
+macro expansion at /home/rajesh/.julia/packages/Flux/uRn8o/src/layers/basic.jl:68 [inlined]
+_applychain at /home/rajesh/.julia/packages/Flux/uRn8o/src/layers/basic.jl:68
+Chain at /home/rajesh/.julia/packages/Flux/uRn8o/src/layers/basic.jl:65
+unknown function (ip: 0x729887e4bdd5)
+_jl_invoke at /cache/build/builder-amdci5-7/julialang/julia-release-1-dot-10/src/gf.c:2895 [inlined]
+ijl_apply_generic at /cache/build/builder-amdci5-7/julialang/julia-release-1-dot-10/src/gf.c:3077
+GlobalModel at /home/rajesh/rajesh/research/ltp_pomdp/2_proj_trial/julia_110/BetaZero.jl/src/graph_neural_network.jl:263
+unknown function (ip: 0x729887e6b709)
+_jl_invoke at /cache/build/builder-amdci5-7/julialang/julia-release-1-dot-10/src/gf.c:2895 [inlined]
+ijl_apply_generic at /cache/build/builder-amdci5-7/julialang/julia-release-1-dot-10/src/gf.c:3077
+HeteroGNN_global_Fast at /home/rajesh/rajesh/research/ltp_pomdp/2_proj_trial/julia_110/BetaZero.jl/src/graph_neural_network.jl:386
+GNN_Val_Fast at /home/rajesh/rajesh/research/ltp_pomdp/2_proj_trial/julia_110/BetaZero.jl/src/graph_neural_network.jl:451
+gnn_value_lookup at /home/rajesh/rajesh/research/ltp_pomdp/2_proj_trial/julia_110/BetaZero.jl/src/gammazero_evaluation.jl:171
+unknown function (ip: 0x729887e2d9c0)
+_jl_invoke at /cache/build/builder-amdci5-7/julialang/julia-release-1-dot-10/src/gf.c:2895 [inlined]
+ijl_apply_generic at /cache/build/builder-amdci5-7/julialang/julia-release-1-dot-10/src/gf.c:3077
+estimate_action_value_with_gnn at /home/rajesh/rajesh/research/ltp_pomdp/2_proj_trial/julia_110/BetaZero.jl/src/evaluation_framework.jl:1202
+select_greedy_action_by_value_gnn at /home/rajesh/rajesh/research/ltp_pomdp/2_proj_trial/julia_110/BetaZero.jl/src/evaluation_framework.jl:1241
+unknown function (ip: 0x729911be6128)
+_jl_invoke at /cache/build/builder-amdci5-7/julialang/julia-release-1-dot-10/src/gf.c:2895 [inlined]
+ijl_apply_generic at /cache/build/builder-amdci5-7/julialang/julia-release-1-dot-10/src/gf.c:3077
+run_raw_value_episode_gnn at /home/rajesh/rajesh/research/ltp_pomdp/2_proj_trial/julia_110/BetaZero.jl/src/evaluation_framework.jl:1300
+unknown function (ip: 0x729911be3c91)
+_jl_invoke at /cache/build/builder-amdci5-7/julialang/julia-release-1-dot-10/src/gf.c:2895 [inlined]
+ijl_apply_generic at /cache/build/builder-amdci5-7/julialang/julia-release-1-dot-10/src/gf.c:3077
+#81 at /home/rajesh/rajesh/research/ltp_pomdp/2_proj_trial/julia_110/BetaZero.jl/src/evaluation_framework.jl:1004
+#1026 at ./asyncmap.jl:94
+unknown function (ip: 0x729911be2d7c)
+_jl_invoke at /cache/build/builder-amdci5-7/julialang/julia-release-1-dot-10/src/gf.c:2895 [inlined]
+ijl_apply_generic at /cache/build/builder-amdci5-7/julialang/julia-release-1-dot-10/src/gf.c:3077
+jl_apply at /cache/build/builder-amdci5-7/julialang/julia-release-1-dot-10/src/julia.h:1982 [inlined]
+do_apply at /cache/build/builder-amdci5-7/julialang/julia-release-1-dot-10/src/builtins.c:768
+#1042 at ./asyncmap.jl:228
+unknown function (ip: 0x729911bdfe32)
+_jl_invoke at /cache/build/builder-amdci5-7/julialang/julia-release-1-dot-10/src/gf.c:2895 [inlined]
+ijl_apply_generic at /cache/build/builder-amdci5-7/julialang/julia-release-1-dot-10/src/gf.c:3077
+jl_apply at /cache/build/builder-amdci5-7/julialang/julia-release-1-dot-10/src/julia.h:1982 [inlined]
+start_task at /cache/build/builder-amdci5-7/julialang/julia-release-1-dot-10/src/task.c:1256
+unknown function (ip: (nil))
+Allocations: 207228172 (Pool: 205341783; Big: 1886389); GC: 1082
+============================================================
+Evaluation Framework with TrainingConfig Integration
+============================================================
+Run main(n) where n is 1-8 for different examples.
+
+Quick functions:
+  quick_test()        - Quick test with minimal episodes
+  full_evaluation()   - Full evaluation with all baselines
+  train_and_compare() - Train GammaZero and compare
+
+Recommended: main(1) to use TrainingConfig directly
+============================================================
+Example 2: Train and Test with TrainingConfig
+============================================================
+Running TEST ONLY mode...
+Loading model from: /home/rajesh/rajesh/research/ltp_pomdp/2_proj_trial/julia_110/BetaZero.jl/models/lightdark_seed42_ad0e_00_dropout0_1_gnn_rounds3_heads2_hidden_dim128_lr5e-04_max_steps30_n_collect10_n_mcts_iterations50_wd1e-04/model_e10_20250908_230043.bson
+  Epoch: 10, Val Loss: 0.1086
+
+============================================================
+EVALUATION PHASE
+============================================================
+
+Evaluating: gammazero
+  Mode: RAW_VALUE
+
+Model capabilities:
+  Train mode: unknown
+  Can compute value: false
+  Can compute policy: false

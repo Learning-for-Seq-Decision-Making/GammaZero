@@ -1,0 +1,16 @@
+name = "Rearrangement"
+uuid = "b7c3f9ec-abbf-437d-926a-6015fba591e6"
+authors = ["RDM"]
+version = "0.1.0"
+
+[deps]
+MultiObjectSearch = "12345678-1234-5678-1234-567812345678"
+POMDPs = "a93abf59-7444-517b-a68a-c42f96afdd7d"
+POMDPTools = "7588e00f-9cae-40de-98dc-e0c70c48cdd7"
+StaticArrays = "90137ffa-7385-5640-81b9-e52037218182"
+LinearAlgebra = "37e2e46d-f89d-539d-b4ee-838fcccc9c8e"
+Random = "9a3f8284-a2c9-5f02-9a11-845980a1fd5c"
+Compose = "a81c6b42-2e10-5240-aca2-a61377ecd94b"
+ParticleBeliefs = "aa14124c-3bd6-4f21-947b-abce5ea6e230"
+ParticleFilters = "c8b314e2-9260-5cf8-ae76-3be7461ca6d0"
+StatsBase = "2913bbd2-ae8a-5f71-8c99-4fb6c76f3a91"

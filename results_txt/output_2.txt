@@ -1,0 +1,68 @@
+┌ Warning: CUDA runtime library `libcublasLt.so.12` was loaded from a system path, `/usr/local/cuda-12.6/lib64/libcublasLt.so.12`.
+│ This may cause errors.
+│ 
+│ If you're running under a profiler, this situation is expected. Otherwise,
+│ ensure that your library path environment variable (e.g., `PATH` on Windows
+│ or `LD_LIBRARY_PATH` on Linux) does not include CUDA library paths.
+│ 
+│ In any other case, please file an issue.
+└ @ CUDA ~/.julia/packages/CUDA/ja0IX/src/initialization.jl:218
+┌ Warning: CUDA runtime library `libnvJitLink.so.12` was loaded from a system path, `/usr/local/cuda-12.6/lib64/libnvJitLink.so.12`.
+│ This may cause errors.
+│ 
+│ If you're running under a profiler, this situation is expected. Otherwise,
+│ ensure that your library path environment variable (e.g., `PATH` on Windows
+│ or `LD_LIBRARY_PATH` on Linux) does not include CUDA library paths.
+│ 
+│ In any other case, please file an issue.
+└ @ CUDA ~/.julia/packages/CUDA/ja0IX/src/initialization.jl:218
+┌ Warning: CUDA runtime library `libcusparse.so.12` was loaded from a system path, `/usr/local/cuda-12.6/lib64/libcusparse.so.12`.
+│ This may cause errors.
+│ 
+│ If you're running under a profiler, this situation is expected. Otherwise,
+│ ensure that your library path environment variable (e.g., `PATH` on Windows
+│ or `LD_LIBRARY_PATH` on Linux) does not include CUDA library paths.
+│ 
+│ In any other case, please file an issue.
+└ @ CUDA ~/.julia/packages/CUDA/ja0IX/src/initialization.jl:218
+ERROR: LoadError: TaskFailedException
+
+    nested task error: LoadError: ArgumentError: Package RockSample not found in current path.
+    - Run `import Pkg; Pkg.add("RockSample")` to install the RockSample package.
+    Stacktrace:
+      [1] macro expansion
+        @ ./loading.jl:1842 [inlined]
+      [2] macro expansion
+        @ ./lock.jl:267 [inlined]
+      [3] __require(into::Module, mod::Symbol)
+        @ Base ./loading.jl:1823
+      [4] #invoke_in_world#3
+        @ ./essentials.jl:926 [inlined]
+      [5] invoke_in_world
+        @ ./essentials.jl:923 [inlined]
+      [6] require(into::Module, mod::Symbol)
+        @ Base ./loading.jl:1816
+      [7] include(fname::String)
+        @ Base.MainInclude ./client.jl:494
+      [8] top-level scope
+        @ ~/rajesh/research/ltp_pomdp/2_proj_trial/julia_110/BetaZero.jl/scripts/launch_rocksample.jl:8
+      [9] eval
+        @ ./boot.jl:385 [inlined]
+     [10] (::Distributed.var"#172#174"{Module, Expr})()
+        @ Distributed ~/.julia/juliaup/julia-1.10.10+0.x64.linux.gnu/share/julia/stdlib/v1.10/Distributed/src/macros.jl:233
+    in expression starting at /home/rajesh/rajesh/research/ltp_pomdp/2_proj_trial/julia_110/BetaZero.jl/scripts/representation_rocksample.jl:2
+Stacktrace:
+ [1] sync_end(c::Channel{Any})
+   @ Base ./task.jl:455
+ [2] macro expansion
+   @ ./task.jl:487 [inlined]
+ [3] remotecall_eval(m::Module, procs::Vector{Int64}, ex::Expr)
+   @ Distributed ~/.julia/juliaup/julia-1.10.10+0.x64.linux.gnu/share/julia/stdlib/v1.10/Distributed/src/macros.jl:219
+ [4] top-level scope
+   @ ~/.julia/juliaup/julia-1.10.10+0.x64.linux.gnu/share/julia/stdlib/v1.10/Distributed/src/macros.jl:203
+ [5] include(fname::String)
+   @ Base.MainInclude ./client.jl:494
+ [6] top-level scope
+   @ ~/rajesh/research/ltp_pomdp/2_proj_trial/julia_110/BetaZero.jl/scripts/train_rocksample.jl:1
+in expression starting at /home/rajesh/rajesh/research/ltp_pomdp/2_proj_trial/julia_110/BetaZero.jl/scripts/launch_rocksample.jl:5
+in expression starting at /home/rajesh/rajesh/research/ltp_pomdp/2_proj_trial/julia_110/BetaZero.jl/scripts/train_rocksample.jl:1

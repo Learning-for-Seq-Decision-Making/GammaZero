@@ -1,0 +1,249 @@
+WARNING: both UnicodePlots and Plots export "title!"; uses of it in module BetaZero must be qualified
+WARNING: both UnicodePlots and Plots export "ylabel!"; uses of it in module BetaZero must be qualified
+WARNING: both UnicodePlots and Plots export "xlabel!"; uses of it in module BetaZero must be qualified
+WARNING: both UnicodePlots and Plots export "savefig"; uses of it in module BetaZero must be qualified
+WARNING: both DataStructures and Graphs export "complement"; uses of it in module GammaZero must be qualified
+WARNING: both StatsBase and Graphs export "weights"; uses of it in module GammaZero must be qualified
+WARNING: both SHA and ProgressMeter export "update!"; uses of it in module GammaZero must be qualified
+WARNING: both Dates and ChainRulesCore export "canonicalize"; uses of it in module GammaZero must be qualified
+WARNING: both DataFrames and MLUtils export "flatten"; uses of it in module GammaZero must be qualified
+WARNING: both DataFrames and MLUtils export "unstack"; uses of it in module GammaZero must be qualified
+┌ Warning: CUDA runtime library `libcublasLt.so.12` was loaded from a system path, `/usr/local/cuda-12.6/lib64/libcublasLt.so.12`.
+│ This may cause errors.
+│ 
+│ If you're running under a profiler, this situation is expected. Otherwise,
+│ ensure that your library path environment variable (e.g., `PATH` on Windows
+│ or `LD_LIBRARY_PATH` on Linux) does not include CUDA library paths.
+│ 
+│ In any other case, please file an issue.
+└ @ CUDA ~/.julia/packages/CUDA/ja0IX/src/initialization.jl:218
+┌ Warning: CUDA runtime library `libnvJitLink.so.12` was loaded from a system path, `/usr/local/cuda-12.6/lib64/libnvJitLink.so.12`.
+│ This may cause errors.
+│ 
+│ If you're running under a profiler, this situation is expected. Otherwise,
+│ ensure that your library path environment variable (e.g., `PATH` on Windows
+│ or `LD_LIBRARY_PATH` on Linux) does not include CUDA library paths.
+│ 
+│ In any other case, please file an issue.
+└ @ CUDA ~/.julia/packages/CUDA/ja0IX/src/initialization.jl:218
+┌ Warning: CUDA runtime library `libcusparse.so.12` was loaded from a system path, `/usr/local/cuda-12.6/lib64/libcusparse.so.12`.
+│ This may cause errors.
+│ 
+│ If you're running under a profiler, this situation is expected. Otherwise,
+│ ensure that your library path environment variable (e.g., `PATH` on Windows
+│ or `LD_LIBRARY_PATH` on Linux) does not include CUDA library paths.
+│ 
+│ In any other case, please file an issue.
+└ @ CUDA ~/.julia/packages/CUDA/ja0IX/src/initialization.jl:218
+┌ Error: Error loading tracking data: MethodError(convert, (String, :n_mcts_iterations), 0x0000000000007f2c)
+└ @ Main.GammaZero ~/rajesh/research/ltp_pomdp/2_proj_trial/julia_110/BetaZero.jl/src/model_manager.jl:239
+ERROR: LoadError: On worker 2:
+UndefVarError: `EvaluationFramework` not defined
+Stacktrace:
+  [1] deserialize_module
+    @ ~/.julia/juliaup/julia-1.10.10+0.x64.linux.gnu/share/julia/stdlib/v1.10/Serialization/src/Serialization.jl:997
+  [2] handle_deserialize
+    @ ~/.julia/juliaup/julia-1.10.10+0.x64.linux.gnu/share/julia/stdlib/v1.10/Serialization/src/Serialization.jl:896
+  [3] deserialize
+    @ ~/.julia/juliaup/julia-1.10.10+0.x64.linux.gnu/share/julia/stdlib/v1.10/Serialization/src/Serialization.jl:814
+  [4] deserialize_datatype
+    @ ~/.julia/juliaup/julia-1.10.10+0.x64.linux.gnu/share/julia/stdlib/v1.10/Serialization/src/Serialization.jl:1398
+  [5] handle_deserialize
+    @ ~/.julia/juliaup/julia-1.10.10+0.x64.linux.gnu/share/julia/stdlib/v1.10/Serialization/src/Serialization.jl:867
+  [6] deserialize
+    @ ~/.julia/juliaup/julia-1.10.10+0.x64.linux.gnu/share/julia/stdlib/v1.10/Serialization/src/Serialization.jl:814
+  [7] handle_deserialize
+    @ ~/.julia/juliaup/julia-1.10.10+0.x64.linux.gnu/share/julia/stdlib/v1.10/Serialization/src/Serialization.jl:874
+  [8] deserialize
+    @ ~/.julia/juliaup/julia-1.10.10+0.x64.linux.gnu/share/julia/stdlib/v1.10/Serialization/src/Serialization.jl:814 [inlined]
+  [9] deserialize_msg
+    @ ~/.julia/juliaup/julia-1.10.10+0.x64.linux.gnu/share/julia/stdlib/v1.10/Distributed/src/messages.jl:87
+ [10] #invokelatest#2
+    @ ./essentials.jl:892 [inlined]
+ [11] invokelatest
+    @ ./essentials.jl:889 [inlined]
+ [12] message_handler_loop
+    @ ~/.julia/juliaup/julia-1.10.10+0.x64.linux.gnu/share/julia/stdlib/v1.10/Distributed/src/process_messages.jl:176
+ [13] process_tcp_streams
+    @ ~/.julia/juliaup/julia-1.10.10+0.x64.linux.gnu/share/julia/stdlib/v1.10/Distributed/src/process_messages.jl:133
+ [14] #103
+    @ ~/.julia/juliaup/julia-1.10.10+0.x64.linux.gnu/share/julia/stdlib/v1.10/Distributed/src/process_messages.jl:121
+Stacktrace:
+  [1] (::Base.var"#1036#1038")(x::Task)
+    @ Base ./asyncmap.jl:171
+  [2] foreach(f::Base.var"#1036#1038", itr::Vector{Any})
+    @ Base ./abstractarray.jl:3098
+  [3] maptwice(wrapped_f::Function, chnl::Channel{Any}, worker_tasks::Vector{Any}, c::UnitRange{Int64})
+    @ Base ./asyncmap.jl:171
+  [4] wrap_n_exec_twice
+    @ ./asyncmap.jl:147 [inlined]
+  [5] #async_usemap#1021
+    @ ./asyncmap.jl:97 [inlined]
+  [6] async_usemap
+    @ ./asyncmap.jl:78 [inlined]
+  [7] #asyncmap#1020
+    @ ./asyncmap.jl:75 [inlined]
+  [8] asyncmap
+    @ ./asyncmap.jl:74 [inlined]
+  [9] pmap(f::Function, p::WorkerPool, c::UnitRange{Int64}; distributed::Bool, batch_size::Int64, on_error::Nothing, retry_delays::Vector{Any}, retry_check::Nothing)
+    @ Distributed ~/.julia/juliaup/julia-1.10.10+0.x64.linux.gnu/share/julia/stdlib/v1.10/Distributed/src/pmap.jl:126
+ [10] pmap(f::Function, p::WorkerPool, c::UnitRange{Int64})
+    @ Distributed ~/.julia/juliaup/julia-1.10.10+0.x64.linux.gnu/share/julia/stdlib/v1.10/Distributed/src/pmap.jl:99
+ [11] pmap(f::Function, c::UnitRange{Int64}; kwargs::@Kwargs{})
+    @ Distributed ~/.julia/juliaup/julia-1.10.10+0.x64.linux.gnu/share/julia/stdlib/v1.10/Distributed/src/pmap.jl:156
+ [12] pmap
+    @ ~/.julia/juliaup/julia-1.10.10+0.x64.linux.gnu/share/julia/stdlib/v1.10/Distributed/src/pmap.jl:156 [inlined]
+ [13] evaluate_baseline(pomdp::LightDarkPOMDP, planner::GammaZeroPolicy{GNN_Val_Fast}, updater::ParticleHistoryBeliefUpdater, baseline_name::Symbol, config::EvaluationConfig; eval_mode::Symbol, debug::Bool)
+    @ Main.EvaluationFramework ~/rajesh/research/ltp_pomdp/2_proj_trial/julia_110/BetaZero.jl/src/evaluation_framework.jl:994
+ [14] evaluate_models!(runner::EvaluationRunner)
+    @ Main.EvaluationFramework ~/rajesh/research/ltp_pomdp/2_proj_trial/julia_110/BetaZero.jl/src/evaluation_framework.jl:808
+ [15] run_mode(runner::EvaluationRunner)
+    @ Main.EvaluationFramework ~/rajesh/research/ltp_pomdp/2_proj_trial/julia_110/BetaZero.jl/src/evaluation_framework.jl:441
+ [16] run_with_training_config(; mode::Symbol, baselines::Vector{Symbol}, additional_baseline_configs::Dict{Symbol, Dict{Symbol, Any}}, project_root::String)
+    @ Main.EvaluationFramework ~/rajesh/research/ltp_pomdp/2_proj_trial/julia_110/BetaZero.jl/src/evaluation_framework.jl:318
+ [17] run_with_training_config
+    @ ~/rajesh/research/ltp_pomdp/2_proj_trial/julia_110/BetaZero.jl/src/evaluation_framework.jl:212 [inlined]
+ [18] example_train_test_with_config()
+    @ Main ~/rajesh/research/ltp_pomdp/2_proj_trial/julia_110/BetaZero.jl/scripts/run_graph_evaluations.jl:80
+ [19] main(example::Int64)
+    @ Main ~/rajesh/research/ltp_pomdp/2_proj_trial/julia_110/BetaZero.jl/scripts/run_graph_evaluations.jl:461
+ [20] top-level scope
+    @ ~/rajesh/research/ltp_pomdp/2_proj_trial/julia_110/BetaZero.jl/scripts/run_graph_evaluations.jl:552
+in expression starting at /home/rajesh/rajesh/research/ltp_pomdp/2_proj_trial/julia_110/BetaZero.jl/scripts/run_graph_evaluations.jl:550
+      From worker 4:	┌ Warning: CUDA runtime library `libcublasLt.so.12` was loaded from a system path, `/usr/local/cuda-12.6/lib64/libcublasLt.so.12`.
+      From worker 4:	│ This may cause errors.
+      From worker 4:	│ 
+      From worker 4:	│ If you're running under a profiler, this situation is expected. Otherwise,
+      From worker 4:	│ ensure that your library path environment variable (e.g., `PATH` on Windows
+      From worker 4:	│ or `LD_LIBRARY_PATH` on Linux) does not include CUDA library paths.
+      From worker 4:	│ 
+      From worker 4:	│ In any other case, please file an issue.
+      From worker 4:	└ @ CUDA ~/.julia/packages/CUDA/ja0IX/src/initialization.jl:218
+      From worker 4:	┌ Warning: CUDA runtime library `libnvJitLink.so.12` was loaded from a system path, `/usr/local/cuda-12.6/lib64/libnvJitLink.so.12`.
+      From worker 4:	│ This may cause errors.
+      From worker 4:	│ 
+      From worker 4:	│ If you're running under a profiler, this situation is expected. Otherwise,
+      From worker 4:	│ ensure that your library path environment variable (e.g., `PATH` on Windows
+      From worker 4:	│ or `LD_LIBRARY_PATH` on Linux) does not include CUDA library paths.
+      From worker 4:	│ 
+      From worker 4:	│ In any other case, please file an issue.
+      From worker 4:	└ @ CUDA ~/.julia/packages/CUDA/ja0IX/src/initialization.jl:218
+      From worker 4:	┌ Warning: CUDA runtime library `libcusparse.so.12` was loaded from a system path, `/usr/local/cuda-12.6/lib64/libcusparse.so.12`.
+      From worker 4:	│ This may cause errors.
+      From worker 4:	│ 
+      From worker 4:	│ If you're running under a profiler, this situation is expected. Otherwise,
+      From worker 4:	│ ensure that your library path environment variable (e.g., `PATH` on Windows
+      From worker 4:	│ or `LD_LIBRARY_PATH` on Linux) does not include CUDA library paths.
+      From worker 4:	│ 
+      From worker 4:	│ In any other case, please file an issue.
+      From worker 4:	└ @ CUDA ~/.julia/packages/CUDA/ja0IX/src/initialization.jl:218
+      From worker 2:	┌ Warning: CUDA runtime library `libcublasLt.so.12` was loaded from a system path, `/usr/local/cuda-12.6/lib64/libcublasLt.so.12`.
+      From worker 2:	│ This may cause errors.
+      From worker 2:	│ 
+      From worker 2:	│ If you're running under a profiler, this situation is expected. Otherwise,
+      From worker 2:	│ ensure that your library path environment variable (e.g., `PATH` on Windows
+      From worker 2:	│ or `LD_LIBRARY_PATH` on Linux) does not include CUDA library paths.
+      From worker 2:	│ 
+      From worker 2:	│ In any other case, please file an issue.
+      From worker 2:	└ @ CUDA ~/.julia/packages/CUDA/ja0IX/src/initialization.jl:218
+      From worker 2:	┌ Warning: CUDA runtime library `libnvJitLink.so.12` was loaded from a system path, `/usr/local/cuda-12.6/lib64/libnvJitLink.so.12`.
+      From worker 2:	│ This may cause errors.
+      From worker 2:	│ 
+      From worker 2:	│ If you're running under a profiler, this situation is expected. Otherwise,
+      From worker 2:	│ ensure that your library path environment variable (e.g., `PATH` on Windows
+      From worker 2:	│ or `LD_LIBRARY_PATH` on Linux) does not include CUDA library paths.
+      From worker 2:	│ 
+      From worker 2:	│ In any other case, please file an issue.
+      From worker 2:	└ @ CUDA ~/.julia/packages/CUDA/ja0IX/src/initialization.jl:218
+      From worker 2:	┌ Warning: CUDA runtime library `libcusparse.so.12` was loaded from a system path, `/usr/local/cuda-12.6/lib64/libcusparse.so.12`.
+      From worker 2:	│ This may cause errors.
+      From worker 2:	│ 
+      From worker 2:	│ If you're running under a profiler, this situation is expected. Otherwise,
+      From worker 2:	│ ensure that your library path environment variable (e.g., `PATH` on Windows
+      From worker 2:	│ or `LD_LIBRARY_PATH` on Linux) does not include CUDA library paths.
+      From worker 2:	│ 
+      From worker 2:	│ In any other case, please file an issue.
+      From worker 2:	└ @ CUDA ~/.julia/packages/CUDA/ja0IX/src/initialization.jl:218
+      From worker 5:	┌ Warning: CUDA runtime library `libcublasLt.so.12` was loaded from a system path, `/usr/local/cuda-12.6/lib64/libcublasLt.so.12`.
+      From worker 5:	│ This may cause errors.
+      From worker 5:	│ 
+      From worker 5:	│ If you're running under a profiler, this situation is expected. Otherwise,
+      From worker 5:	│ ensure that your library path environment variable (e.g., `PATH` on Windows
+      From worker 5:	│ or `LD_LIBRARY_PATH` on Linux) does not include CUDA library paths.
+      From worker 5:	│ 
+      From worker 5:	│ In any other case, please file an issue.
+      From worker 5:	└ @ CUDA ~/.julia/packages/CUDA/ja0IX/src/initialization.jl:218
+      From worker 5:	┌ Warning: CUDA runtime library `libnvJitLink.so.12` was loaded from a system path, `/usr/local/cuda-12.6/lib64/libnvJitLink.so.12`.
+      From worker 5:	│ This may cause errors.
+      From worker 5:	│ 
+      From worker 5:	│ If you're running under a profiler, this situation is expected. Otherwise,
+      From worker 5:	│ ensure that your library path environment variable (e.g., `PATH` on Windows
+      From worker 5:	│ or `LD_LIBRARY_PATH` on Linux) does not include CUDA library paths.
+      From worker 5:	│ 
+      From worker 5:	│ In any other case, please file an issue.
+      From worker 5:	└ @ CUDA ~/.julia/packages/CUDA/ja0IX/src/initialization.jl:218
+      From worker 3:	┌ Warning: CUDA runtime library `libcublasLt.so.12` was loaded from a system path, `/usr/local/cuda-12.6/lib64/libcublasLt.so.12`.
+      From worker 3:	│ This may cause errors.
+      From worker 3:	│ 
+      From worker 3:	│ If you're running under a profiler, this situation is expected. Otherwise,
+      From worker 3:	│ ensure that your library path environment variable (e.g., `PATH` on Windows
+      From worker 3:	│ or `LD_LIBRARY_PATH` on Linux) does not include CUDA library paths.
+      From worker 3:	│ 
+      From worker 3:	│ In any other case, please file an issue.
+      From worker 3:	└ @ CUDA ~/.julia/packages/CUDA/ja0IX/src/initialization.jl:218
+      From worker 3:	┌ Warning: CUDA runtime library `libnvJitLink.so.12` was loaded from a system path, `/usr/local/cuda-12.6/lib64/libnvJitLink.so.12`.
+      From worker 3:	│ This may cause errors.
+      From worker 3:	│ 
+      From worker 3:	│ If you're running under a profiler, this situation is expected. Otherwise,
+      From worker 3:	│ ensure that your library path environment variable (e.g., `PATH` on Windows
+      From worker 3:	│ or `LD_LIBRARY_PATH` on Linux) does not include CUDA library paths.
+      From worker 3:	│ 
+      From worker 3:	│ In any other case, please file an issue.
+      From worker 3:	└ @ CUDA ~/.julia/packages/CUDA/ja0IX/src/initialization.jl:218
+      From worker 3:	┌ Warning: CUDA runtime library `libcusparse.so.12` was loaded from a system path, `/usr/local/cuda-12.6/lib64/libcusparse.so.12`.
+      From worker 3:	│ This may cause errors.
+      From worker 3:	│ 
+      From worker 3:	│ If you're running under a profiler, this situation is expected. Otherwise,
+      From worker 3:	│ ensure that your library path environment variable (e.g., `PATH` on Windows
+      From worker 3:	│ or `LD_LIBRARY_PATH` on Linux) does not include CUDA library paths.
+      From worker 3:	│ 
+      From worker 3:	│ In any other case, please file an issue.
+      From worker 3:	└ @ CUDA ~/.julia/packages/CUDA/ja0IX/src/initialization.jl:218
+      From worker 5:	┌ Warning: CUDA runtime library `libcusparse.so.12` was loaded from a system path, `/usr/local/cuda-12.6/lib64/libcusparse.so.12`.
+      From worker 5:	│ This may cause errors.
+      From worker 5:	│ 
+      From worker 5:	│ If you're running under a profiler, this situation is expected. Otherwise,
+      From worker 5:	│ ensure that your library path environment variable (e.g., `PATH` on Windows
+      From worker 5:	│ or `LD_LIBRARY_PATH` on Linux) does not include CUDA library paths.
+      From worker 5:	│ 
+      From worker 5:	│ In any other case, please file an issue.
+      From worker 5:	└ @ CUDA ~/.julia/packages/CUDA/ja0IX/src/initialization.jl:218
+============================================================
+Evaluation Framework with TrainingConfig Integration
+============================================================
+Run main(n) where n is 1-8 for different examples.
+
+Quick functions:
+  quick_test()        - Quick test with minimal episodes
+  full_evaluation()   - Full evaluation with all baselines
+  train_and_compare() - Train GammaZero and compare
+
+Recommended: main(1) to use TrainingConfig directly
+============================================================
+Example 2: Train and Test with TrainingConfig
+============================================================
+Running TEST ONLY mode...
+Loading model from: /home/rajesh/rajesh/research/ltp_pomdp/2_proj_trial/julia_110/BetaZero.jl/models/lightdark_seed42_ad0e_00_dropout0_1_gnn_rounds3_heads2_hidden_dim128_lr5e-04_max_steps30_n_collect10_n_mcts_iterations50_wd1e-04/model_e10_20250908_230043.bson
+  Epoch: 10, Val Loss: 0.1086
+
+============================================================
+EVALUATION PHASE
+============================================================
+
+Evaluating: gammazero
+  Mode: RAW_VALUE
+
+Model capabilities:
+  Train mode: unknown
+  Can compute value: false
+  Can compute policy: false

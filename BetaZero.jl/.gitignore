@@ -1,0 +1,10 @@
+Manifest.toml
+*.bson
+tex/*.pdf
+tex/*.aux
+tex/*.log
+tex/data
+scratch
+notes
+.git-moved
+.github-moved

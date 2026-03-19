@@ -1,0 +1,85 @@
+============================================================
+Starting GammaZero Training for LightDark (Sequential)
+============================================================
+Configuration:
+  Problem: LightDark(10)
+  Episodes: 50
+  Epochs: 20
+  MCTS iterations: 30
+  Mode: Sequential (no parallelization)
+============================================================
+
+=== EDGE DATA INSPECTION ===
+
+Edge type: (:regular, :connects, :regular)
+  Number of edges: 31
+  Has edata entry: yes
+  Edata keys: [:weight, :features]
+    weight:
+      Type: Vector{Float32}
+      Size: (31,)
+      First 5 elements: Float32[0.05, 0.05, 0.05, 0.05, 0.2]
+    features:
+      Type: Matrix{Float32}
+      Size: (4, 31)
+      First 3 edge features:
+        Edge 1: Float32[1.0, 0.0, 0.0, 0.05]
+        Edge 2: Float32[1.0, 0.0, 0.0, 0.05]
+        Edge 3: Float32[1.0, 0.0, 0.0, 0.05]
+
+Edge type: (:global, :self, :global)
+  Number of edges: 1
+  Has edata entry: yes
+  Edata keys: Symbol[]
+
+
+Testing batch collation with 3 graphs
+
+Graph 1:
+  regular nodes: 40
+    features shape: (16, 40)
+  global nodes: 1
+    features shape: (16, 1)
+  (:regular, :connects, :regular) edges: 31
+    has edge features: yes
+  (:global, :self, :global) edges: 1
+    has edge features: no
+
+Graph 2:
+  regular nodes: 39
+    features shape: (16, 39)
+  global nodes: 1
+    features shape: (16, 1)
+  (:regular, :connects, :regular) edges: 28
+    has edge features: yes
+  (:global, :self, :global) edges: 1
+    has edge features: no
+
+Graph 3:
+  regular nodes: 40
+    features shape: (16, 40)
+  global nodes: 1
+    features shape: (16, 1)
+  (:regular, :connects, :regular) edges: 30
+    has edge features: yes
+  (:global, :self, :global) edges: 1
+    has edge features: no
+
+=== BATCHED GRAPH ===
+Batched values shape: (3,)
+Node types and counts:
+  regular: 119 nodes
+    features shape: (16, 119)
+  global: 3 nodes
+    features shape: (16, 3)
+Edge types and counts:
+  (:regular, :connects, :regular): 89 edges
+    min/max source: 24, 119
+    min/max dest: 1, 100
+    has edge features: yes
+      weight: (89,)
+      features: (4, 89)
+  (:global, :self, :global): 3 edges
+    min/max source: 1, 3
+    min/max dest: 1, 3
+    has edge features: no

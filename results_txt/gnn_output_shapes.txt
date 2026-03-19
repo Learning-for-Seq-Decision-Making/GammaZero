@@ -1,0 +1,333 @@
+WARNING: Method definition (::Type{BetaZero.NormalizationLayer{T, S} where S where T})(T, T, S) where {T, S} in module BetaZero at /home/rajesh/rajesh/research/ltp_pomdp/2_proj_trial/julia_110/BetaZero.jl/src/neural_network.jl:124 overwritten at /home/rajesh/rajesh/research/ltp_pomdp/2_proj_trial/julia_110/BetaZero.jl/src/neural_network.jl:129.
+ERROR: Method overwriting is not permitted during Module precompilation. Use `__precompile__(false)` to opt-out of precompilation.
+┌ Warning: CUDA runtime library `libcublasLt.so.12` was loaded from a system path, `/usr/local/cuda-12.6/lib64/libcublasLt.so.12`.
+│ This may cause errors.
+│ 
+│ If you're running under a profiler, this situation is expected. Otherwise,
+│ ensure that your library path environment variable (e.g., `PATH` on Windows
+│ or `LD_LIBRARY_PATH` on Linux) does not include CUDA library paths.
+│ 
+│ In any other case, please file an issue.
+└ @ CUDA ~/.julia/packages/CUDA/ja0IX/src/initialization.jl:218
+┌ Warning: CUDA runtime library `libnvJitLink.so.12` was loaded from a system path, `/usr/local/cuda-12.6/lib64/libnvJitLink.so.12`.
+│ This may cause errors.
+│ 
+│ If you're running under a profiler, this situation is expected. Otherwise,
+│ ensure that your library path environment variable (e.g., `PATH` on Windows
+│ or `LD_LIBRARY_PATH` on Linux) does not include CUDA library paths.
+│ 
+│ In any other case, please file an issue.
+└ @ CUDA ~/.julia/packages/CUDA/ja0IX/src/initialization.jl:218
+┌ Warning: CUDA runtime library `libcusparse.so.12` was loaded from a system path, `/usr/local/cuda-12.6/lib64/libcusparse.so.12`.
+│ This may cause errors.
+│ 
+│ If you're running under a profiler, this situation is expected. Otherwise,
+│ ensure that your library path environment variable (e.g., `PATH` on Windows
+│ or `LD_LIBRARY_PATH` on Linux) does not include CUDA library paths.
+│ 
+│ In any other case, please file an issue.
+└ @ CUDA ~/.julia/packages/CUDA/ja0IX/src/initialization.jl:218
+WARNING: Method definition (::BetaZero.var"#penalty#143"{λ})() in module BetaZero at /home/rajesh/rajesh/research/ltp_pomdp/2_proj_trial/julia_110/BetaZero.jl/src/neural_network.jl:240 overwritten at /home/rajesh/rajesh/research/ltp_pomdp/2_proj_trial/julia_110/BetaZero.jl/src/neural_network.jl:249.
+WARNING: both UnicodePlots and Plots export "savefig"; uses of it in module BetaZero must be qualified
+┌ Warning: CUDA runtime library `libcublasLt.so.12` was loaded from a system path, `/usr/local/cuda-12.6/lib64/libcublasLt.so.12`.
+│ This may cause errors.
+│ 
+│ If you're running under a profiler, this situation is expected. Otherwise,
+│ ensure that your library path environment variable (e.g., `PATH` on Windows
+│ or `LD_LIBRARY_PATH` on Linux) does not include CUDA library paths.
+│ 
+│ In any other case, please file an issue.
+└ @ CUDA ~/.julia/packages/CUDA/ja0IX/src/initialization.jl:218
+┌ Warning: CUDA runtime library `libnvJitLink.so.12` was loaded from a system path, `/usr/local/cuda-12.6/lib64/libnvJitLink.so.12`.
+│ This may cause errors.
+│ 
+│ If you're running under a profiler, this situation is expected. Otherwise,
+│ ensure that your library path environment variable (e.g., `PATH` on Windows
+│ or `LD_LIBRARY_PATH` on Linux) does not include CUDA library paths.
+│ 
+│ In any other case, please file an issue.
+└ @ CUDA ~/.julia/packages/CUDA/ja0IX/src/initialization.jl:218
+┌ Warning: CUDA runtime library `libcusparse.so.12` was loaded from a system path, `/usr/local/cuda-12.6/lib64/libcusparse.so.12`.
+│ This may cause errors.
+│ 
+│ If you're running under a profiler, this situation is expected. Otherwise,
+│ ensure that your library path environment variable (e.g., `PATH` on Windows
+│ or `LD_LIBRARY_PATH` on Linux) does not include CUDA library paths.
+│ 
+│ In any other case, please file an issue.
+└ @ CUDA ~/.julia/packages/CUDA/ja0IX/src/initialization.jl:218
+┌ Warning: The use of `Flux.@functor` is deprecated.
+│ Most likely, you should write `Flux.@layer MyLayer`which will add various convenience methods for your type,such as pretty-printing and use with Adapt.jl.
+│ However, this is not required. Flux.jl v0.15 uses Functors.jl v0.5,which makes exploration of most nested `struct`s opt-out instead of opt-in...so Flux will automatically see inside any custom struct definitions.
+│ If you really want to apply the `@functor` macro to a custom struct, use `Functors.@functor` instead.
+└ @ Flux ~/.julia/packages/Flux/uRn8o/src/deprecations.jl:101
+[ Info: Using LightDark(10)
+[ Info: Collecting graph data (sequential mode)...
+Collecting data (sequential):   4%|▉                    |  ETA: 0:00:39[KCollecting data (sequential):  12%|██▌                  |  ETA: 0:00:16[KCollecting data (sequential):  14%|███                  |  ETA: 0:00:17[KCollecting data (sequential):  20%|████▎                |  ETA: 0:00:11[KCollecting data (sequential):  28%|█████▉               |  ETA: 0:00:08[KCollecting data (sequential):  34%|███████▏             |  ETA: 0:00:06[KCollecting data (sequential):  40%|████████▍            |  ETA: 0:00:05[KCollecting data (sequential):  44%|█████████▎           |  ETA: 0:00:04[KCollecting data (sequential):  48%|██████████▏          |  ETA: 0:00:04[KCollecting data (sequential):  54%|███████████▍         |  ETA: 0:00:03[KCollecting data (sequential):  60%|████████████▋        |  ETA: 0:00:03[KCollecting data (sequential):  68%|██████████████▎      |  ETA: 0:00:02[KCollecting data (sequential):  74%|███████████████▌     |  ETA: 0:00:01[KCollecting data (sequential):  82%|█████████████████▎   |  ETA: 0:00:01[KCollecting data (sequential):  90%|██████████████████▉  |  ETA: 0:00:01[KCollecting data (sequential):  96%|████████████████████▏|  ETA: 0:00:00[KCollecting data (sequential): 100%|█████████████████████| Time: 0:00:05[K
+WARNING: both DataStructures and Graphs export "complement"; uses of it in module GammaZero must be qualified
+WARNING: both StatsBase and Graphs export "weights"; uses of it in module GammaZero must be qualified
+WARNING: both ProgressMeter and DataStructures export "update!"; uses of it in module GammaZero must be qualified
+WARNING: both Optim and Flux export "Adam"; uses of it in module BetaZero must be qualified
+[ Info: Collected 820 graph samples
+[ Info: Created dataloaders with batch size 2
+[ Info: Training GNN...
+[ Info: Training GNN for 20 epochs...
+ERROR: LoadError: BoundsError: attempt to access 256×2 Matrix{Float32} at index [1:256, [1, 1, 1, 1, 1, 1, 1, 1, 1, 1  …  1, 2, 2, 2, 2, 3, 2, 2, 2, 2]]
+Stacktrace:
+  [1] throw_boundserror(A::Matrix{Float32}, I::Tuple{Base.Slice{Base.OneTo{Int64}}, Vector{Int64}})
+    @ Base ./abstractarray.jl:737
+  [2] checkbounds
+    @ ./abstractarray.jl:702 [inlined]
+  [3] view
+    @ ./subarray.jl:184 [inlined]
+  [4] rrule(::typeof(view), ::Matrix{Float32}, ::Function, ::Vector{Int64})
+    @ ChainRules ~/.julia/packages/ChainRules/166sf/src/rulesets/Base/indexing.jl:202
+  [5] rrule
+    @ ~/.julia/packages/ChainRulesCore/Vsbj9/src/rules.jl:138 [inlined]
+  [6] chain_rrule
+    @ ~/.julia/packages/Zygote/55SqB/src/compiler/chainrules.jl:234 [inlined]
+  [7] macro expansion
+    @ ~/.julia/packages/Zygote/55SqB/src/compiler/interface2.jl:0 [inlined]
+  [8] _pullback(::Zygote.Context{false}, ::typeof(view), ::Matrix{Float32}, ::Colon, ::Vector{Int64})
+    @ Zygote ~/.julia/packages/Zygote/55SqB/src/compiler/interface2.jl:81
+  [9] #_#33
+    @ ~/rajesh/research/ltp_pomdp/2_proj_trial/julia_110/BetaZero.jl/src/GammaZero.jl:1003 [inlined]
+ [10] _pullback(::Zygote.Context{false}, ::Main.GammaZero.var"##_#33", ::Bool, ::Main.GammaZero.HeteroGNN_global_Fast, ::GNNHeteroGraph{Tuple{T, T, Union{Nothing, AbstractVector}} where T<:(AbstractVector{<:Integer})})
+    @ Zygote ~/.julia/packages/Zygote/55SqB/src/compiler/interface2.jl:0
+ [11] HeteroGNN_global_Fast
+    @ ~/rajesh/research/ltp_pomdp/2_proj_trial/julia_110/BetaZero.jl/src/GammaZero.jl:844 [inlined]
+ [12] _pullback(::Zygote.Context{false}, ::typeof(Core.kwcall), ::@NamedTuple{debug::Bool}, ::Main.GammaZero.HeteroGNN_global_Fast, ::GNNHeteroGraph{Tuple{T, T, Union{Nothing, AbstractVector}} where T<:(AbstractVector{<:Integer})})
+    @ Zygote ~/.julia/packages/Zygote/55SqB/src/compiler/interface2.jl:0
+ [13] GNN_Val_Fast
+    @ ~/rajesh/research/ltp_pomdp/2_proj_trial/julia_110/BetaZero.jl/src/GammaZero.jl:1112 [inlined]
+ [14] _pullback(ctx::Zygote.Context{false}, f::Main.GammaZero.GNN_Val_Fast, args::GNNHeteroGraph{Tuple{T, T, Union{Nothing, AbstractVector}} where T<:(AbstractVector{<:Integer})})
+    @ Zygote ~/.julia/packages/Zygote/55SqB/src/compiler/interface2.jl:0
+ [15] #48
+    @ ~/rajesh/research/ltp_pomdp/2_proj_trial/julia_110/BetaZero.jl/src/GammaZero.jl:1637 [inlined]
+ [16] _pullback(ctx::Zygote.Context{false}, f::Main.GammaZero.var"#48#50"{Vector{Float32}, GNNHeteroGraph{Tuple{T, T, Union{Nothing, AbstractVector}} where T<:(AbstractVector{<:Integer})}}, args::Main.GammaZero.GNN_Val_Fast)
+    @ Zygote ~/.julia/packages/Zygote/55SqB/src/compiler/interface2.jl:0
+ [17] pullback(f::Function, cx::Zygote.Context{false}, args::Main.GammaZero.GNN_Val_Fast)
+    @ Zygote ~/.julia/packages/Zygote/55SqB/src/compiler/interface.jl:96
+ [18] pullback
+    @ ~/.julia/packages/Zygote/55SqB/src/compiler/interface.jl:94 [inlined]
+ [19] withgradient(f::Function, args::Main.GammaZero.GNN_Val_Fast)
+    @ Zygote ~/.julia/packages/Zygote/55SqB/src/compiler/interface.jl:211
+ [20] #withgradient#5
+    @ ~/.julia/packages/Flux/uRn8o/src/gradient.jl:182 [inlined]
+ [21] withgradient
+    @ ~/.julia/packages/Flux/uRn8o/src/gradient.jl:169 [inlined]
+ [22] train_epoch!(model::Main.GammaZero.GNN_Val_Fast, dataloader::DataLoader{BatchView{Tuple{Any, Vector{Float32}}, ObsView{SubArray{GraphData, 1, Vector{GraphData}, Tuple{Vector{Int64}}, false}, Vector{Int64}}, typeof(Main.GammaZero.hetero_graph_collate)}, Bool, :serial, typeof(Main.GammaZero.hetero_graph_collate), SubArray{GraphData, 1, Vector{GraphData}, Tuple{Vector{Int64}}, false}, TaskLocalRNG}, opt::@NamedTuple{encoder::@NamedTuple{node_encoder::@NamedTuple{layers::Tuple{@NamedTuple{weight::Optimisers.Leaf{Adam{Float64, Tuple{Float64, Float64}, Float64}, Tuple{Matrix{Float32}, Matrix{Float32}, Tuple{Float32, Float32}}}, bias::Optimisers.Leaf{Adam{Float64, Tuple{Float64, Float64}, Float64}, Tuple{Vector{Float32}, Vector{Float32}, Tuple{Float32, Float32}}}, σ::Tuple{}}, Tuple{}, @NamedTuple{weight::Optimisers.Leaf{Adam{Float64, Tuple{Float64, Float64}, Float64}, Tuple{Matrix{Float32}, Matrix{Float32}, Tuple{Float32, Float32}}}, bias::Optimisers.Leaf{Adam{Float64, Tuple{Float64, Float64}, Float64}, Tuple{Vector{Float32}, Vector{Float32}, Tuple{Float32, Float32}}}, σ::Tuple{}}, @NamedTuple{λ::Tuple{}, diag::@NamedTuple{scale::Optimisers.Leaf{Adam{Float64, Tuple{Float64, Float64}, Float64}, Tuple{Vector{Float32}, Vector{Float32}, Tuple{Float32, Float32}}}, bias::Optimisers.Leaf{Adam{Float64, Tuple{Float64, Float64}, Float64}, Tuple{Vector{Float32}, Vector{Float32}, Tuple{Float32, Float32}}}, σ::Tuple{}}, ϵ::Tuple{}, size::Tuple{Tuple{}}, affine::Tuple{}}, @NamedTuple{p::Tuple{}, dims::Tuple{}, active::Tuple{}, rng::Tuple{}}}}, edge_encoder::@NamedTuple{layers::Tuple{@NamedTuple{weight::Optimisers.Leaf{Adam{Float64, Tuple{Float64, Float64}, Float64}, Tuple{Matrix{Float32}, Matrix{Float32}, Tuple{Float32, Float32}}}, bias::Optimisers.Leaf{Adam{Float64, Tuple{Float64, Float64}, Float64}, Tuple{Vector{Float32}, Vector{Float32}, Tuple{Float32, Float32}}}, σ::Tuple{}}, Tuple{}, @NamedTuple{weight::Optimisers.Leaf{Adam{Float64, Tuple{Float64, Float64}, Float64}, Tuple{Matrix{Float32}, Matrix{Float32}, Tuple{Float32, Float32}}}, bias::Optimisers.Leaf{Adam{Float64, Tuple{Float64, Float64}, Float64}, Tuple{Vector{Float32}, Vector{Float32}, Tuple{Float32, Float32}}}, σ::Tuple{}}, @NamedTuple{λ::Tuple{}, diag::@NamedTuple{scale::Optimisers.Leaf{Adam{Float64, Tuple{Float64, Float64}, Float64}, Tuple{Vector{Float32}, Vector{Float32}, Tuple{Float32, Float32}}}, bias::Optimisers.Leaf{Adam{Float64, Tuple{Float64, Float64}, Float64}, Tuple{Vector{Float32}, Vector{Float32}, Tuple{Float32, Float32}}}, σ::Tuple{}}, ϵ::Tuple{}, size::Tuple{Tuple{}}, affine::Tuple{}}, @NamedTuple{p::Tuple{}, dims::Tuple{}, active::Tuple{}, rng::Tuple{}}}}, global_encoder::@NamedTuple{layers::Tuple{@NamedTuple{weight::Optimisers.Leaf{Adam{Float64, Tuple{Float64, Float64}, Float64}, Tuple{Matrix{Float32}, Matrix{Float32}, Tuple{Float32, Float32}}}, bias::Optimisers.Leaf{Adam{Float64, Tuple{Float64, Float64}, Float64}, Tuple{Vector{Float32}, Vector{Float32}, Tuple{Float32, Float32}}}, σ::Tuple{}}, Tuple{}, @NamedTuple{weight::Optimisers.Leaf{Adam{Float64, Tuple{Float64, Float64}, Float64}, Tuple{Matrix{Float32}, Matrix{Float32}, Tuple{Float32, Float32}}}, bias::Optimisers.Leaf{Adam{Float64, Tuple{Float64, Float64}, Float64}, Tuple{Vector{Float32}, Vector{Float32}, Tuple{Float32, Float32}}}, σ::Tuple{}}, @NamedTuple{λ::Tuple{}, diag::@NamedTuple{scale::Optimisers.Leaf{Adam{Float64, Tuple{Float64, Float64}, Float64}, Tuple{Vector{Float32}, Vector{Float32}, Tuple{Float32, Float32}}}, bias::Optimisers.Leaf{Adam{Float64, Tuple{Float64, Float64}, Float64}, Tuple{Vector{Float32}, Vector{Float32}, Tuple{Float32, Float32}}}, σ::Tuple{}}, ϵ::Tuple{}, size::Tuple{Tuple{}}, affine::Tuple{}}, @NamedTuple{p::Tuple{}, dims::Tuple{}, active::Tuple{}, rng::Tuple{}}}}, node_attention_layer::@NamedTuple{linear_l::@NamedTuple{weight::Optimisers.Leaf{Adam{Float64, Tuple{Float64, Float64}, Float64}, Tuple{Matrix{Float32}, Matrix{Float32}, Tuple{Float32, Float32}}}, bias::Tuple{}, σ::Tuple{}}, linear_r::@NamedTuple{weight::Optimisers.Leaf{Adam{Float64, Tuple{Float64, Float64}, Float64}, Tuple{Matrix{Float32}, Matrix{Float32}, Tuple{Float32, Float32}}}, bias::Tuple{}, σ::Tuple{}}, attn::@NamedTuple{weight::Optimisers.Leaf{Adam{Float64, Tuple{Float64, Float64}, Float64}, Tuple{Matrix{Float32}, Matrix{Float32}, Tuple{Float32, Float32}}}, bias::Tuple{}, σ::Tuple{}}, n_heads::Tuple{}, n_hidden_1::Tuple{}, n_hidden_2::Tuple{}, dropout::@NamedTuple{p::Tuple{}, dims::Tuple{}, active::Tuple{}, rng::Tuple{}}, activation::@NamedTuple{leaky_relu_negative_slope::Tuple{}}, share_weights::Tuple{}}, node_update::@NamedTuple{layers::Tuple{@NamedTuple{weight::Optimisers.Leaf{Adam{Float64, Tuple{Float64, Float64}, Float64}, Tuple{Matrix{Float32}, Matrix{Float32}, Tuple{Float32, Float32}}}, bias::Optimisers.Leaf{Adam{Float64, Tuple{Float64, Float64}, Float64}, Tuple{Vector{Float32}, Vector{Float32}, Tuple{Float32, Float32}}}, σ::Tuple{}}, Tuple{}, @NamedTuple{weight::Optimisers.Leaf{Adam{Float64, Tuple{Float64, Float64}, Float64}, Tuple{Matrix{Float32}, Matrix{Float32}, Tuple{Float32, Float32}}}, bias::Optimisers.Leaf{Adam{Float64, Tuple{Float64, Float64}, Float64}, Tuple{Vector{Float32}, Vector{Float32}, Tuple{Float32, Float32}}}, σ::Tuple{}}, @NamedTuple{λ::Tuple{}, diag::@NamedTuple{scale::Optimisers.Leaf{Adam{Float64, Tuple{Float64, Float64}, Float64}, Tuple{Vector{Float32}, Vector{Float32}, Tuple{Float32, Float32}}}, bias::Optimisers.Leaf{Adam{Float64, Tuple{Float64, Float64}, Float64}, Tuple{Vector{Float32}, Vector{Float32}, Tuple{Float32, Float32}}}, σ::Tuple{}}, ϵ::Tuple{}, size::Tuple{Tuple{}}, affine::Tuple{}}, @NamedTuple{p::Tuple{}, dims::Tuple{}, active::Tuple{}, rng::Tuple{}}}}, edge_update::@NamedTuple{edge_mlp::@NamedTuple{layers::Tuple{@NamedTuple{weight::Optimisers.Leaf{Adam{Float64, Tuple{Float64, Float64}, Float64}, Tuple{Matrix{Float32}, Matrix{Float32}, Tuple{Float32, Float32}}}, bias::Optimisers.Leaf{Adam{Float64, Tuple{Float64, Float64}, Float64}, Tuple{Vector{Float32}, Vector{Float32}, Tuple{Float32, Float32}}}, σ::Tuple{}}, Tuple{}, @NamedTuple{p::Tuple{}, dims::Tuple{}, active::Tuple{}, rng::Tuple{}}, @NamedTuple{weight::Optimisers.Leaf{Adam{Float64, Tuple{Float64, Float64}, Float64}, Tuple{Matrix{Float32}, Matrix{Float32}, Tuple{Float32, Float32}}}, bias::Optimisers.Leaf{Adam{Float64, Tuple{Float64, Float64}, Float64}, Tuple{Vector{Float32}, Vector{Float32}, Tuple{Float32, Float32}}}, σ::Tuple{}}, @NamedTuple{λ::Tuple{}, diag::@NamedTuple{scale::Optimisers.Leaf{Adam{Float64, Tuple{Float64, Float64}, Float64}, Tuple{Vector{Float32}, Vector{Float32}, Tuple{Float32, Float32}}}, bias::Optimisers.Leaf{Adam{Float64, Tuple{Float64, Float64}, Float64}, Tuple{Vector{Float32}, Vector{Float32}, Tuple{Float32, Float32}}}, σ::Tuple{}}, ϵ::Tuple{}, size::Tuple{Tuple{}}, affine::Tuple{}}}}}, global_update::@NamedTuple{global_mlp::@NamedTuple{layers::Tuple{@NamedTuple{weight::Optimisers.Leaf{Adam{Float64, Tuple{Float64, Float64}, Float64}, Tuple{Matrix{Float32}, Matrix{Float32}, Tuple{Float32, Float32}}}, bias::Optimisers.Leaf{Adam{Float64, Tuple{Float64, Float64}, Float64}, Tuple{Vector{Float32}, Vector{Float32}, Tuple{Float32, Float32}}}, σ::Tuple{}}, Tuple{}, @NamedTuple{p::Tuple{}, dims::Tuple{}, active::Tuple{}, rng::Tuple{}}, @NamedTuple{weight::Optimisers.Leaf{Adam{Float64, Tuple{Float64, Float64}, Float64}, Tuple{Matrix{Float32}, Matrix{Float32}, Tuple{Float32, Float32}}}, bias::Optimisers.Leaf{Adam{Float64, Tuple{Float64, Float64}, Float64}, Tuple{Vector{Float32}, Vector{Float32}, Tuple{Float32, Float32}}}, σ::Tuple{}}, @NamedTuple{λ::Tuple{}, diag::@NamedTuple{scale::Optimisers.Leaf{Adam{Float64, Tuple{Float64, Float64}, Float64}, Tuple{Vector{Float32}, Vector{Float32}, Tuple{Float32, Float32}}}, bias::Optimisers.Leaf{Adam{Float64, Tuple{Float64, Float64}, Float64}, Tuple{Vector{Float32}, Vector{Float32}, Tuple{Float32, Float32}}}, σ::Tuple{}}, ϵ::Tuple{}, size::Tuple{Tuple{}}, affine::Tuple{}}}}}, num_rounds::Tuple{}, representation_size::Tuple{}}, output_mlp::@NamedTuple{layers::Tuple{@NamedTuple{weight::Optimisers.Leaf{Adam{Float64, Tuple{Float64, Float64}, Float64}, Tuple{Matrix{Float32}, Matrix{Float32}, Tuple{Float32, Float32}}}, bias::Optimisers.Leaf{Adam{Float64, Tuple{Float64, Float64}, Float64}, Tuple{Vector{Float32}, Vector{Float32}, Tuple{Float32, Float32}}}, σ::Tuple{}}, @NamedTuple{λ::Tuple{}, β::Optimisers.Leaf{Adam{Float64, Tuple{Float64, Float64}, Float64}, Tuple{Vector{Float32}, Vector{Float32}, Tuple{Float32, Float32}}}, γ::Optimisers.Leaf{Adam{Float64, Tuple{Float64, Float64}, Float64}, Tuple{Vector{Float32}, Vector{Float32}, Tuple{Float32, Float32}}}, μ::Tuple{}, σ²::Tuple{}, ϵ::Tuple{}, momentum::Tuple{}, affine::Tuple{}, track_stats::Tuple{}, active::Tuple{}, chs::Tuple{}}, Tuple{}, @NamedTuple{p::Tuple{}, dims::Tuple{}, active::Tuple{}, rng::Tuple{}}, @NamedTuple{weight::Optimisers.Leaf{Adam{Float64, Tuple{Float64, Float64}, Float64}, Tuple{Matrix{Float32}, Matrix{Float32}, Tuple{Float32, Float32}}}, bias::Optimisers.Leaf{Adam{Float64, Tuple{Float64, Float64}, Float64}, Tuple{Vector{Float32}, Vector{Float32}, Tuple{Float32, Float32}}}, σ::Tuple{}}, @NamedTuple{λ::Tuple{}, β::Optimisers.Leaf{Adam{Float64, Tuple{Float64, Float64}, Float64}, Tuple{Vector{Float32}, Vector{Float32}, Tuple{Float32, Float32}}}, γ::Optimisers.Leaf{Adam{Float64, Tuple{Float64, Float64}, Float64}, Tuple{Vector{Float32}, Vector{Float32}, Tuple{Float32, Float32}}}, μ::Tuple{}, σ²::Tuple{}, ϵ::Tuple{}, momentum::Tuple{}, affine::Tuple{}, track_stats::Tuple{}, active::Tuple{}, chs::Tuple{}}, Tuple{}, @NamedTuple{weight::Optimisers.Leaf{Adam{Float64, Tuple{Float64, Float64}, Float64}, Tuple{Matrix{Float32}, Matrix{Float32}, Tuple{Float32, Float32}}}, bias::Optimisers.Leaf{Adam{Float64, Tuple{Float64, Float64}, Float64}, Tuple{Vector{Float32}, Vector{Float32}, Tuple{Float32, Float32}}}, σ::Tuple{}}, @NamedTuple{λ::Tuple{}, β::Optimisers.Leaf{Adam{Float64, Tuple{Float64, Float64}, Float64}, Tuple{Vector{Float32}, Vector{Float32}, Tuple{Float32, Float32}}}, γ::Optimisers.Leaf{Adam{Float64, Tuple{Float64, Float64}, Float64}, Tuple{Vector{Float32}, Vector{Float32}, Tuple{Float32, Float32}}}, μ::Tuple{}, σ²::Tuple{}, ϵ::Tuple{}, momentum::Tuple{}, affine::Tuple{}, track_stats::Tuple{}, active::Tuple{}, chs::Tuple{}}, Tuple{}, @NamedTuple{weight::Optimisers.Leaf{Adam{Float64, Tuple{Float64, Float64}, Float64}, Tuple{Matrix{Float32}, Matrix{Float32}, Tuple{Float32, Float32}}}, bias::Optimisers.Leaf{Adam{Float64, Tuple{Float64, Float64}, Float64}, Tuple{Vector{Float32}, Vector{Float32}, Tuple{Float32, Float32}}}, σ::Tuple{}}, @NamedTuple{λ::Tuple{}, β::Optimisers.Leaf{Adam{Float64, Tuple{Float64, Float64}, Float64}, Tuple{Vector{Float32}, Vector{Float32}, Tuple{Float32, Float32}}}, γ::Optimisers.Leaf{Adam{Float64, Tuple{Float64, Float64}, Float64}, Tuple{Vector{Float32}, Vector{Float32}, Tuple{Float32, Float32}}}, μ::Tuple{}, σ²::Tuple{}, ϵ::Tuple{}, momentum::Tuple{}, affine::Tuple{}, track_stats::Tuple{}, active::Tuple{}, chs::Tuple{}}, Tuple{}, @NamedTuple{weight::Optimisers.Leaf{Adam{Float64, Tuple{Float64, Float64}, Float64}, Tuple{Matrix{Float32}, Matrix{Float32}, Tuple{Float32, Float32}}}, bias::Optimisers.Leaf{Adam{Float64, Tuple{Float64, Float64}, Float64}, Tuple{Vector{Float32}, Vector{Float32}, Tuple{Float32, Float32}}}, σ::Tuple{}}}}}, params::GammaZeroParameters, mode::Symbol)
+    @ Main.GammaZero ~/rajesh/research/ltp_pomdp/2_proj_trial/julia_110/BetaZero.jl/src/GammaZero.jl:1636
+ [23] train_gnn(solver::GammaZeroSolver; n_epochs::Nothing)
+    @ Main.GammaZero ~/rajesh/research/ltp_pomdp/2_proj_trial/julia_110/BetaZero.jl/src/GammaZero.jl:1595
+ [24] train_gnn
+    @ ~/rajesh/research/ltp_pomdp/2_proj_trial/julia_110/BetaZero.jl/src/GammaZero.jl:1572 [inlined]
+ [25] train_lightdark_gnn_sequential(; use_lightdark_5::Bool, n_collect::Int64, n_epochs::Int64, batch_size::Int64, learning_rate::Float64, n_mcts_iterations::Int64, save_dir::String, load_pretrained::String)
+    @ Main ~/rajesh/research/ltp_pomdp/2_proj_trial/julia_110/BetaZero.jl/scripts/train_lightdark_graph_seq.jl:338
+ [26] train_lightdark_gnn_sequential
+    @ ~/rajesh/research/ltp_pomdp/2_proj_trial/julia_110/BetaZero.jl/scripts/train_lightdark_graph_seq.jl:214 [inlined]
+ [27] run_training(config::TrainingConfig; verbose::Bool)
+    @ Main ~/rajesh/research/ltp_pomdp/2_proj_trial/julia_110/BetaZero.jl/scripts/solver_lightdark_graph_seq.jl:98
+ [28] run_training
+    @ ~/rajesh/research/ltp_pomdp/2_proj_trial/julia_110/BetaZero.jl/scripts/solver_lightdark_graph_seq.jl:72 [inlined]
+ [29] quick_test()
+    @ Main ~/rajesh/research/ltp_pomdp/2_proj_trial/julia_110/BetaZero.jl/scripts/solver_lightdark_graph_seq.jl:133
+ [30] top-level scope
+    @ ~/rajesh/research/ltp_pomdp/2_proj_trial/julia_110/BetaZero.jl/scripts/solver_lightdark_graph_seq.jl:163
+in expression starting at /home/rajesh/rajesh/research/ltp_pomdp/2_proj_trial/julia_110/BetaZero.jl/scripts/solver_lightdark_graph_seq.jl:158
+============================================================
+Starting GammaZero Training for LightDark (Sequential)
+============================================================
+Configuration:
+  Problem: LightDark(10)
+  Episodes: 50
+  Epochs: 20
+  MCTS iterations: 30
+  Mode: Sequential (no parallelization)
+============================================================
+Batch 1:
+  Num nodes: Dict(:global => 2, :regular => 66)
+  Batch size: 2
+
+================================================================================
+STARTING HeteroGNN_global_Fast FORWARD PASS (HETEROGENEOUS)
+================================================================================
+
+📊 Initial Features:
+  - regular_features shape: (16, 66)
+  - global_features shape: (16, 2)
+  - Number of regular->regular edges: 33
+  - edge_features shape: (4, 33)
+  - Batch size (num global nodes): 2
+  - Total regular nodes: 66
+
+🔢 Batch Indices:
+  - node_batch length: 66
+  - node_batch unique values: [1, 2]
+  - edge_batch length: 33
+  - edge_batch unique values: [1, 2]
+
+🔧 Encoders:
+  - Node encoder: Chain(Dense(16 => 128), relu, Dense(128 => 128), LayerNorm(128), Dropout(0.1))
+  - node_data shape after encoding: (128, 66)
+  - Edge encoder: Chain(Dense(4 => 128), relu, Dense(128 => 128), LayerNorm(128), Dropout(0.1))
+  - edge_data shape after encoding: (128, 33)
+  - Global encoder: Chain(Dense(16 => 128), relu, Dense(128 => 128), LayerNorm(128), Dropout(0.1))
+  - global_data shape after encoding: (128, 2)
+
+📐 Dimensions:
+  - node_dim: 128
+  - edge_dim: 128
+  - global_dim: 128
+
+💾 Stored original encodings
+
+🔗 Edge connections:
+  - src_idx length: 33
+  - dst_idx length: 33
+  - src_idx range: [24, 66]
+  - dst_idx range: [1, 47]
+
+📦 Pre-allocated concatenation buffers:
+  - node_concat shape: (256, 66)
+  - edge_concat shape: (256, 33)
+  - global_concat shape: (256, 2)
+
+================================================================================
+STARTING MESSAGE PASSING ROUNDS (3 rounds)
+================================================================================
+
+------------------------------------------------------------
+ROUND 1 / 3
+------------------------------------------------------------
+
+📋 Concatenation step completed
+
+🎯 Source/Destination node features:
+  - src shape: (256, 33)
+  - dest shape: (256, 33)
+
+🌐 Global feature expansion:
+  - global_edge_repeat shape: (256, 33)
+  - global_node_repeat shape: (256, 66)
+  - edge_data output shape: (128, 33)
+  - node_data output shape: (128, 66)
+  - global_data output shape: (128, 2)
+
+✅ Checking for NaN/Inf:
+  - Node data: NaN=false, Inf=false
+  - Edge data: NaN=false, Inf=false
+  - Global data: NaN=false, Inf=false
+
+------------------------------------------------------------
+ROUND 2 / 3
+------------------------------------------------------------
+
+📋 Concatenation step completed
+
+🎯 Source/Destination node features:
+  - src shape: (256, 33)
+  - dest shape: (256, 33)
+
+🌐 Global feature expansion:
+  - global_edge_repeat shape: (256, 33)
+  - global_node_repeat shape: (256, 66)
+  - edge_data output shape: (128, 33)
+  - node_data output shape: (128, 66)
+  - global_data output shape: (128, 2)
+
+✅ Checking for NaN/Inf:
+  - Node data: NaN=false, Inf=false
+  - Edge data: NaN=false, Inf=false
+  - Global data: NaN=false, Inf=false
+
+------------------------------------------------------------
+ROUND 3 / 3
+------------------------------------------------------------
+
+📋 Concatenation step completed
+
+🎯 Source/Destination node features:
+  - src shape: (256, 33)
+  - dest shape: (256, 33)
+
+🌐 Global feature expansion:
+  - global_edge_repeat shape: (256, 33)
+  - global_node_repeat shape: (256, 66)
+  - edge_data output shape: (128, 33)
+  - node_data output shape: (128, 66)
+  - global_data output shape: (128, 2)
+
+✅ Checking for NaN/Inf:
+  - Node data: NaN=false, Inf=false
+  - Edge data: NaN=false, Inf=false
+  - Global data: NaN=false, Inf=false
+
+================================================================================
+FINAL OUTPUT SHAPES:
+  - nodes (regular): (128, 66)
+  - edges: (128, 33)
+  - globals: (128, 2)
+================================================================================
+
+Batch 2:
+  Num nodes: Dict(:global => 2, :regular => 65)
+  Batch size: 2
+
+================================================================================
+STARTING HeteroGNN_global_Fast FORWARD PASS (HETEROGENEOUS)
+================================================================================
+
+📊 Initial Features:
+  - regular_features shape: (16, 65)
+  - global_features shape: (16, 2)
+  - Number of regular->regular edges: 31
+  - edge_features shape: (4, 31)
+  - Batch size (num global nodes): 2
+  - Total regular nodes: 65
+
+🔢 Batch Indices:
+  - node_batch length: 64
+  - node_batch unique values: [1, 2]
+  - edge_batch length: 31
+  - edge_batch unique values: [1, 2, 3]
+
+🔧 Encoders:
+  - Node encoder: Chain(Dense(16 => 128), relu, Dense(128 => 128), LayerNorm(128), Dropout(0.1))
+  - node_data shape after encoding: (128, 65)
+  - Edge encoder: Chain(Dense(4 => 128), relu, Dense(128 => 128), LayerNorm(128), Dropout(0.1))
+  - edge_data shape after encoding: (128, 31)
+  - Global encoder: Chain(Dense(16 => 128), relu, Dense(128 => 128), LayerNorm(128), Dropout(0.1))
+  - global_data shape after encoding: (128, 2)
+
+📐 Dimensions:
+  - node_dim: 128
+  - edge_dim: 128
+  - global_dim: 128
+
+💾 Stored original encodings
+
+🔗 Edge connections:
+  - src_idx length: 31
+  - dst_idx length: 31
+  - src_idx range: [24, 65]
+  - dst_idx range: [1, 59]
+
+📦 Pre-allocated concatenation buffers:
+  - node_concat shape: (256, 65)
+  - edge_concat shape: (256, 31)
+  - global_concat shape: (256, 2)
+
+================================================================================
+STARTING MESSAGE PASSING ROUNDS (3 rounds)
+================================================================================
+
+------------------------------------------------------------
+ROUND 1 / 3
+------------------------------------------------------------
+
+📋 Concatenation step completed
+
+🎯 Source/Destination node features:
+  - src shape: (256, 31)
+  - dest shape: (256, 31)
